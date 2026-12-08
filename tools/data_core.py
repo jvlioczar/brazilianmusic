@@ -636,6 +636,7 @@ MAINSTREAM = [
 # links oficiais de artistas (página do artista e sameAs do JSON-LD), por id do artista: [(rótulo, url)]
 ARTIST_LINKS = {
  "inky": [("Facebook", "https://www.facebook.com/Inkymusic")],
+ "andrea-ribeiro": [("Instagram", "https://www.instagram.com/deiacassali/")],
 }
 # rádios musicais de destaque (dados conferidos na Wikipédia em 2026-11-14; links oficiais testados)
 RADIOS = [

@@ -889,4 +889,6 @@ San Petter|band|hardcore|||B||Banda de hardcore brasileiro.|A Brazilian hardcore
 Self Defense|band|hardcore|2001|PR|B||Banda de hardcore melódico de Curitiba, formada em 2001; lançou de graça na internet o segundo disco, "De Mãos Vazias".|A melodic hardcore band from Curitiba, formed in 2001; it released its second album, "De Mãos Vazias", for free online.
 Square|band|hardcore||PR|B||Banda de hardcore de Curitiba.|A hardcore band from Curitiba.
 White Frogs|band|hardcore|1993|SP|B||Banda de hardcore melódico de Santos, ativa de 1993 a 2005, inspirada em Bad Religion, Minor Threat e Dag Nasty; tocou com o Bad Religion.|A melodic hardcore band from Santos, active from 1993 to 2005, inspired by Bad Religion, Minor Threat and Dag Nasty; it played with Bad Religion.
+Agnela|band|pop-rock|||B||Banda brasileira de pop rock, com o álbum "Podia Ser" (2009); teve Andréa Ribeiro como vocalista.|A Brazilian pop rock band, with the album "Podia Ser" (2009); Andréa Ribeiro was its singer.
+Andréa Ribeiro|solo|pop-rock|||B||Ex-vocalista da Agnela, em carreira solo.|Former singer of Agnela, now solo.
 """

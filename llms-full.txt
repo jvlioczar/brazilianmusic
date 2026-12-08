@@ -624,7 +624,7 @@ Xuxa sold the most popular children's records in the country's history in the 19
 - [Zé Renato](https://brazilianmusic.biblioverse.org/artists/ze-renato.html): Solo · Espírito Santo · tier B (Reference). Festival-era MPB. A singer and guitarist from Espírito Santo.
 - [Áurea Martins](https://brazilianmusic.biblioverse.org/artists/aurea-martins.html): Solo · Rio de Janeiro · tier B (Reference). Festival-era MPB. Nominated for the Latin Grammy for Best Portuguese Language Roots Album.
 
-### Brazilian Rock (522)
+### Brazilian Rock (524)
 
 - [Roberto Carlos](https://brazilianmusic.biblioverse.org/artists/roberto-carlos.html): Solo · Espírito Santo · debut 1960 · tier S (Legend). Jovem Guarda / iê-iê-iê, Pop rock. The "King": from Jovem Guarda's iê-iê-iê to romantic ballads.
 - [Rita Lee](https://brazilianmusic.biblioverse.org/artists/rita-lee.html): Solo · São Paulo · debut 1963 · tier S (Legend). Psychedelic rock, Pop rock. From Os Mutantes to a solo career: the "queen of Brazilian rock".
@@ -1089,7 +1089,9 @@ Xuxa sold the most popular children's records in the country's history in the 19
 - [Canvas](https://brazilianmusic.biblioverse.org/artists/canvas.html): Band · São Paulo · debut 2024 · tier B (Reference). Ska / reggae rock. Reggae rock.
 - [Paralelo Ao Fim](https://brazilianmusic.biblioverse.org/artists/paralelo-ao-fim.html): Band · São Paulo · debut 2025 · tier B (Reference). Emo, Alternative rock. Emo/alternative.
 - [A Barca do Sol](https://brazilianmusic.biblioverse.org/artists/a-barca-do-sol.html): Band · Rio de Janeiro · tier B (Reference). Progressive rock. A 1970s Rio progressive band.
+- [Agnela](https://brazilianmusic.biblioverse.org/artists/agnela.html): Band · tier B (Reference). Pop rock. A Brazilian pop rock band, with the album "Podia Ser" (2009); Andréa Ribeiro was its singer.
 - [André Abujamra](https://brazilianmusic.biblioverse.org/artists/andre-abujamra.html): Solo · São Paulo · tier B (Reference). Alternative rock. Nominated for the Latin Grammy for Best Portuguese Language Rock or Alternative Album.
+- [Andréa Ribeiro](https://brazilianmusic.biblioverse.org/artists/andrea-ribeiro.html): Solo · tier B (Reference). Pop rock. Former singer of Agnela, now solo.
 - [Baby Santiago](https://brazilianmusic.biblioverse.org/artists/baby-santiago.html): Solo · tier B (Reference). Jovem Guarda / iê-iê-iê. Singer of "Estou Louco" (1962).
 - [Bárbara Eugênia](https://brazilianmusic.biblioverse.org/artists/barbara-eugenia.html): Solo · Rio de Janeiro · tier B (Reference). Indie rock. A singer, songwriter, DJ and producer from Niterói.
 - [Caballero](https://brazilianmusic.biblioverse.org/artists/caballero.html): Band · tier B (Reference). Hardcore. A Brazilian hardcore band.
@@ -2169,7 +2171,7 @@ Xuxa sold the most popular children's records in the country's history in the 19
 - [Pequeno Cidadão](https://brazilianmusic.biblioverse.org/artists/pequeno-cidadao.html): Band · São Paulo · tier B (Reference). Children's. A children's music band made up of musicians and their kids.
 - [Simony](https://brazilianmusic.biblioverse.org/artists/simony.html): Solo · São Paulo · tier B (Reference). Children's. Former member of A Turma do Balão Mágico.
 
-## Singers (1071)
+## Singers (1072)
 
 - [Elis Regina](https://brazilianmusic.biblioverse.org/people/elis-regina.html): The "Pimentinha", regarded as MPB's greatest interpreter: "Como Nossos Pais", "Águas de Março".
 - [Milton Nascimento](https://brazilianmusic.biblioverse.org/people/milton-nascimento.html): A unique falsetto and timbre; Clube da Esquina and "Travessia".
@@ -2771,6 +2773,7 @@ Xuxa sold the most popular children's records in the country's history in the 19
 - [André Filho](https://brazilianmusic.biblioverse.org/artists/andre-filho.html)
 - [André Prando](https://brazilianmusic.biblioverse.org/artists/andre-prando.html)
 - [André Valadão](https://brazilianmusic.biblioverse.org/artists/andre-valadao.html)
+- [Andréa Ribeiro](https://brazilianmusic.biblioverse.org/artists/andrea-ribeiro.html)
 - [Anelis Assumpção](https://brazilianmusic.biblioverse.org/artists/anelis-assumpcao.html)
 - [Anísio Silva](https://brazilianmusic.biblioverse.org/artists/anisio-silva.html)
 - [Antonio Nóbrega](https://brazilianmusic.biblioverse.org/artists/antonio-nobrega.html)

@@ -178,6 +178,7 @@ def lastfm(name, direct=True):
 
 # ── índices (preenchidos em setup) ─────────────────────────────────────────────
 ABN, SONGS_BY, ALBUMS_BY, MUS, MUS_LIST, MUS_BY_ART, SHOWS_BY_ART, SAME_AS_FAMILY, FAM_ARTS = {}, {}, {}, {}, [], {}, {}, set(), {}
+NEAR = {}  # id do artista -> artistas citados na descrição dele ou que o citam
 
 
 def find_artist(name):
@@ -245,6 +246,14 @@ def setup(build):
     extra = {"Nação Zumbi": "chico science & nacao zumbi", "Paralamas": "os paralamas do sucesso", "Mutantes": "os mutantes"}
     names = sorted(set(names) | set(extra), key=len, reverse=True)
     rx = re.compile(r"(?<![\w])(" + "|".join(re.escape(n) for n in names) + r")(?![\w])")
+    # artistas citados na descrição de outro (nos dois sentidos) aparecem primeiro em "Relacionados"
+    for a in B.ARTISTS:
+        for hit in rx.findall(a["blurb"][0]):
+            b = ABN[extra[hit]] if hit in extra else ABN.get(norm(hit))
+            if b and b is not a:
+                for x, y in ((a, b), (b, a)):
+                    if y not in NEAR.setdefault(x["id"], []):
+                        NEAR[x["id"]].append(y)
     for m in MUS_LIST:
         linked = []
         own = find_artist(m["name"])
@@ -416,6 +425,8 @@ def page_artist(pg, a, prev, nxt):
     rel = [x for x in B.BY_SUB.get(a["genres"][0], []) if x is not a]
     rel += [x for x in FAM_ARTS[a["family"]] if x is not a and x not in rel]
     rel.sort(key=lambda x: (B.TIER_ORDER[x["tier"]], x["year"] or 9999))
+    near = NEAR.get(a["id"], [])
+    rel = near + [x for x in rel if x not in near]
     body += f'<section class="sec-in"><h2>{e(T["related"])}</h2><div class="agrid">{"".join(B.artist_card(pg, 1, x, compact=True) for x in rel[:8])}</div></section>'
     body += pager(prev, nxt) + "</div>"
     desc = f'{a["name"]}: {t(a["blurb"], lang) or artist_paras(a, lang)[0]}'[:300]

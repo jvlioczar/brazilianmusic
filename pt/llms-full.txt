@@ -624,7 +624,7 @@ Xuxa vendeu os discos infantis mais populares da história do país nos anos 198
 - [Zé Renato](https://brazilianmusic.biblioverse.org/pt/artistas/ze-renato.html): Solo · Espírito Santo · nível B (Referência). MPB dos festivais. Cantor e violonista capixaba da MPB.
 - [Áurea Martins](https://brazilianmusic.biblioverse.org/pt/artistas/aurea-martins.html): Solo · Rio de Janeiro · nível B (Referência). MPB dos festivais. Concorreu ao Grammy Latino de Melhor Álbum de Música de Raiz em Língua Portuguesa.
 
-### Rock Brasileiro (522)
+### Rock Brasileiro (524)
 
 - [Roberto Carlos](https://brazilianmusic.biblioverse.org/pt/artistas/roberto-carlos.html): Solo · Espírito Santo · estreia 1960 · nível S (Lenda). Jovem Guarda / iê-iê-iê, Pop rock. O "Rei": do iê-iê-iê da Jovem Guarda às baladas românticas.
 - [Rita Lee](https://brazilianmusic.biblioverse.org/pt/artistas/rita-lee.html): Solo · São Paulo · estreia 1963 · nível S (Lenda). Rock psicodélico, Pop rock. Dos Mutantes à carreira solo: a "rainha do rock brasileiro".
@@ -1089,7 +1089,9 @@ Xuxa vendeu os discos infantis mais populares da história do país nos anos 198
 - [Canvas](https://brazilianmusic.biblioverse.org/pt/artistas/canvas.html): Banda · São Paulo · estreia 2024 · nível B (Referência). Ska / reggae rock. Reggae rock.
 - [Paralelo Ao Fim](https://brazilianmusic.biblioverse.org/pt/artistas/paralelo-ao-fim.html): Banda · São Paulo · estreia 2025 · nível B (Referência). Emo, Rock alternativo. Emo/alternativo.
 - [A Barca do Sol](https://brazilianmusic.biblioverse.org/pt/artistas/a-barca-do-sol.html): Banda · Rio de Janeiro · nível B (Referência). Rock progressivo. Banda progressiva carioca dos anos 1970.
+- [Agnela](https://brazilianmusic.biblioverse.org/pt/artistas/agnela.html): Banda · nível B (Referência). Pop rock. Banda brasileira de pop rock, com o álbum "Podia Ser" (2009); teve Andréa Ribeiro como vocalista.
 - [André Abujamra](https://brazilianmusic.biblioverse.org/pt/artistas/andre-abujamra.html): Solo · São Paulo · nível B (Referência). Rock alternativo. Concorreu ao Grammy Latino de Melhor Álbum de Rock ou de Música Alternativa em Língua Portuguesa.
+- [Andréa Ribeiro](https://brazilianmusic.biblioverse.org/pt/artistas/andrea-ribeiro.html): Solo · nível B (Referência). Pop rock. Ex-vocalista da Agnela, em carreira solo.
 - [Baby Santiago](https://brazilianmusic.biblioverse.org/pt/artistas/baby-santiago.html): Solo · nível B (Referência). Jovem Guarda / iê-iê-iê. Cantor de "Estou Louco" (1962).
 - [Bárbara Eugênia](https://brazilianmusic.biblioverse.org/pt/artistas/barbara-eugenia.html): Solo · Rio de Janeiro · nível B (Referência). Indie rock. Cantora, compositora, DJ e produtora de Niterói.
 - [Caballero](https://brazilianmusic.biblioverse.org/pt/artistas/caballero.html): Banda · nível B (Referência). Hardcore. Banda de hardcore brasileiro.
@@ -2169,7 +2171,7 @@ Xuxa vendeu os discos infantis mais populares da história do país nos anos 198
 - [Pequeno Cidadão](https://brazilianmusic.biblioverse.org/pt/artistas/pequeno-cidadao.html): Banda · São Paulo · nível B (Referência). Infantil. Banda de música infantil formada por músicos e seus filhos.
 - [Simony](https://brazilianmusic.biblioverse.org/pt/artistas/simony.html): Solo · São Paulo · nível B (Referência). Infantil. Ex-integrante da Turma do Balão Mágico.
 
-## Vocalistas (1071)
+## Vocalistas (1072)
 
 - [Elis Regina](https://brazilianmusic.biblioverse.org/pt/pessoas/elis-regina.html): A "Pimentinha", considerada a maior intérprete da MPB: "Como Nossos Pais", "Águas de Março".
 - [Milton Nascimento](https://brazilianmusic.biblioverse.org/pt/pessoas/milton-nascimento.html): Falsete e timbre únicos; Clube da Esquina e "Travessia".
@@ -2771,6 +2773,7 @@ Xuxa vendeu os discos infantis mais populares da história do país nos anos 198
 - [André Filho](https://brazilianmusic.biblioverse.org/pt/artistas/andre-filho.html)
 - [André Prando](https://brazilianmusic.biblioverse.org/pt/artistas/andre-prando.html)
 - [André Valadão](https://brazilianmusic.biblioverse.org/pt/artistas/andre-valadao.html)
+- [Andréa Ribeiro](https://brazilianmusic.biblioverse.org/pt/artistas/andrea-ribeiro.html)
 - [Anelis Assumpção](https://brazilianmusic.biblioverse.org/pt/artistas/anelis-assumpcao.html)
 - [Anísio Silva](https://brazilianmusic.biblioverse.org/pt/artistas/anisio-silva.html)
 - [Antonio Nóbrega](https://brazilianmusic.biblioverse.org/pt/artistas/antonio-nobrega.html)

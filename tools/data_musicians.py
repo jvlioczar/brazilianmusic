@@ -173,7 +173,7 @@ Marcelo Mariano|Jazz e MPB|Jazz and MPB
 Arismar do Espírito Santo|Multi-instrumentista do jazz brasileiro|Multi-instrumentalist of Brazilian jazz
 Celso Pixinga|Educador e baixista de fusion|Educator and fusion bassist
 Adriano Campagnani||
-André Vasconcellos||
+André Vasconcellos|Baixista, compositor e produtor nascido em Brasília; tocou com Djavan, Hermeto Pascoal, Ivan Lins e Hamilton de Holanda.|Bassist, composer and producer born in Brasília; he has played with Djavan, Hermeto Pascoal, Ivan Lins and Hamilton de Holanda.
 Alberto Continentino||
 Renato Leite||
 Samambaia||
@@ -1067,6 +1067,7 @@ def rows(block):
 
 # @ do Instagram de quem não está em data_core.CREATORS (aparece na página da pessoa)
 HANDLES = {
+ "André Vasconcellos": "andrevasconcellosbx",
  "Petra Sofia Sávio": "petrasofiasavio",
  "Marilia Piovesan": "mariliapiovesan",
  "Bill Sandre": "billsandreoficial",

@@ -637,6 +637,7 @@ MAINSTREAM = [
 ARTIST_LINKS = {
  "inky": [("Facebook", "https://www.facebook.com/Inkymusic")],
  "andrea-ribeiro": [("Instagram", "https://www.instagram.com/deiacassali/")],
+ "jenario": [("Instagram", "https://www.instagram.com/jenariofc/")],
 }
 # rádios musicais de destaque (dados conferidos na Wikipédia em 2026-11-14; links oficiais testados)
 RADIOS = [

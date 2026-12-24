@@ -171,7 +171,6 @@ Jerry Adriani
 Jessé
 João Donato
 Johnny Hooker
-Jojo Todynho
 Jonas Esticado
 Jorge Mautner
 Jorge Vercillo
@@ -288,7 +287,6 @@ MC Niack
 MC Pedrinho
 MC Pipokinha
 MC Poze do Rodo
-MC Rebecca
 MC Ryan SP
 MC Sapão
 MC Soffia
@@ -463,4 +461,17 @@ Zeca Baleiro
 Zezé Motta
 Zezo
 Andréa Ribeiro
+Bule-Bule
+Carmélia Alves
+Célia Sampaio
+Chico Gil
+DJ Alpiste
+Eduardo das Neves
+Ivanildo Vila Nova
+Jorge Veiga
+Mestre Toni Vargas
+Mestre Verequete
+Mestre Waldemar
+Otacílio Batista
+Rodger Rogério
 """

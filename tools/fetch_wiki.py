@@ -25,6 +25,109 @@ OK = {
 }
 
 
+# conferidos à mão: valem sobre qualquer resultado da busca. Título = artigo certo; None = não há artigo próprio
+# (a busca automática achava um homônimo), e o site usa a pesquisa da Wikipédia.
+EXCEPTIONS = {
+    "pt": {
+        "a:aldo-sena": "Aldo Sena",
+        "a:alexandre-levy": "Alexandre Levy",
+        "a:antonio-madureira": "Antônio Madureira",
+        "a:astafix": None,
+        "a:bule-bule": "Bule-Bule",
+        "a:carmelia-alves": "Carmélia Alves",
+        "a:chico-gil": "Chico Gil",
+        "a:claudio-santoro": "Claudio Santoro",
+        "a:dj-alpiste": "DJ Alpiste",
+        "a:dj-ws-da-igrejinha": "Ws da Igrejinha",
+        "a:domingos-caldas-barbosa": "Domingos Caldas Barbosa",
+        "a:dorsal-atlantica": "Dorsal Atlântica (banda)",
+        "a:dynho-alves": None,
+        "a:eduardo-das-neves": "Eduardo das Neves",
+        "a:francisco-braga": "Francisco Braga",
+        "a:girls": "Girls (grupo)",
+        "a:henrique-oswald": "Henrique Oswald",
+        "a:humberto-teixeira": "Humberto Teixeira",
+        "a:jocy-de-oliveira": "Jocy de Oliveira",
+        "a:jorge-antunes": "Jorge Antunes",
+        "a:jorge-veiga": "Jorge Veiga",
+        "a:lay": None,
+        "a:leopoldo-miguez": "Leopoldo Miguez",
+        "a:luis-alvares-pinto": "Luís Álvares Pinto",
+        "a:mestre-toni-vargas": "Mestre Toni Vargas",
+        "a:mestre-verequete": "Mestre Verequete",
+        "a:mestre-waldemar": "Mestre Waldemar",
+        "a:mondo-bizarro": None,
+        "a:new-age-travellers": None,
+        "a:otacilio-batista": "Otacílio",
+        "a:reacao-em-cadeia": "Reação em Cadeia (banda)",
+        "a:resgate": "Resgate (banda)",
+        "a:rodger-rogerio": "Rodger Rogério",
+        "a:soweto": "Soweto (banda)",
+        "a:tia-maria-do-jongo": "Tia Maria do Jongo",
+        "a:vieira-e-vieirinha": "Vieira & Vieirinha",
+        "a:virna-lisi": "Virna Lisi (banda)",
+        "m:dudu-marote": None,
+        "m:nico": None,
+        "m:samambaia": None,
+    },
+    "en": {
+        "a:aberdeen": None,
+        "a:alexandre-levy": "Alexandre Levy",
+        "a:amp": None,
+        "a:bhaskar": None,
+        "a:billy-goat": None,
+        "a:carmelia-alves": "Carmélia Alves",
+        "a:claudio-santoro": "Cláudio Santoro",
+        "a:domingos-caldas-barbosa": "Domingos Caldas Barbosa",
+        "a:dry": None,
+        "a:francisco-braga": "Francisco Braga",
+        "a:girls": None,
+        "a:henrique-oswald": "Henrique Oswald",
+        "a:humberto-teixeira": "Humberto Teixeira",
+        "a:jocy-de-oliveira": "Jocy de Oliveira",
+        "a:jorge-antunes": "Jorge Antunes (composer)",
+        "a:lay": None,
+        "a:leopoldo-miguez": "Leopoldo Miguez",
+        "a:loomer": None,
+        "a:magazine": None,
+        "a:malta": None,
+        "a:melody": "Melody (Brazilian singer)",
+        "a:mestre-waldemar": "Mestre Waldemar",
+        "a:monarco": None,
+        "a:moptop": "Moptop (band)",
+        "a:nervosa": "Nervosa (band)",
+        "a:pablo": None,
+        "a:panda": None,
+        "a:quasar": None,
+        "a:rancore": None,
+        "a:republica": None,
+        "a:rosana": None,
+        "a:strike": None,
+        "a:teto": None,
+        "a:the-shorts": None,
+        "a:the-snakes": None,
+        "a:tomate": None,
+        "m:joanna": "Joanna (singer)",
+        "m:johnny-hansen": None,
+        "m:lucas-silveira": None,
+        "m:nico": None,
+        "sh:astros": None,
+        "sh:globo-de-ouro": None,
+        "sh:the-voice-kids": "The Voice Kids (Brazilian TV series)",
+    },
+}
+
+
+def apply_exceptions(lang, out, keys):
+    """Troca ou retira o que a busca achou para as chaves de EXCEPTIONS; só mexe nas chaves pedidas."""
+    for key in keys:
+        if key in EXCEPTIONS[lang]:
+            out.pop(key, None)
+            if EXCEPTIONS[lang][key]:
+                out[key] = EXCEPTIONS[lang][key]
+    return out
+
+
 def api(lang, titles):
     q = urllib.parse.urlencode({"action": "query", "format": "json", "redirects": 1, "prop": "description|pageprops", "ppprop": "disambiguation", "titles": "|".join(titles)})
     req = urllib.request.Request(f"https://{lang}.wikipedia.org/w/api.php?{q}", headers={"User-Agent": UA})
@@ -86,7 +189,7 @@ def resolve(lang, items):
             if c in info and (kind in ("show", "award", "fest") and c == name or OK[lang].search(info[c][1] or "")):
                 out[key] = info[c][0]
                 break
-    return out
+    return apply_exceptions(lang, out, [key for key, _name, _kind in items])
 
 
 def main():

@@ -25,7 +25,7 @@ Clara Nunes|solo|samba-raiz|1966|MG|S||Primeira cantora brasileira a vender mais
 Alcione|solo|samba-raiz,samba-cancao|1972|MA|A||A "Marrom": "Não Deixe o Samba Morrer", "Você Me Vira a Cabeça".|The "Marrom": "Não Deixe o Samba Morrer", "Você Me Vira a Cabeça".
 Elza Soares|solo|samba-jazz,soul-brasileiro,nova-mpb|1959|RJ|S||Do samba sincopado dos anos 1960 à reinvenção em "A Mulher do Fim do Mundo" (2015); eleita a cantora do milênio pela BBC em 1999.|From 1960s syncopated samba to the reinvention of "A Mulher do Fim do Mundo" (2015); named singer of the millennium by the BBC in 1999.
 Jorge Aragão|solo|pagode|1976|RJ|A||Fundador do Fundo de Quintal e compositor de "Coisinha do Pai" e "Vou Festejar".|Fundo de Quintal founder and composer of "Coisinha do Pai" and "Vou Festejar".
-Arlindo Cruz|solo|pagode|1981|RJ|A||Banjo do Fundo de Quintal e autor de centenas de sambas: "Meu Lugar", "O Show Tem Que Continuar".|Fundo de Quintal's banjo and author of hundreds of sambas: "Meu Lugar", "O Show Tem Que Continuar".
+Arlindo Cruz|solo|pagode|1981|RJ|A||Banjo do Fundo de Quintal e autor de centenas de sambas: "Meu Lugar", "O Show Tem Que Continuar"; morreu em 2025.|Fundo de Quintal's banjo and author of hundreds of sambas: "Meu Lugar", "O Show Tem Que Continuar"; died in 2025.
 Fundo de Quintal|band|pagode|1980|RJ|S||Nascido no Cacique de Ramos, criou a linguagem do pagode com banjo, tantã e repique de mão.|Born at Cacique de Ramos, it created the language of pagode with banjo, tantã and hand repique.
 Zeca Pagodinho|solo|pagode,samba-raiz|1983|RJ|S||O sambista mais popular do Brasil: "Deixa a Vida Me Levar", "Verdade", "Vai Vadiar".|Brazil's most popular sambista: "Deixa a Vida Me Levar", "Verdade", "Vai Vadiar".
 Dona Ivone Lara|solo|samba-raiz|1965|RJ|A||Primeira mulher a compor samba-enredo para escola de samba; "Sonho Meu", "Alguém Me Avisou".|The first woman to write a samba-enredo for a samba school; "Sonho Meu", "Alguém Me Avisou".
@@ -37,7 +37,7 @@ Só Pra Contrariar|band|pagode-romantico|1989|MG|A||Com Alexandre Pires, o pagod
 Exaltasamba|band|pagode-romantico|1986|SP|A||Revelou Thiaguinho e Péricles: "Tá Vendo Aquela Lua", "Viver Sem Ti".|Revealed Thiaguinho and Péricles: "Tá Vendo Aquela Lua", "Viver Sem Ti".
 Thiaguinho|solo|pagode-romantico|2002|SP|A||Do Exaltasamba ao projeto "Tardezinha", o maior nome do pagode dos anos 2010–20.|From Exaltasamba to the "Tardezinha" project, the biggest pagode name of the 2010s–20s.
 Péricles|solo|pagode-romantico|1986|SP|A||Voz do Exaltasamba e carreira solo de sucesso.|Exaltasamba's voice and a successful solo career.
-Sorriso Maroto|band|pagode-romantico|1997|RJ|A||Pagode romântico carioca: "Sinais", "Ainda Gosto de Você".|Rio romantic pagode: "Sinais", "Ainda Gosto de Você".
+Sorriso Maroto|band|pagode-romantico|1997|RJ|A||Pagode romântico carioca: "Sinais", "Ainda Gosto de Você"; Grammy Latino 2025 por "Sorriso Eu Gosto No Pagode Vol. 3".|Rio romantic pagode: "Sinais", "Ainda Gosto de Você"; 2025 Latin Grammy for "Sorriso Eu Gosto No Pagode Vol. 3".
 Turma do Pagode|band|pagode-romantico|1995|SP|A||Pagode paulista: "Lancinho", "Deixa em Off".|São Paulo pagode: "Lancinho", "Deixa em Off".
 Ferrugem|solo|pagode-romantico,pagonejo|2014|RJ|A||Nova geração do pagode: "Pirata e Tesouro", "Climatizar".|Pagode's new generation: "Pirata e Tesouro", "Climatizar".
 Dilsinho|solo|pagode-romantico|2014|RJ|A||Pagode romântico: "Refém", "Péssimo Negócio".|Romantic pagode: "Refém", "Péssimo Negócio".
@@ -52,7 +52,7 @@ Nara Leão|solo|bossa-nova,mpb-classica,tropicalia|1963|ES|A||A "musa da bossa n
 Carlos Lyra|solo|bossa-nova|1958|RJ|A||"Minha Namorada", "Você e Eu", "Coisa Mais Linda".|"Minha Namorada", "Você e Eu", "Coisa Mais Linda".
 Roberto Menescal|solo|bossa-nova|1958|ES|A||"O Barquinho", "Rio" e violão da primeira geração.|"O Barquinho", "Rio" and the guitar of the first generation.
 Astrud Gilberto|solo|bossa-nova|1963|BA|A||A voz de "The Girl from Ipanema" no disco Getz/Gilberto; carreira internacional.|The voice of "The Girl from Ipanema" on Getz/Gilberto; an international career.
-Sérgio Mendes|solo|bossa-nova,jazz-brasileiro|1961|RJ|A||Brasil '66 e "Mas Que Nada" fizeram dele o brasileiro mais popular nos EUA; Grammy em 1992.|Brasil '66 and "Mas Que Nada" made him the most popular Brazilian in the US; a Grammy in 1992.
+Sérgio Mendes|solo|bossa-nova,jazz-brasileiro|1961|RJ|A||Brasil '66 e "Mas Que Nada" fizeram dele o brasileiro mais popular nos EUA; Grammy em 1993, por "Brasileiro".|Brasil '66 and "Mas Que Nada" made him the most popular Brazilian in the US; a Grammy in 1993, for "Brasileiro".
 Marcos Valle|solo|bossa-nova,soul-brasileiro|1963|RJ|A||"Samba de Verão" e, depois, o groove dos anos 1970 redescoberto por DJs.|"Samba de Verão" and, later, the 1970s groove rediscovered by DJs.
 Baden Powell|solo|bossa-nova,violao-brasileiro,afro-samba|1955|RJ|A||Violão de afro-sambas com Vinicius: "Berimbau", "Canto de Ossanha".|Afro-samba guitar with Vinicius: "Berimbau", "Canto de Ossanha".
 Toquinho|solo|bossa-nova,mpb-classica|1964|SP|A||Parceiro de Vinicius: "Aquarela", "Tarde em Itapuã", "O Caderno".|Vinicius's partner: "Aquarela", "Tarde em Itapuã", "O Caderno".
@@ -62,10 +62,10 @@ Leny Andrade|solo|bossa-nova,samba-jazz|1958|RJ|B||A "primeira-dama do jazz bras
 Bebel Gilberto|solo|bossa-nova,nova-mpb|1986|RJ|B||"Tanto Tempo" (2000) renovou a bossa nova para o público global.|"Tanto Tempo" (2000) renewed bossa nova for a global audience.
 Elis Regina|solo|mpb-classica|1961|RS|S||A "Pimentinha": a maior intérprete da MPB; "Arrastão", "Águas de Março", "Como Nossos Pais".|The "Pimentinha": MPB's greatest interpreter; "Arrastão", "Águas de Março", "Como Nossos Pais".
 Chico Buarque|solo|mpb-classica|1964|RJ|S||Compositor e escritor; "A Banda", "Construção", "Apesar de Você" driblou a censura.|Songwriter and novelist; "A Banda", "Construção", "Apesar de Você" dodged the censors.
-Caetano Veloso|solo|tropicalia,mpb-classica|1965|BA|S||Líder da Tropicália e um dos artistas mais influentes da América Latina: "Alegria, Alegria", "Sozinho".|Tropicália's leader and one of Latin America's most influential artists: "Alegria, Alegria", "Sozinho".
+Caetano Veloso|solo|tropicalia,mpb-classica|1965|BA|S||Líder da Tropicália e um dos artistas mais influentes da América Latina: "Alegria, Alegria", "Sozinho"; Grammy de Música Global em 2026.|Tropicália's leader and one of Latin America's most influential artists: "Alegria, Alegria", "Sozinho"; Global Music Grammy in 2026.
 Gilberto Gil|solo|tropicalia,mpb-classica,afoxe-ijexa|1962|BA|S||Tropicalista, ex-ministro da Cultura: "Aquele Abraço", "Andar com Fé", "Palco".|Tropicalist and former Minister of Culture: "Aquele Abraço", "Andar com Fé", "Palco".
 Gal Costa|solo|tropicalia,mpb-classica|1965|BA|S||A voz da Tropicália: "Baby", "Divino, Maravilhoso", "Chuva de Prata".|Tropicália's voice: "Baby", "Divino, Maravilhoso", "Chuva de Prata".
-Maria Bethânia|solo|mpb-classica|1965|BA|S||Intérprete dramática e irmã de Caetano: "Carcará", "Explode Coração".|Dramatic interpreter and Caetano's sister: "Carcará", "Explode Coração".
+Maria Bethânia|solo|mpb-classica|1965|BA|S||Intérprete dramática e irmã de Caetano: "Carcará", "Explode Coração"; Grammy de Música Global em 2026.|Dramatic interpreter and Caetano's sister: "Carcará", "Explode Coração"; Global Music Grammy in 2026.
 Tom Zé|solo|tropicalia|1968|BA|A||O tropicalista experimental redescoberto por David Byrne nos anos 1990.|The experimental tropicalist rediscovered by David Byrne in the 1990s.
 Milton Nascimento|solo|clube-da-esquina,mpb-classica|1967|MG|S||"Bituca": "Travessia", "Maria, Maria", "Canção da América"; admirado por Wayne Shorter e Herbie Hancock.|"Bituca": "Travessia", "Maria, Maria", "Canção da América"; admired by Wayne Shorter and Herbie Hancock.
 Djavan|solo|mpb-classica,soul-brasileiro|1975|AL|S||Harmonia sofisticada e suíngue: "Flor de Lis", "Oceano", "Sina".|Sophisticated harmony and swing: "Flor de Lis", "Oceano", "Sina".
@@ -80,10 +80,10 @@ Geraldo Azevedo|solo|mpb-classica|1972|PE|B||"Dia Branco", "Táxi Lunar".|"Dia B
 Elba Ramalho|solo|forro-pe-de-serra,mpb-classica|1979|PB|A||Voz do forró e da MPB nordestina: "Banho de Cheiro", "Bate Coração".|The voice of forró and northeastern MPB: "Banho de Cheiro", "Bate Coração".
 Gonzaguinha|solo|mpb-classica|1973|RJ|A||Filho de Luiz Gonzaga: "O Que É, O Que É?", "Explode Coração".|Luiz Gonzaga's son: "O Que É, O Que É?", "Explode Coração".
 João Bosco|solo|mpb-classica,samba-jazz|1972|MG|A||Com Aldir Blanc: "O Bêbado e a Equilibrista", "Kid Cavaquinho".|With Aldir Blanc: "O Bêbado e a Equilibrista", "Kid Cavaquinho".
-Ney Matogrosso|solo|mpb-classica,psicodelico|1971|MS|S||Do Secos & Molhados à carreira solo mais teatral da música brasileira.|From Secos & Molhados to the most theatrical solo career in Brazilian music.
+Ney Matogrosso|solo|mpb-classica,psicodelico|1971|MS|S||Do Secos & Molhados à carreira solo mais teatral da música brasileira; Grammy Latino 2026 pela canção "Viver e Morrer de Amor na América Latina", com Johnny Hooker.|From Secos & Molhados to the most theatrical solo career in Brazilian music; 2026 Latin Grammy for the song "Viver e Morrer de Amor na América Latina", with Johnny Hooker.
 Simone|solo|mpb-classica|1973|BA|B||"Então É Natal", "Começar de Novo".|"Então É Natal", "Começar de Novo".
 Fafá de Belém|solo|mpb-classica,carimbo|1975|PA|B||Voz do Pará na MPB: "Filho da Bahia", "Vermelho".|Pará's voice in MPB: "Filho da Bahia", "Vermelho".
-Nana Caymmi|solo|mpb-classica|1960|RJ|B||Intérprete de voz grave e filha de Dorival Caymmi.|Deep-voiced interpreter and Dorival Caymmi's daughter.
+Nana Caymmi|solo|mpb-classica|1960|RJ|B||Intérprete de voz grave e filha de Dorival Caymmi; morreu em 2025.|Deep-voiced interpreter and Dorival Caymmi's daughter; died in 2025.
 Luiz Melodia|solo|mpb-classica,soul-brasileiro|1973|RJ|B||"Pérola Negra", "Magrelinha".|"Pérola Negra", "Magrelinha".
 Marisa Monte|solo|nova-mpb,samba-raiz|1988|RJ|S||A grande voz da MPB dos anos 1990–2000; Tribalistas; "Ainda Bem", "Amor I Love You".|The great MPB voice of the 1990s–2000s; Tribalistas; "Ainda Bem", "Amor I Love You".
 Zélia Duncan|solo|nova-mpb,pop-rock|1990|RJ|B||"Catedral", "Pagu" com Rita Lee.|"Catedral", "Pagu" with Rita Lee.
@@ -94,13 +94,13 @@ Maria Rita|solo|nova-mpb,samba-raiz|2003|SP|B||Filha de Elis Regina; "A Festa", 
 Céu|solo|nova-mpb,soul-brasileiro|2005|SP|B||MPB eletrônica com reconhecimento internacional.|Electronic MPB with international recognition.
 Tulipa Ruiz|solo|nova-mpb|2010|SP|B||"Efêmera", "Pedrinho".|"Efêmera", "Pedrinho".
 Tim Bernardes|solo|nova-mpb,indie|2009|SP|B||Voz d'O Terno; "Recomeçar" (2017) e parceria com Fleet Foxes.|O Terno's voice; "Recomeçar" (2017) and a collaboration with Fleet Foxes.
-Liniker|solo|neo-soul,nova-mpb|2015|SP|A||Soul e MPB; primeira artista trans a vencer o Grammy Latino, por "Indigo Borboleta Anil".|Soul and MPB; the first trans artist to win a Latin Grammy, for "Indigo Borboleta Anil".
+Liniker|solo|neo-soul,nova-mpb|2015|SP|A||Soul e MPB; primeira artista trans a vencer o Grammy Latino, por "Indigo Borboleta Anil"; venceu mais três em 2025, com "Caju" e a canção "Veludo Marrom".|Soul and MPB; the first trans artist to win a Latin Grammy, for "Indigo Borboleta Anil"; three more followed in 2025, with "Caju" and the song "Veludo Marrom".
 Mallu Magalhães|solo|nova-mpb,indie|2007|SP|B||Revelada pelo MySpace aos 15 anos; "Você Não Presta", "Velha e Louca".|Revealed on MySpace at 15; "Você Não Presta", "Velha e Louca".
 Marcelo Jeneci|solo|nova-mpb|2010|SP|B||"Felicidade".|"Felicidade".
 Tiago Iorc|solo|nova-mpb,pop-alternativo|2008|DF|B||"Amei Te Ver", "Coisa Linda".|"Amei Te Ver", "Coisa Linda".
 Arnaldo Antunes|solo|nova-mpb,pop-rock|1982|SP|A||Dos Titãs aos Tribalistas e à poesia visual; "Saiba", "Socorro".|From Titãs to Tribalistas and visual poetry; "Saiba", "Socorro".
-Criolo|solo|rap-nacional,nova-mpb|1989|SP|S||"Nó na Orelha" (2011) uniu rap, samba e afrobeat: "Não Existe Amor em SP".|"Nó na Orelha" (2011) joined rap, samba and afrobeat: "Não Existe Amor em SP".
-Emicida|solo|rap-nacional|2008|SP|S||Das batalhas de rima à Laboratório Fantasma e "AmarElo" (2019).|From rap battles to the Laboratório Fantasma label and "AmarElo" (2019).
+Criolo|solo|rap-nacional,nova-mpb|1989|SP|S||"Nó na Orelha" (2011) uniu rap, samba e afrobeat: "Não Existe Amor em SP"; Grammy Latino 2026 por "Criolo, Amaro e Dino".|"Nó na Orelha" (2011) joined rap, samba and afrobeat: "Não Existe Amor em SP"; 2026 Latin Grammy for "Criolo, Amaro e Dino".
+Emicida|solo|rap-nacional|2008|SP|S||Das batalhas de rima à Laboratório Fantasma e "AmarElo" (2019); Grammy Latino 2026 por "Emicida Racional VL 2".|From rap battles to the Laboratório Fantasma label and "AmarElo" (2019); 2026 Latin Grammy for "Emicida Racional VL 2".
 Racionais MC's|band|rap-nacional|1988|SP|S||Mano Brown, Ice Blue, Edi Rock e KL Jay; "Sobrevivendo no Inferno" (1997) é o disco mais importante do rap brasileiro.|Mano Brown, Ice Blue, Edi Rock and KL Jay; "Sobrevivendo no Inferno" (1997) is the most important Brazilian rap album.
 Thaíde & DJ Hum|duo|rap-nacional|1988|SP|A||Pioneiros do rap paulistano: "Corpo Fechado", "Senhor Tempo Bom".|São Paulo rap pioneers: "Corpo Fechado", "Senhor Tempo Bom".
 Sabotage|solo|rap-nacional|2000|SP|A||"Rap É Compromisso" (2000); assassinado em 2003, tornou-se lenda.|"Rap É Compromisso" (2000); murdered in 2003, he became a legend.
@@ -182,19 +182,19 @@ Bonde do Tigrão|band|funk-melody,proibidao,tamborzao|2000|RJ|A||"Tchutchuca", "
 Tati Quebra Barraco|mc|proibidao,tamborzao|2000|RJ|A|divafunk|A primeira grande voz feminina do funk: "Boladona".|Funk's first great female voice: "Boladona".
 Mr. Catra|mc|proibidao,tamborzao|1995|RJ|A||O "pai do proibidão"; "Adultério".|The "father of proibidão"; "Adultério".
 Valesca Popozuda|mc|funk-pop|2001|RJ|A|divafunk|Da Gaiola das Popozudas a "Beijinho no Ombro" (2013).|From Gaiola das Popozudas to "Beijinho no Ombro" (2013).
-Anitta|solo|funk-pop,pop-contemporaneo|2010|RJ|S|divafunk,divapop|A artista brasileira mais global do século XXI: "Show das Poderosas", "Vai Malandra", "Envolver" (nº 1 global no Spotify, 2022).|The most global Brazilian artist of the 21st century: "Show das Poderosas", "Vai Malandra", "Envolver" (Spotify global No. 1, 2022).
+Anitta|solo|funk-pop,pop-contemporaneo|2010|RJ|S|divafunk,divapop|A artista brasileira mais global do século XXI: "Show das Poderosas", "Vai Malandra", "Envolver" (nº 1 global no Spotify, 2022); Grammy Latino 2026 por "EQUILIBRIVM".|The most global Brazilian artist of the 21st century: "Show das Poderosas", "Vai Malandra", "Envolver" (Spotify global No. 1, 2022); 2026 Latin Grammy for "EQUILIBRIVM".
 Ludmilla|solo|funk-pop,pop-contemporaneo,pagode|2012|RJ|S|divafunk,divapop|De MC Beyoncé a "Cheguei", "Din Din Din" e o projeto de pagode "Numanice"; Grammy Latino.|From MC Beyoncé to "Cheguei", "Din Din Din" and the pagode project "Numanice"; a Latin Grammy.
 Lexa|solo|funk-pop|2015|RJ|A|divafunk|"Sapequinha", "Combatchy".|"Sapequinha", "Combatchy".
 Iza|solo|pop-contemporaneo,neo-soul|2016|RJ|S|divafunk,divapop|"Pesadão", "Dona de Mim"; técnica do The Voice Brasil.|"Pesadão", "Dona de Mim"; a coach on The Voice Brasil.
 Pocah|solo|funk-pop|2015|RJ|B|divafunk|Ex-MC Pocahontas; "Não Sou Obrigada".|Formerly MC Pocahontas; "Não Sou Obrigada".
-Jojo Maronttinni|mc|funk-pop|2017|RJ|B|divafunk|"Que Tiro Foi Esse" (2017).|"Que Tiro Foi Esse" (2017).
+Jojo Todynho|mc|funk-pop|2017|RJ|B|divafunk|Cantora de "Que Tiro Foi Esse" (2017), também conhecida como Jojo Maronttinni.|Singer of "Que Tiro Foi Esse" (2017), also known as Jojo Maronttinni.
 Gloria Groove|solo|funk-pop,pop-lgbt|2016|SP|A|divafunk,divapop|Drag queen e rapper: "Coisa Boa", "A Queda", "Vermelho".|Drag queen and rapper: "Coisa Boa", "A Queda", "Vermelho".
 Melody|solo|funk-pop|2015|SP|B|divafunk|Fenômeno infantil do funk que cresceu com a internet: "Assalto Perigoso".|A child funk phenomenon who grew up online: "Assalto Perigoso".
 Dani Russo|solo|funk-pop|2016|SP|B|divafunk|Funk e pop das redes sociais.|Funk and pop from social media.
 Tati Zaqui|mc|funk-pop|2015|SP|B|divafunk|"Parará Tibum".|"Parará Tibum".
 MC Bella|mc|funk-pop|2015|SP|B|divafunk|Funk pop.|Funk pop.
 Mirella Fernandez|mc|funk-pop|2018|SP|B|divafunk|Funk pop.|Funk pop.
-Rebecca|mc|funk-pop|2017|RJ|B|divafunk|"Cai de Boca", "Combatchy".|"Cai de Boca", "Combatchy".
+Rebecca|mc|funk-pop|2017|RJ|B|divafunk|MC carioca do funk pop, também creditada como MC Rebecca: "Cai de Boca", "Combatchy".|Rio funk-pop MC, also credited as MC Rebecca: "Cai de Boca", "Combatchy".
 MC Henny|mc|funk-pop|2018|SP|B|divafunk|Funk pop.|Funk pop.
 MC Lya|mc|funk-pop|2018|SP|B|divafunk|Funk pop.|Funk pop.
 Aretuza Lovi|solo|funk-pop,pop-lgbt|2016|GO|B|divafunk|Drag queen; "Joga Bunda" com Pabllo Vittar e Gloria Groove.|Drag queen; "Joga Bunda" with Pabllo Vittar and Gloria Groove.
@@ -232,7 +232,7 @@ Pedro Sampaio|dj|funk-pop,electro-funk|2018|RJ|A||DJ do funk pop: "Dançarina", 
 Dennis DJ|dj|funk-pop,electro-funk,funknejo|2000|RJ|A||Do Furacão 2000 ao pop global: "Tá OK" remix, "Vamos Beber".|From Furacão 2000 to global pop: "Tá OK" remix, "Vamos Beber".
 Rennan da Penha|dj|funk-150|2014|RJ|B||Criador do Baile da Gaiola e do 150 BPM.|Creator of Baile da Gaiola and the 150 BPM sound.
 DJ Arana|dj|mandelao|2019|SP|B||Pioneiro do mandelão e da bruxaria.|A pioneer of mandelão and bruxaria.
-DJ Ws da Igrejinha|dj|mandelao|2021|SP|B||"Tropa do Bruxo" (2023).|"Tropa do Bruxo" (2023).
+DJ Ws da Igrejinha|dj|mandelao||MG|B||DJ e produtor de funk nascido em Belo Horizonte; "Baile do Bruxo" (2023), com a Tropa do Bruxo.|A funk DJ and producer born in Belo Horizonte; "Baile do Bruxo" (2023), with Tropa do Bruxo.
 Tropkillaz|duo|electro-funk,funk-pop|2011|SP|B||Produtores de "Vai Malandra"; eletrônica e funk no exterior.|Producers of "Vai Malandra"; electronics and funk abroad.
 Luiz Gonzaga|solo|baiao,xote-xaxado|1941|PE|S||O "Rei do Baião": "Asa Branca" (1947), "Baião", "Olha pro Céu"; inventou o trio de sanfona, zabumba e triângulo.|The "King of Baião": "Asa Branca" (1947), "Baião", "Olha pro Céu"; invented the accordion, zabumba and triangle trio.
 Jackson do Pandeiro|solo|forro-pe-de-serra,coco-embolada|1953|PB|S||O "Rei do Ritmo": coco, forró e suíngue; "Chiclete com Banana".|The "King of Rhythm": coco, forró and swing; "Chiclete com Banana".
@@ -254,10 +254,10 @@ Wesley Safadão|solo|forro-eletronico,universitario,forronejo|2007|CE|S||Do Garo
 Xand Avião|solo|forro-eletronico|2002|CE|B||Ex-Aviões do Forró em carreira solo.|Former Aviões do Forró, solo career.
 Solange Almeida|solo|forro-eletronico|2002|CE|B||Ex-Aviões do Forró.|Formerly of Aviões do Forró.
 Barões da Pisadinha|band|piseiro|2015|BA|A||"Recairei", "Basta Você Me Ligar": o piseiro invade o país na pandemia.|"Recairei", "Basta Você Me Ligar": piseiro sweeps the country in the pandemic.
-João Gomes|solo|piseiro|2020|PE|A||"Meu Pedaço de Pecado", "Dengo"; o piseiro romântico.|"Meu Pedaço de Pecado", "Dengo"; romantic piseiro.
+João Gomes|solo|piseiro|2020|PE|A||"Meu Pedaço de Pecado", "Dengo"; o piseiro romântico; Grammys Latinos de 2025 e 2026 por "Dominguinho" e "Dominguinho Vol. 2", com Mestrinho e Jota.pê.|"Meu Pedaço de Pecado", "Dengo"; romantic piseiro; Latin Grammys in 2025 and 2026 for "Dominguinho" and "Dominguinho Vol. 2", with Mestrinho and Jota.pê.
 Zé Vaqueiro|solo|piseiro|2020|PE|B||"Volta Comigo BB", "Letícia".|"Volta Comigo BB", "Letícia".
 Tarcísio do Acordeon|solo|piseiro|2020|CE|B||"Cabeça Branca" com João Gomes.|"Cabeça Branca" with João Gomes.
-Mestrinho|solo|forro-pe-de-serra|2005|SE|B||Sanfoneiro de Dominguinhos a Maria Bethânia.|Accordionist from Dominguinhos to Maria Bethânia.
+Mestrinho|solo|forro-pe-de-serra|2005|SE|B||Sanfoneiro de Dominguinhos a Maria Bethânia; Grammys Latinos de 2025 e 2026 por "Dominguinho" e "Dominguinho Vol. 2", com João Gomes e Jota.pê.|Accordionist from Dominguinhos to Maria Bethânia; Latin Grammys in 2025 and 2026 for "Dominguinho" and "Dominguinho Vol. 2", with João Gomes and Jota.pê.
 Capiba|solo|frevo|1930|PE|A||Compositor de frevos-canção: "Madeira Que Cupim Não Rói".|Composer of frevo-canção: "Madeira Que Cupim Não Rói".
 Nelson Ferreira|solo|frevo|1920|PE|B||"Evocação nº 1".|"Evocação nº 1".
 Spok Frevo Orquestra|band|frevo,jazz-brasileiro|2001|PE|B||Frevo instrumental com linguagem de jazz.|Instrumental frevo with a jazz vocabulary.
@@ -282,7 +282,7 @@ Ilê Aiyê|collective|samba-reggae|1974|BA|A||O primeiro bloco afro de Salvador,
 Timbalada|collective|samba-reggae,axe-music|1991|BA|A||Carlinhos Brown e os timbaus do Candeal: "Beija-Flor", "Margarida Perfumada".|Carlinhos Brown and the timbaus of Candeal: "Beija-Flor", "Margarida Perfumada".
 Carlinhos Brown|solo|samba-reggae,axe-music||BA|S||Percussionista, compositor e produtor; Timbalada e Tribalistas; "Maria Caipirinha".|Percussionist, composer and producer; Timbalada and Tribalistas; "Maria Caipirinha".
 Margareth Menezes|solo|axe-music,samba-reggae|1988|BA|A||"Faraó", "Elegibô"; ministra da Cultura desde 2023.|"Faraó", "Elegibô"; Minister of Culture since 2023.
-Netinho|solo|axe-music|1991|BA|B||"Milla", "Preta".|"Milla", "Preta".
+Netinho|solo|axe-music|1991|BA|B||"Milla", "Preta"; morreu em 2026.|"Milla", "Preta"; died in 2026.
 É o Tchan|band|pagode-baiano|1992|BA|S||Coreografias e "Segura o Tchan": o pagode baiano dos anos 1990.|Choreographies and "Segura o Tchan": 1990s pagode baiano.
 Harmonia do Samba|band|pagode-baiano|1993|BA|A||Xanddy; "Vem Neném".|Xanddy; "Vem Neném".
 Psirico|band|pagode-baiano|2001|BA|A||Márcio Victor; "Lepo Lepo" (2013) rodou o mundo.|Márcio Victor; "Lepo Lepo" (2013) went global.
@@ -290,7 +290,7 @@ Léo Santana|solo|pagode-baiano|2007|BA|A||Ex-Parangolé; "Santinha", "Zona de P
 Parangolé|band|pagode-baiano|2000|BA|B||Pagode baiano.|Pagode baiano.
 Pablo|solo|arrocha|2005|BA|A||O "Rei do Arrocha": "Fui Fiel", "Porque Homem Não Chora".|The "King of Arrocha": "Fui Fiel", "Porque Homem Não Chora".
 Tierry|solo|arrocha,universitario|2010|BA|B||"Rita", "Cracudo".|"Rita", "Cracudo".
-BaianaSystem|band|axe-music,reggae-brasileiro|2009|BA|A||Guitarra baiana, dub e ativismo: "Playsom", "Lucro (Descomprimindo)".|Guitarra baiana, dub and activism: "Playsom", "Lucro (Descomprimindo)".
+BaianaSystem|band|axe-music,reggae-brasileiro|2009|BA|A||Guitarra baiana, dub e ativismo: "Playsom", "Lucro (Descomprimindo)"; Grammy Latino 2025 por "O Mundo Dá Voltas".|Guitarra baiana, dub and activism: "Playsom", "Lucro (Descomprimindo)"; 2025 Latin Grammy for "O Mundo Dá Voltas".
 Dodô & Osmar|duo|trio-eletrico|1950|BA|S||Inventaram o trio elétrico e a guitarra baiana no carnaval de 1950.|Invented the trio elétrico and the guitarra baiana at the 1950 carnival.
 Babado Novo|band|axe-music|2001|BA|B||Revelou Claudia Leitte.|Revealed Claudia Leitte.
 Cheiro de Amor|band|axe-music|1980|BA|B||Carla Visi, depois Alinne Rosa.|Carla Visi, later Alinne Rosa.
@@ -320,7 +320,7 @@ Clara Valverde|solo|pop-contemporaneo|2018|SP|B|divapop|Pop.|Pop.
 Marina Sena|solo|pop-alternativo,nova-mpb|2019|MG|A|divapop|"Por Supuesto" (2021), "Que Tal", "Tudo Pra Amar Você".|"Por Supuesto" (2021), "Que Tal", "Tudo Pra Amar Você".
 Duda Beat|solo|pop-alternativo|2018|PE|B||"Sinto Muito" (2018); a "sofrência pop".|"Sinto Muito" (2018); "sofrência pop".
 Jão|solo|pop-alternativo|2016|SP|A||"Idiota", "Pirata", "Me Lambe"; turnês de estádio nos anos 2020.|"Idiota", "Pirata", "Me Lambe"; stadium tours in the 2020s.
-Urias|solo|pop-lgbt,funk-pop|2019|MG|B||Pop e funk de Uberlândia; "Fúria" (2022).|Pop and funk from Uberlândia; "Fúria" (2022).
+Urias|solo|pop-lgbt,funk-pop|2019|MG|B||Pop e funk de Uberlândia; "Fúria" (2022); Grammy Latino 2026 por "Carranca".|Pop and funk from Uberlândia; "Fúria" (2022); 2026 Latin Grammy for "Carranca".
 Harmony Cats|group|disco-dance|1976|RJ|B|girlgroup|"Amigo É", "Deixa".|"Amigo É", "Deixa".
 Frenéticas|group|disco-dance|1977|RJ|A|girlgroup|Seis mulheres da discoteca Frenetic Dancing Days: "Perigosa", "Dancin' Days".|Six women from the Frenetic Dancing Days disco: "Perigosa", "Dancin' Days".
 A Patotinha|group|infantil|1978|RJ|B|girlgroup|"Natal Numa Discotheque", "Melô dos Patins".|"Natal Numa Discotheque", "Melô dos Patins".
@@ -347,8 +347,8 @@ Br'oz|group|teen-pop|2003|SP|B|boyband|Boyband do Popstars 2003.|Boy band from P
 Dominó|group|teen-pop|1984|SP|A|boyband|A primeira grande boyband brasileira, criada por Gugu Liberato.|Brazil's first big boy band, created by Gugu Liberato.
 Polegar|group|teen-pop|1989|SP|B|boyband|Boyband dos anos 1980–90 com Rafael Ilha.|1980s–90s boy band with Rafael Ilha.
 Twister|group|teen-pop|1999|SP|B|boyband|"Quarenta Graus".|"Quarenta Graus".
-P9|group|teen-pop|2013|SP|B|boyband|Boyband dos anos 2010.|A 2010s boy band.
-Chitãozinho & Xororó|duo|sertanejo-romantico,caipira|1969|PR|S||Modernizaram o sertanejo com "Fio de Cabelo" (1982) e "Evidências"; abriram o gênero para o pop.|Modernized sertanejo with "Fio de Cabelo" (1982) and "Evidências"; opened the genre to pop.
+P9|group|teen-pop|2013|RJ|B|boyband|Boyband dos anos 2010.|A 2010s boy band.
+Chitãozinho & Xororó|duo|sertanejo-romantico,caipira|1969|PR|S||Modernizaram o sertanejo com "Fio de Cabelo" (1982) e "Evidências"; abriram o gênero para o pop; Grammy Latino 2025 por "José & Durval".|Modernized sertanejo with "Fio de Cabelo" (1982) and "Evidências"; opened the genre to pop; 2025 Latin Grammy for "José & Durval".
 Tonico & Tinoco|duo|caipira|1942|SP|S||A dupla caipira mais longeva e vendida: "Tristeza do Jeca", "Chico Mineiro".|The longest-lived and best-selling caipira duo: "Tristeza do Jeca", "Chico Mineiro".
 Tião Carreiro & Pardinho|duo|caipira|1961|SP|S||Criadores do pagode de viola: "Pagode em Brasília", "Rei do Gado".|Creators of the pagode de viola: "Pagode em Brasília", "Rei do Gado".
 Inezita Barroso|solo|caipira|1951|SP|A||Guardiã da música caipira; apresentou o "Viola, Minha Viola" na TV Cultura por décadas.|Guardian of caipira music; hosted "Viola, Minha Viola" on TV Cultura for decades.
@@ -365,7 +365,7 @@ João Paulo & Daniel|duo|sertanejo-romantico|1985|SP|A||"Estou Apaixonado"; Dani
 Bruno & Marrone|duo|sertanejo-romantico|1994|GO|S||"Dormi na Praça", "Vida Vazia"; a dupla mais longeva do romântico.|"Dormi na Praça", "Vida Vazia"; the longest-running romantic duo.
 Rionegro & Solimões|duo|sertanejo-romantico|1989|MG|B||"Peão Apaixonado", "Frio da Madrugada".|"Peão Apaixonado", "Frio da Madrugada".
 Roberta Miranda|solo|sertanejo-romantico|1986|PB|A||A "rainha do sertanejo": "Majestade, o Sabiá", "Vá com Deus".|The "queen of sertanejo": "Majestade, o Sabiá", "Vá com Deus".
-Rick & Renner|duo|sertanejo-romantico|1991|GO|A||"Ela É Demais", "Filha".|"Ela É Demais", "Filha".
+Rick & Renner|duo|sertanejo-romantico|1991|GO|A||"Ela É Demais", "Filha"; Rick morreu em 2026.|"Ela É Demais", "Filha"; Rick died in 2026.
 Edson & Hudson|duo|sertanejo-romantico,rocknejo|1995|SP|B||"Azul", "Foi Deus".|"Azul", "Foi Deus".
 Amado Batista|solo|brega-romantico,sertanejo-romantico|1975|GO|A||"Secretária", "Princesa"; brega romântico de milhões de discos.|"Secretária", "Princesa"; romantic brega with millions of records.
 Matogrosso & Mathias|duo|sertanejo-romantico|1976|MS|B||"Chico Mineiro", "Pensamentos".|"Chico Mineiro", "Pensamentos".
@@ -388,7 +388,7 @@ Maiara & Maraisa|duo|feminejo||MT|S||"10%", "Medo Bobo"; com Marília, as "Patro
 Simone & Simaria|duo|feminejo||BA|A||"Meu Violão e o Nosso Cachorro", "Loka".|"Meu Violão e o Nosso Cachorro", "Loka".
 Simone Mendes|solo|feminejo|2023|BA|A||Carreira solo após Simone & Simaria: "Erro Gostoso".|Solo career after Simone & Simaria: "Erro Gostoso".
 Naiara Azevedo|solo|feminejo|2011|PR|B||"50 Reais".|"50 Reais".
-Lauana Prado|solo|feminejo,rocknejo|2016|GO|A||"Cobaia", "Escrito nas Estrelas".|"Cobaia", "Escrito nas Estrelas".
+Lauana Prado|solo|feminejo,rocknejo|2016|GO|A||"Cobaia", "Escrito nas Estrelas"; Grammy Latino 2026 por "Raiz BH".|"Cobaia", "Escrito nas Estrelas"; 2026 Latin Grammy for "Raiz BH".
 Ana Castela|solo|agronejo|2021|MS|S||A "Boiadeira": "Pipoco", "Nosso Quadro"; o agronejo dos anos 2020.|The "Boiadeira": "Pipoco", "Nosso Quadro"; the agronejo of the 2020s.
 Luan Pereira|solo|agronejo|2021|MS|A||"Dentro da Hilux", "Entra na Defender".|"Dentro da Hilux", "Entra na Defender".
 Zé Felipe|solo|agronejo,funk-pop|2014|GO|A||Filho de Leonardo; "Senta Danada", "Malvada".|Leonardo's son; "Senta Danada", "Malvada".
@@ -404,14 +404,14 @@ Odair José|solo|brega-romantico|1970|GO|A||"Pare de Tomar a Pílula", censurado
 Wando|solo|brega-romantico|1973|MG|A||"Fogo e Paixão", "Moça"; as calcinhas no palco.|"Fogo e Paixão", "Moça"; the underwear thrown on stage.
 Agnaldo Timóteo|solo|brega-romantico|1964|MG|B||"Meu Grito".|"Meu Grito".
 Nelson Ned|solo|brega-romantico|1964|MG|B||"Tudo Passará"; sucesso em toda a América Latina.|"Tudo Passará"; a hit across Latin America.
-Lindomar Castilho|solo|brega-romantico|1965|SP|B||Brega dos anos 1970.|1970s brega.
+Lindomar Castilho|solo|brega-romantico|1965|SP|B||Brega dos anos 1970; morreu em 2025.|1970s brega; died in 2025.
 Fernando Mendes|solo|brega-romantico|1973|RJ|B||"Cadeira de Rodas".|"Cadeira de Rodas".
 Banda Calypso|band|calypso|1999|PA|S||Joelma e Chimbinha: do Pará para o país inteiro com milhões de cópias independentes.|Joelma and Chimbinha: from Pará to the whole country with millions of independent copies.
 Joelma|solo|calypso|2015|PA|A||Carreira solo após a Banda Calypso.|Solo career after Banda Calypso.
 Gaby Amarantos|solo|tecnobrega|2000|PA|S||A "Beyoncé do Pará": "Ex Mai Love", tema de novela em 2012; técnica do The Voice.|The "Beyoncé of Pará": "Ex Mai Love", soap theme in 2012; a coach on The Voice.
 Gang do Eletro|band|tecnobrega|2009|PA|B||Tecnobrega eletrônico de Belém.|Electronic tecnobrega from Belém.
 Pinduca|solo|carimbo|1973|PA|S||O "Rei do Carimbó": "Sinhá Pureza".|The "King of Carimbó": "Sinhá Pureza".
-Dona Onete|solo|carimbo|2012|PA|A||Começou a carreira aos 73 anos; "No Meio do Pitiú", carimbó chamegado.|Started her career at 73; "No Meio do Pitiú", "chamegado" carimbó.
+Dona Onete|solo|carimbo|2012|PA|A||Lançou o primeiro disco aos 73 anos; "No Meio do Pitiú", carimbó chamegado.|Released her first album at 73; "No Meio do Pitiú", "chamegado" carimbó.
 Mestre Vieira|solo|guitarrada|1978|PA|A||Inventor da guitarrada paraense.|Inventor of Pará's guitarrada.
 Beto Barbosa|solo|lambada|1988|PA|A||O "Rei da Lambada": "Adocica", "Preta".|The "King of Lambada": "Adocica", "Preta".
 Aline Barros|solo|louvor|1992|RJ|S||A maior cantora gospel do país; Grammys Latinos; "Ressuscita-me".|The country's biggest gospel singer; Latin Grammys; "Ressuscita-me".
@@ -419,12 +419,12 @@ Fernandinho|solo|louvor|2000|RJ|A||"Uma Nova História", "Caia Fogo".|"Uma Nova 
 Thalles Roberto|solo|louvor|2008|RJ|A||"Arde Outra Vez", "Casa do Pai".|"Arde Outra Vez", "Casa do Pai".
 Gabriela Rocha|solo|louvor|2012|SP|A||"Lugar Secreto", "Me Atraiu".|"Lugar Secreto", "Me Atraiu".
 Anderson Freire|solo|louvor|2012|MG|A||"Raridade" (2013).|"Raridade" (2013).
-Diante do Trono|collective|louvor|1998|MG|S||Ana Paula Valadão; a maior gravação gospel do mundo em 2003 (2 milhões de pessoas).|Ana Paula Valadão; the world's largest gospel recording in 2003 (2 million people).
+Diante do Trono|collective|louvor|1998|MG|S||Ana Paula Valadão; gravação de 2003 no Campo de Marte, em São Paulo, com público divulgado de 2 milhões de pessoas.|Ana Paula Valadão; a 2003 recording at Campo de Marte, in São Paulo, with a reported audience of 2 million.
 Cassiane|solo|gospel-pentecostal|1980|RJ|A||A "rainha da música gospel": "Hino da Vitória".|The "queen of gospel music": "Hino da Vitória".
 Bruna Karla|solo|gospel-pentecostal|2006|RJ|B||"Advogado Fiel".|"Advogado Fiel".
 Damares|solo|gospel-pentecostal|1999|SP|B||"Diamante".|"Diamante".
 Isadora Pompeo|solo|louvor|2017|RS|B||Da internet para o gospel pop.|From the internet to gospel pop.
-Preto no Branco|band|louvor|2012|PR|B||"Ninguém Explica Deus".|"Ninguém Explica Deus".
+Preto no Branco|band|louvor|2015|MG|B||"Ninguém Explica Deus".|"Ninguém Explica Deus".
 Kemuel|band|louvor|2015|RJ|B||Louvor contemporâneo.|Contemporary worship.
 Padre Marcelo Rossi|solo|musica-catolica|1998|SP|S||"Músicas para Louvar ao Senhor" (1998) vendeu mais de 3 milhões; a "aeróbica do Senhor".|"Músicas para Louvar ao Senhor" (1998) sold over 3 million; the "Lord's aerobics".
 Padre Fábio de Melo|solo|musica-catolica|2003|MG|A||Cantor e escritor católico: "Humano Demais".|Catholic singer and writer: "Humano Demais".
@@ -465,10 +465,10 @@ Carlos Dafé|solo|soul-brasileiro|1977|RJ|B||"Pra Que Vou Recordar".|"Pra Que Vo
 Ed Motta|solo|soul-brasileiro,jazz-brasileiro|1988|RJ|A||Sobrinho de Tim Maia; "Manuel", "Colombina"; soul e jazz AOR.|Tim Maia's nephew; "Manuel", "Colombina"; soul and AOR jazz.
 Paula Lima|solo|neo-soul|1999|SP|B||Soul e samba-funk paulistano.|São Paulo soul and samba-funk.
 Wilson Simonal|solo|soul-brasileiro,samba-jazz,sambalanco,samba-soul|1961|RJ|A||O "pilantragem": "Mamãe Passou Açúcar em Mim", "País Tropical".|The "pilantragem" swing: "Mamãe Passou Açúcar em Mim", "País Tropical".
-Hermeto Pascoal|solo|jazz-brasileiro|1958|AL|S||O "Bruxo": multi-instrumentista gravado por Miles Davis; "Bebê", "Chorinho pra Ele".|The "Sorcerer": a multi-instrumentalist recorded by Miles Davis; "Bebê", "Chorinho pra Ele".
+Hermeto Pascoal|solo|jazz-brasileiro|1958|AL|S||O "Bruxo": multi-instrumentista gravado por Miles Davis; "Bebê", "Chorinho pra Ele"; morreu em 2025.|The "Sorcerer": a multi-instrumentalist recorded by Miles Davis; "Bebê", "Chorinho pra Ele"; died in 2025.
 Egberto Gismonti|solo|jazz-brasileiro|1969|RJ|S||Violão e piano na ECM: "Dança das Cabeças", "Sol do Meio Dia".|Guitar and piano on ECM: "Dança das Cabeças", "Sol do Meio Dia".
 Airto Moreira|solo|jazz-brasileiro|1964|SP|S||Baterista e percussionista de Miles Davis, Weather Report e Return to Forever.|Drummer and percussionist with Miles Davis, Weather Report and Return to Forever.
-Flora Purim|solo|jazz-brasileiro|1964|RJ|A||Cantora do Return to Forever; cinco indicações ao Grammy.|Singer of Return to Forever; five Grammy nominations.
+Flora Purim|solo|jazz-brasileiro|1964|RJ|A||Cantora do Return to Forever; três indicações ao Grammy.|Singer of Return to Forever; three Grammy nominations.
 Naná Vasconcelos|solo|jazz-brasileiro|1967|PE|S||Berimbau e percussão com Pat Metheny e Egberto; oito vezes melhor percussionista da Down Beat.|Berimbau and percussion with Pat Metheny and Egberto; eight-time best percussionist in Down Beat.
 Azymuth|band|fusion-brasileira|1973|RJ|S||Jazz-funk cultuado por DJs: "Jazz Carnival", "Light as a Feather".|Jazz-funk revered by DJs: "Jazz Carnival", "Light as a Feather".
 Eumir Deodato|solo|fusion-brasileira|1964|RJ|A||"Also Sprach Zarathustra (2001)" venceu o Grammy em 1974; produtor de Kool & the Gang.|"Also Sprach Zarathustra (2001)" won a Grammy in 1974; producer for Kool & the Gang.
@@ -479,7 +479,7 @@ Raul de Souza|solo|jazz-brasileiro|1965|RJ|B||Trombonista do jazz brasileiro e a
 Dom Um Romão|solo|jazz-brasileiro|1960|RJ|B||Baterista do Weather Report e de Sérgio Mendes.|Drummer with Weather Report and Sérgio Mendes.
 Uakti|band|jazz-brasileiro|1978|MG|A||Instrumentos inventados em PVC e vidro; gravou com Philip Glass.|Invented instruments in PVC and glass; recorded with Philip Glass.
 André Mehmari|solo|jazz-brasileiro|1995|SP|B||Pianista e compositor do jazz e do erudito.|Pianist and composer in jazz and classical music.
-Trio Corrente|band|jazz-brasileiro|2001|SP|B||Grammy Latino com Paquito D'Rivera (2014).|Latin Grammy with Paquito D'Rivera (2014).
+Trio Corrente|band|jazz-brasileiro|2001|SP|B||Grammy e Grammy Latino em 2014 com "Song for Maura", ao lado de Paquito D'Rivera.|A Grammy and a Latin Grammy in 2014 with "Song for Maura", alongside Paquito D'Rivera.
 Banda Mantiqueira|band|jazz-brasileiro|1991|SP|B||Big band paulistana.|São Paulo big band.
 Heitor Villa-Lobos|solo|classica-nacionalista|1910|RJ|S||O maior compositor brasileiro: "Bachianas Brasileiras", "Choros", "Floresta do Amazonas".|Brazil's greatest composer: "Bachianas Brasileiras", "Choros", "Floresta do Amazonas".
 Carlos Gomes|solo|classica-romantica|1861|SP|S||"O Guarani" (1870) estreou no Scala de Milão.|"O Guarani" (1870) premiered at La Scala in Milan.

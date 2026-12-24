@@ -61,8 +61,8 @@ Cachorro Grande|band|garage,rock-gaucho|1999|RS|B||Revivalismo sixties/seventies
 Matanza|band|punk,rock-comico|1996|RJ|B||Criou o "countrycore": hardcore, metal e imagética de faroeste.|Created "countrycore": hardcore, metal and Western imagery.
 Velhas Virgens|band|rock-comico|1986|SP|B||Independente e longeva, humor adulto e rock de bar com público fiel.|Independent and long-lived, adult humour and bar rock with a loyal crowd.
 O Terço|band|progressivo,psicodelico|1968|RJ|B||Pilar do prog dos anos 1970: psicodelia, rock rural e "Criaturas da Noite".|A pillar of 1970s prog: psychedelia, rural rock and "Criaturas da Noite".
-A Cor do Som|band|psicodelico|1977|BA|B||Rock com frevo, baião e choro, nascido no entorno dos Novos Baianos.|Rock with frevo, baião and choro, born around Novos Baianos.
-Voluntários da Pátria|band|pos-punk|1981|SP|B||Primeiro pós-punk brasileiro com proposta estética clara, em São Paulo.|The first Brazilian post-punk with a clear aesthetic, in São Paulo.
+A Cor do Som|band|psicodelico|1977|RJ|B||Rock com frevo, baião e choro, nascido no entorno dos Novos Baianos.|Rock with frevo, baião and choro, born around Novos Baianos.
+Voluntários da Pátria|band|pos-punk|1982|SP|B||Primeiro pós-punk brasileiro com proposta estética clara, em São Paulo.|The first Brazilian post-punk with a clear aesthetic, in São Paulo.
 Carne Doce|band|indie|2013|GO|B||Indie de lirismo afiado; "Tônus" figurou entre os melhores do ano.|Indie with sharp lyricism; "Tônus" ranked among the year's best.
 Boogarins|band|psicodelico,indie|2012|GO|B||Psicodelia moderna com alcance internacional desde o primeiro disco; o "Tame Impala brasileiro".|Modern psychedelia with international reach from the first album; the "Brazilian Tame Impala".
 Far From Alaska|band|stoner,rock-alternativo|2012|RN|B|en|Stoner/alt-rock pesado, nascida em Natal e radicada em São Paulo; presença constante em festivais.|Heavy stoner/alt-rock, born in Natal and based in São Paulo; a festival regular.
@@ -114,14 +114,14 @@ Jerry Adriani|solo|jovem-guarda|1964|SP|A||Ídolo romântico da Jovem Guarda.|Jo
 Ronnie Von|solo|jovem-guarda,psicodelico|1966|RJ|A||O "Príncipe"; "A Máquina Voadora" (1970) é cult psicodélico.|The "Prince"; "A Máquina Voadora" (1970) is a psychedelic cult record.
 Ed Wilson|solo|jovem-guarda|1960|RJ|B||"Telefonema", "Biquini de Bolinha Amarelinha".|"Telefonema", "Biquini de Bolinha Amarelinha".
 Os Baobás|band|jovem-guarda,garage|1965|SP|B||Garage da Jovem Guarda: "Pintada de Preto".|Jovem Guarda garage: "Pintada de Preto".
-Som Imaginário|band|progressivo,clube-da-esquina|1970|MG|B||Banda de Milton Nascimento; "Feira Moderna".|Milton Nascimento's band; "Feira Moderna".
-Lô Borges|solo|clube-da-esquina|1972|MG|A||"O Trem Azul", "Paisagem da Janela", "Um Girassol da Cor do Seu Cabelo".|"O Trem Azul", "Paisagem da Janela", "Um Girassol da Cor do Seu Cabelo".
+Som Imaginário|band|progressivo,clube-da-esquina|1970|RJ|B||Banda de Milton Nascimento; "Feira Moderna".|Milton Nascimento's band; "Feira Moderna".
+Lô Borges|solo|clube-da-esquina|1972|MG|A||"O Trem Azul", "Paisagem da Janela", "Um Girassol da Cor do Seu Cabelo"; morreu em 2025.|"O Trem Azul", "Paisagem da Janela", "Um Girassol da Cor do Seu Cabelo"; died in 2025.
 Beto Guedes|solo|clube-da-esquina|1971|MG|A||"Amor de Índio", "Sol de Primavera", "O Sal da Terra".|"Amor de Índio", "Sol de Primavera", "O Sal da Terra".
 14 Bis|band|clube-da-esquina,pop-rock|1979|MG|A||"Planeta Sonho", "Linda Juventude", "Todo Azul do Mar".|"Planeta Sonho", "Linda Juventude", "Todo Azul do Mar".
 Bacamarte|band|progressivo|1974|RJ|B||"Depois do Fim" (1983), clássico do prog brasileiro.|"Depois do Fim" (1983), a Brazilian prog classic.
 Bixo da Seda|band|progressivo,rock-gaucho|1976|RS|B||Prog gaúcho dos anos 1970.|1970s prog from Rio Grande do Sul.
 A Bolha|band|psicodelico,hard-rock|1965|RJ|B||Psicodelia e hard dos anos 1970.|1970s psychedelia and hard rock.
-O Peso|band|hard-rock,psicodelico|1971|RJ|B||Hard rock pioneiro.|Pioneering hard rock.
+O Peso|band|hard-rock,psicodelico|1971|CE|B||Hard rock pioneiro.|Pioneering hard rock.
 Ave Sangria|band|psicodelico|1969|PE|B||Psicodelia pernambucana dos anos 1970.|1970s psychedelia from Pernambuco.
 Módulo 1000|band|psicodelico|1969|RJ|B||"Não Fale com Paredes" (1972), cult psicodélico.|"Não Fale com Paredes" (1972), a psychedelic cult record.
 Marina Lima|solo|pop-rock|1977|RJ|A||"Fullgás" (1984) abriu espaço para mulheres no pop rock.|"Fullgás" (1984) opened room for women in pop rock.
@@ -164,7 +164,7 @@ Impavid Colossus|band|grunge,hard-rock|2019|SP|B|en|Grunge/hard rock em inglês.
 Loomer|band|shoegaze|2008|SP|B||Shoegaze paulistano.|São Paulo shoegaze.
 Lupe de Lupe|band|shoegaze|2009|MG|B||Shoegaze/noise mineiro.|Shoegaze/noise from Minas.
 Marianaa|band|shoegaze|2014|SP|B||Shoegaze.|Shoegaze.
-Gorduratrans|band|shoegaze|2015|SP|B||Shoegaze/noise.|Shoegaze/noise.
+Gorduratrans|band|shoegaze|2015|RJ|B||Shoegaze/noise.|Shoegaze/noise.
 Magnólia|band|shoegaze|2019|SP|B||Shoegaze.|Shoegaze.
 Maquinas|band|shoegaze|2015|SP|B||Shoegaze.|Shoegaze.
 Eliminadorzinho|band|shoegaze|2016|SP|B||Shoegaze.|Shoegaze.
@@ -248,7 +248,7 @@ A Banda Mais Bonita da Cidade|band|indie|2009|PR|B||"Oração" viralizou em 2011
 Maglore|band|indie,rock-alternativo|2009|BA|B||Rock alternativo, MPB e folk: "Café com Pão".|Alternative rock, MPB and folk: "Café com Pão".
 Suricato|band|indie|2009|RJ|B||Rodrigo Suricato; "Um Certo Alguém" com Lulu Santos.|Rodrigo Suricato; "Um Certo Alguém" with Lulu Santos.
 Plutão Já Foi Planeta|band|indie|2013|PB|B||Indie da Paraíba.|Indie from Paraíba.
-Young Lights|band|indie,rock-alternativo|2013|SP|B|en|Alternativo/folk em inglês.|Alternative/folk in English.
+Young Lights|band|indie,rock-alternativo|2013|MG|B|en|Alternativo/folk em inglês.|Alternative/folk in English.
 Banda do Mar|band|indie|2014|SP|B||Mallu Magalhães, Marcelo Camelo e Fred Ferreira.|Mallu Magalhães, Marcelo Camelo and Fred Ferreira.
 O Grilo|band|indie,ska|2016|SP|B||"Serenata Existencialista", "Sambinha".|"Serenata Existencialista", "Sambinha".
 Dani Bessa|solo|indie|2019|SP|B||Indie pop.|Indie pop.
@@ -296,7 +296,7 @@ Hardneja Sertacore|band|hardcore,rock-comico,rocknejo|2005|SP|B||Hardcore com se
 Devotos|band|hardcore,manguebeat|1988|PE|B||Hardcore do Alto José do Pinho, Recife.|Hardcore from Alto José do Pinho, Recife.
 Mundo Livre S/A|band|manguebeat|1984|PE|A||Fred Zero Quatro; "Samba Esquema Noise" (1994).|Fred Zero Quatro; "Samba Esquema Noise" (1994).
 Strike|band|pop-punk|2003|MG|B||Pop punk, skate punk e rap rock de Juiz de Fora: "Aquela História".|Pop punk, skate punk and rap rock from Juiz de Fora: "Aquela História".
-Dibob|band|pop-punk,ska|2001|SP|B||Pop punk/ska.|Pop punk/ska.
+Dibob|band|pop-punk,ska|2001|RJ|B||Pop punk/ska.|Pop punk/ska.
 Fake Number|band|pop-punk,emo|2006|SP|B||"Aquela Música", "Primeira Lembrança".|"Aquela Música", "Primeira Lembrança".
 Replace|band|pop-punk|2006|SP|B||"Ponto de Paz".|"Ponto de Paz".
 Minerva|band|pop-punk|2015|SP|B||Pop punk.|Pop punk.
@@ -315,7 +315,7 @@ Medulla|band|rock-alternativo|2012|SP|B||"Eterno Retorno".|"Eterno Retorno".
 Felipe Dylon|solo|pop-rock|2003|RJ|B||Ídolo teen: "Musa do Verão".|Teen idol: "Musa do Verão".
 Brava|band|pop-rock|2004|SP|B||"Todo Mundo Quer Cuidar de Mim".|"Todo Mundo Quer Cuidar de Mim".
 K-Sis|group|pop-rock|2006|SP|B||"Beijos, Blues e Poesia".|"Beijos, Blues e Poesia".
-P.O.Box|band|rap-rock|1997|SP|B||"Papo de Jacaré".|"Papo de Jacaré".
+P.O.Box|band|rap-rock|1997|GO|B||"Papo de Jacaré".|"Papo de Jacaré".
 Rock Rocket|band|punk|2001|SP|B||Punk rock.|Punk rock.
 Envydust|band|metalcore|2003|SP|B||Metalcore.|Metalcore.
 Drive.in|band|metalcore|2005|SP|B||Post-hardcore.|Post-hardcore.
@@ -379,11 +379,11 @@ Pequena Morte|band|ska|2005|MG|B||Ska de Belo Horizonte.|Ska from Belo Horizonte
 Skavarone|band|ska|2005|GO|B||Ska, rocksteady e reggae de Goiás.|Ska, rocksteady and reggae from Goiás.
 Virna Lisi|band|rock-comico|1989|SP|B||Rock cômico paulistano.|São Paulo comic rock.
 Rogério Skylab|solo|rock-comico|1991|RJ|B||Humor negro e canções escrachadas.|Dark humour and outrageous songs.
-Baba Cósmica|band|rock-comico|1994|MG|B||Rock cômico mineiro.|Comic rock from Minas.
+Baba Cósmica|band|rock-comico|1994|RJ|B||Rock cômico carioca.|Comic rock from Rio.
 Maria do Relento|band|rock-comico|1994|SP|B||Rock cômico.|Comic rock.
 Os Ostras|band|rock-comico|1994|SP|B||Rock cômico.|Comic rock.
 U.D.R.|band|rock-comico|2003|SP|B||Rock cômico.|Comic rock.
-Pedra Letícia|band|rock-comico|2005|SP|B||"Em Plena Lua de Mel", "Eu Não Toco Raul".|"Em Plena Lua de Mel", "Eu Não Toco Raul".
+Pedra Letícia|band|rock-comico|2005|GO|B||"Em Plena Lua de Mel", "Eu Não Toco Raul".|"Em Plena Lua de Mel", "Eu Não Toco Raul".
 Exclusive Os Cabides|band|rock-comico|2018|SP|B||Rock cômico retrô.|Retro comic rock.
 André Prando|solo|jovem-guarda|2011|ES|B||Rockabilly contemporâneo.|Contemporary rockabilly.
 Morcegula|band|jovem-guarda|2023|SP|B||Rock'n'roll retrô.|Retro rock'n'roll.

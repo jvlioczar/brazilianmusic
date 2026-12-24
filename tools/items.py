@@ -27,6 +27,10 @@ WIKI_FIX = {"m:luciano-carlos-cunha": "https://pt.wikipedia.org/wiki/Luciano_Car
             "m:roberta-martinelli": "https://pt.wikipedia.org/wiki/Roberta_Martinelli"}
 
 
+# fichas que mudaram de endereço: slug antigo -> id da ficha que ficou (o build grava uma página de redirecionamento)
+REDIRECTS = {"jojo-maronttinni": "jojo-todynho", "mc-rebecca": "rebecca", "ws-da-igrejinha": "dj-ws-da-igrejinha"}
+
+
 def wiki_for(lang, key, name, extra):
     """Artigo confirmado (tools/fetch_wiki.py) ou, sem confirmação, uma busca com qualificador (nunca um 'go' às cegas)."""
     if key in WIKI_FIX:
@@ -138,7 +142,7 @@ ALIASES = {"mc kevin o chris": "kevin o chris", "valeska popozuda": "valesca pop
            "sergio mendes & brasil '66": "sergio mendes", "brasil '66": "sergio mendes", "frejat": "frejat", "roberto frejat": "frejat",
            "pedra leticia": "pedra leticia", "turma do balao magico": "a turma do balao magico",
            "mr catra": "mr. catra", "os havaianos": "os hawaianos", "biel": "mc biel", "dennis": "dennis dj", "mc loma": "mc loma e as gemeas lacracao",
-           "melody": "melody", "mc melody": "melody", "the clevers": "os incriveis", "menos e mais": "grupo menos e mais", "ws da igrejinha": "ws da igrejinha"}
+           "melody": "melody", "mc melody": "melody", "the clevers": "os incriveis", "menos e mais": "grupo menos e mais", "ws da igrejinha": "dj ws da igrejinha", "jojo maronttinni": "jojo todynho"}
 
 
 def slugify(s):

@@ -3,7 +3,7 @@
 realities, mídia e textos da interface. Tuplas (pt, en) em todo texto bilíngue."""
 
 SITE = "https://brazilianmusic.biblioverse.org"
-BUILT = "2026-11-14"
+BUILT = "2026-12-24"
 
 # ──────────────────────────────────────────────────────────────────────────────
 # FAMÍLIAS DE GÊNEROS
@@ -131,7 +131,7 @@ FAMILIES = [
    dict(id="ostentacao", name=("Funk ostentação", "Funk ostentação"), since=2011, blurb=("São Paulo, 2011–14: carros, grifes e champanhe com MC Guimê, MC Daleste e MC Livinho.", "São Paulo, 2011–14: cars, brands and champagne with MC Guimê, MC Daleste and MC Livinho.")),
    dict(id="funk-150", name=("Funk 150 BPM", "150 BPM funk"), since=2014, blurb=("Rennan da Penha e o Baile da Gaiola aceleraram o funk carioca; Kevin o Chris é o nome principal.", "Rennan da Penha and Baile da Gaiola sped up funk carioca; Kevin o Chris is the main name.")),
    dict(id="rasteirinha", name=("Rasteirinha", "Rasteirinha"), since=2012, blurb=("Funk mais lento, com balanço de reggaeton e dancehall, nascido nas favelas do Rio no início dos anos 2010; 'Fuleragem', de MC WM, é o hino.", "Slower funk with a reggaeton and dancehall sway, born in Rio's favelas in the early 2010s; MC WM's 'Fuleragem' is its anthem.")),
-   dict(id="mandelao", name=("Mandelão / bruxaria", "Mandelão / bruxaria"), since=2019, blurb=("O funk paulista dos anos 2020: graves distorcidos, 'automotivo', DJs como Arana e Ws da Igrejinha, MCs como Ryan SP e IG.", "São Paulo funk of the 2020s: distorted bass, 'automotivo', DJs such as Arana and Ws da Igrejinha, MCs such as Ryan SP and IG.")),
+   dict(id="mandelao", name=("Mandelão / bruxaria", "Mandelão / bruxaria"), since=2019, blurb=("O funk paulista dos anos 2020: graves distorcidos, 'automotivo', DJs como Arana, MCs como Ryan SP e IG.", "São Paulo funk of the 2020s: distorted bass, 'automotivo', DJs such as Arana, MCs such as Ryan SP and IG.")),
    dict(id="brega-funk", name=("Brega funk", "Brega funk"), since=2016, blurb=("Recife misturou brega e funk; 'Envolvimento' (MC Loma, 2018) virou febre nacional.", "Recife mixed brega and funk; 'Envolvimento' (MC Loma, 2018) became a national craze."), fusion=("brega + funk", "brega + funk")),
    dict(id="funk-pop", name=("Funk pop", "Funk pop"), since=2013, blurb=("O funk nas paradas globais: Anitta, Ludmilla, Pedro Sampaio, Dennis DJ, Kevinho.", "Funk on global charts: Anitta, Ludmilla, Pedro Sampaio, Dennis DJ, Kevinho."), fusion=("funk + pop", "funk + pop")),
   ],
@@ -202,7 +202,7 @@ FAMILIES = [
    dict(id="carimbo", name=("Carimbó", "Carimbó"), since=1800, blurb=("Dança e ritmo do Pará, com tambores curimbó; Pinduca e Dona Onete.", "Dance and rhythm from Pará, with curimbó drums; Pinduca and Dona Onete.")),
    dict(id="guitarrada", name=("Guitarrada", "Guitarrada"), since=1978, blurb=("Guitarra instrumental paraense criada por Mestre Vieira: carimbó, cumbia e surf music.", "Instrumental guitar music from Pará created by Mestre Vieira: carimbó, cumbia and surf music."), fusion=("carimbó + cumbia + surf music", "carimbó + cumbia + surf music")),
    dict(id="lambada", name=("Lambada", "Lambada"), since=1976, blurb=("Do Pará e da Bahia para o mundo em 1989 (Kaoma); Beto Barbosa é o rei.", "From Pará and Bahia to the world in 1989 (Kaoma); Beto Barbosa is the king."), fusion=("carimbó + guitarrada + cumbia + merengue", "carimbó + guitarrada + cumbia + merengue")),
-   dict(id="lambadao", name=("Lambadão", "Lambadão"), since=1999, blurb=("A lambada acelerada da Baixada Cuiabana: em Poconé (MT), músicos misturaram lambada, carimbó, siriri e rasqueado. Estrela Dalva, Os Maninhos, Chico Gil.", "The sped-up lambada of the Cuiabá lowlands: in Poconé (Mato Grosso), musicians mixed lambada, carimbó, siriri and rasqueado. Estrela Dalva, Os Maninhos, Chico Gil."), fusion=("lambada + siriri + rasqueado", "lambada + siriri + rasqueado")),
+   dict(id="lambadao", name=("Lambadão", "Lambadão"), since=1985, blurb=("A lambada acelerada da Baixada Cuiabana, nascida nos anos 1980: em Poconé (MT), músicos misturaram lambada, carimbó, siriri e rasqueado. Estrela Dalva, Os Maninhos, Chico Gil.", "The sped-up lambada of the Cuiabá lowlands, born in the 1980s: in Poconé (Mato Grosso), musicians mixed lambada, carimbó, siriri and rasqueado. Estrela Dalva, Os Maninhos, Chico Gil."), fusion=("lambada + siriri + rasqueado", "lambada + siriri + rasqueado")),
    dict(id="calypso", name=("Calypso paraense", "Pará calypso"), since=1999, blurb=("A Banda Calypso de Joelma e Chimbinha vendeu milhões sem gravadora.", "Joelma and Chimbinha's Banda Calypso sold millions without a label.")),
    dict(id="tecnobrega", name=("Tecnobrega", "Tecnobrega"), since=2002, blurb=("Produção eletrônica caseira e aparelhagens de som gigantes em Belém; Gaby Amarantos, Gang do Eletro.", "Home-made electronic production and giant sound systems in Belém; Gaby Amarantos, Gang do Eletro."), fusion=("brega + música eletrônica", "brega + electronic music")),
   ],

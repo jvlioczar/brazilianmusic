@@ -762,6 +762,32 @@ def page_404(pg):
     URLS.pop()
 
 
+def write_redirects():
+    """Endereços antigos de fichas unificadas (IT.REDIRECTS): página mínima com canonical e noindex, fora do sitemap."""
+    names = {a["id"]: a["name"] for a in ARTISTS}
+    for lang in ("en", "pt"):
+        d = IT.DIRS[lang]["a"]
+        prefix = "pt/" if lang == "pt" else ""
+        for old, new in IT.REDIRECTS.items():
+            assert new in names and old not in names, (old, new)
+            url = f"{SITE}/{prefix}{d}/{new}.html"
+            label = "Esta página mudou para" if lang == "pt" else "This page has moved to"
+            doc = f"""<!doctype html>
+<html lang="{UI[lang]["html"]}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(names[new])}</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="{url}">
+<meta http-equiv="refresh" content="0; url={new}.html">
+</head>
+<body><p>{label} <a href="{new}.html">{e(names[new])}</a>.</p></body>
+</html>
+"""
+            open(os.path.join(ROOT, *(["pt"] if lang == "pt" else []), d, f"{old}.html"), "w", encoding="utf8", newline="\n").write(doc)
+
+
 def footer_tiles():
     svg = strip(99, "#012169", ["#fedd00", "#007d36", "#ffffff"], cols=48, cls="foot").replace('<svg class="foot"', '<svg xmlns="http://www.w3.org/2000/svg"', 1)
     svg = svg.replace(" aria-hidden=\"true\" role=\"img\">", ">", 1)  # rodapé estático, sem animação
@@ -794,6 +820,7 @@ def main():
         page_about(pg)
         page_privacy(pg)
         page_404(pg)
+    write_redirects()
     # sitemap / robots / manifest / CNAME
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf8", newline="\n") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n')

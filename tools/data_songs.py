@@ -999,7 +999,7 @@ FUNK_SONGS = """
 2023|Tá Ok|Kevin o Chris
 2023|Faz um Vuk Vuk|Kevin O Chris, DJ Nk da Serra
 2023|Os Menino Tá Com o Pacote|MC PH, DJ Murillo, LT, Solanno, Frank
-2023|Tropa do Bruxo|Baile do Bruxo, DJ Ws da Igrejinha, Triz, SMU, MC Menor Thalis, R10
+2023|Baile do Bruxo|Tropa do Bruxo, DJ Ws da Igrejinha, Triz, SMU, MC Menor Thalis, R10
 2023|Vai Novinha Ah, Ah, Ah|DJ Dyamante e Mano Walter
 2023|Noite Fria|MC IG e MC Pipokinha
 2024|The Box Medley Funk 2|DJ Oreia, MC Brinquedo, MC Tuto, MC Laranjinha, MC Cebezinho

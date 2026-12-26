@@ -9,9 +9,9 @@
   color-scheme:light dark;
 }
 @media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--paper:#073a1d;--paper2:#0a4a25;--ink:#f6fbf3;--ink2:#c9e3d1;--line:#2a7a46;--card:#11502a;--shadow:none;--shadow2:none;--azul:#1b48c9;--verde-tx:#8fe6b0;--cx:color-mix(in srgb,var(--c) 45%,#fff);}
+  :root:not([data-theme="light"]){--paper:#073a1d;--paper2:#0a4a25;--ink:#f6fbf3;--ink2:#c9e3d1;--line:#2a7a46;--card:#11502a;--shadow:none;--shadow2:none;--azul:#1b48c9;--verde-tx:#8fe6b0;--cx:color-mix(in srgb,var(--c) 38%,#fff);}
 }
-:root[data-theme="dark"]{--paper:#073a1d;--paper2:#0a4a25;--ink:#f6fbf3;--ink2:#c9e3d1;--line:#2a7a46;--card:#11502a;--shadow:none;--shadow2:none;--azul:#1b48c9;--verde-tx:#8fe6b0;--cx:color-mix(in srgb,var(--c) 45%,#fff);}
+:root[data-theme="dark"]{--paper:#073a1d;--paper2:#0a4a25;--ink:#f6fbf3;--ink2:#c9e3d1;--line:#2a7a46;--card:#11502a;--shadow:none;--shadow2:none;--azul:#1b48c9;--verde-tx:#8fe6b0;--cx:color-mix(in srgb,var(--c) 38%,#fff);}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;overflow-x:hidden}
@@ -230,12 +230,12 @@ p{margin:0 0 1em}
 .fam-mosaic{width:100%;aspect-ratio:6/8;border-radius:var(--r);display:block;max-height:420px}
 @media (max-width:900px){.fam-grid{grid-template-columns:1fr}.fam-mosaic{aspect-ratio:6/2;max-height:160px}}
 .fam-head .wrap{position:relative;z-index:1}
-.fam-head .back{color:#fff;text-decoration:none;opacity:.9}
-.fam-code{font-size:3rem;font-weight:500;opacity:.35;margin-top:10px;line-height:1}
+.fam-head .back{color:#fff;text-decoration:none}
+.fam-code{font-size:3rem;font-weight:500;opacity:.75;margin-top:10px;line-height:1}
 .fam-head h1{margin:0 0 14px}
-.fam-head .lead{color:#fff;opacity:.95;max-width:860px}
+.fam-head .lead{color:#fff;max-width:860px}
 .facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 18px;font-size:.92rem}
-.facts span{opacity:.9}.facts b{font-weight:800}
+.facts b{font-weight:800}
 .like-tag{background:rgba(0,0,0,.22);border-radius:var(--r2);padding:14px 18px;max-width:860px;display:flex;gap:14px;align-items:baseline}
 .like-tag p{margin:0}
 .like-tag .mono{flex:none}
@@ -257,7 +257,7 @@ p{margin:0 0 1em}
 .sub-arts>summary .mono{opacity:.7}
 .sub-arts>summary::after{content:"";width:6px;height:6px;margin-left:2px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .25s var(--ease)}
 .sub-arts[open]>summary::after{transform:translateY(1px) rotate(225deg)}
-.sub-arts>summary:hover,.sub-arts>summary:focus-visible{background:var(--cx);color:#fff}
+.sub-arts>summary:hover,.sub-arts>summary:focus-visible{background:var(--cx);color:var(--paper)}
 .sub-arts .chips{margin-top:12px}
 .decades{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
 .dec h3{margin:0 0 8px;color:var(--cx)}
@@ -384,7 +384,7 @@ footer .wrap{display:grid;grid-template-columns:1fr auto;gap:18px 30px;align-ite
 /* ── páginas de itens ───────────────────────────────────────── */
 .item-head{padding:44px 0 36px}
 .item-head h1{font-size:clamp(2rem,4.6vw,3.5rem);margin-bottom:12px}
-.item-kicker{opacity:.9;margin:12px 0 6px}
+.item-kicker{margin:12px 0 6px}
 .item-kicker a,.fam-head .facts a{color:#fff;text-decoration:underline;text-underline-offset:3px}
 .item-mosaic{width:100%;max-width:240px;aspect-ratio:1;border-radius:var(--r);display:block;margin-left:auto}
 @media (max-width:900px){.item-mosaic{max-width:none;aspect-ratio:auto;height:90px;margin:0}}
@@ -488,3 +488,15 @@ footer>.tstrip.foot-tiles{height:44px;width:100%;width:round(down,100%,44px);max
 /* convite escrito para o diretório no fim das páginas de família */
 .dir-tip a{font-weight:700;color:var(--verde-tx);text-decoration:underline;text-underline-offset:3px}
 .tstrip.card-strip,.tstrip.head-strip,svg.mosaic.fam-mosaic,svg.mosaic.item-mosaic,svg.mosaic.hero-mosaic,footer>.tstrip{border-radius:0}
+
+/* contraste: a cor da família em texto pequeno, um pouco mais escura no tema claro (o --cx precisa ser calculado em cada bloco que define --c) */
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]) [style*="--c:"]{--cx:color-mix(in srgb,var(--c) 82%,#000)}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) [style*="--c:"]{--cx:color-mix(in srgb,var(--c) 38%,#fff)}}
+:root[data-theme="light"] [style*="--c:"]{--cx:color-mix(in srgb,var(--c) 82%,#000)}
+:root[data-theme="dark"] [style*="--c:"]{--cx:color-mix(in srgb,var(--c) 38%,#fff)}
+
+/* área de toque mínima de 24 px nos links das listas */
+.songlist a,.songs a,.album h3 a,.album .meta a{display:inline-block;min-width:24px;min-height:24px;line-height:24px}
+
+/* listas longas: o navegador só desenha o que está perto da tela; o texto continua no HTML, na busca da página e nos leitores de tela */
+#agrid .acard{content-visibility:auto;contain-intrinsic-size:auto 260px}

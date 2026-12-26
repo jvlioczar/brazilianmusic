@@ -5,7 +5,7 @@
 ROCK_SONGS = """
 1954|Neurastênico|Betinho e Seu Conjunto
 1955|Ronda das Horas|Heleninha Silveira
-1956|Enrolando o Rock|Betinho e Seu Conjunto; Cauby Peixoto
+1957|Enrolando o Rock|Betinho e Seu Conjunto
 1957|Rock 'N' Roll Em Copacabana|Cauby Peixoto
 1958|Here's The Blue Jean Rockers|The Blue Jean Rockers
 1959|Estúpido Cupido|Celly Campello
@@ -37,11 +37,11 @@ ROCK_SONGS = """
 1965|Amar Você|Renato e Seus Blue Caps
 1966|Alguém na Multidão|Golden Boys
 1966|Gatinha Manhosa|Erasmo Carlos
-1966|Pobre Menina|Lilian Wilson; Ed Wilson
-1966|Devolva-me|Lilian Wilson; Ed Wilson
+1966|Pobre Menina|Leno e Lílian
+1966|Devolva-me|Leno e Lílian
 1966|Theme for Young Lovers|The Jet Blacks
 1966|Pintada de Preto|Os Baobás
-1967|A Minha Menina|Os Mutantes
+1968|A Minha Menina|Os Mutantes
 1967|Coração de Papel|Sérgio Reis
 1967|Era Um Garoto Que Como Eu Amava os Beatles e os Rolling Stones|Os Incríveis
 1967|És Meu Amor|Jerry Adriani
@@ -55,11 +55,11 @@ ROCK_SONGS = """
 1968|Me Deixa em Paz|Raulzito e os Panteras
 1969|Carolina, Carol Bela|Os Brazões
 1969|Sentado À Beira do Caminho|Erasmo Carlos; Roberto Carlos
-1969|Andança|Golden Boys
-1969|A Distância|Os Brasas
+1968|Andança|Beth Carvalho; Golden Boys
+1968|A Distância|Os Brasas
 1970|Ando Meio Desligado|Os Mutantes
 1970|Feira Moderna|Som Imaginário
-1970|Anjo da Guarda|Made in Brazil
+1974|Anjo da Guarda|Made in Brazil
 1971|É Preciso Dar Um Jeito, Meu Amigo|Erasmo Carlos
 1971|Doce, Doce Amor|Jerry Adriani
 1971|Sempre Existe Alguém|Trio Ternura
@@ -67,11 +67,11 @@ ROCK_SONGS = """
 1972|A Menina Dança|Novos Baianos
 1972|Um Girassol da Cor do Seu Cabelo|Lô Borges
 1972|O Trem Azul|Lô Borges
-1972|Agora Só Falta Você|Rita Lee; Tutti Frutti
+1975|Agora Só Falta Você|Rita Lee; Tutti Frutti
 1972|Paisagem da Janela|Lô Borges
 1972|Balada do Louco|Os Mutantes
 1972|Calibre|Lô Borges
-1972|Esse Tal de Roque Enrow|Rita Lee; Tutti Frutti
+1975|Esse Tal de Roque Enrow|Rita Lee; Tutti Frutti
 1972|Trem de Doido|Lô Borges
 1972|Cavaleiro de Aruanda|Ronnie Von
 1972|Hey Girl|Lee Jackson
@@ -83,15 +83,15 @@ ROCK_SONGS = """
 1974|Medo da Chuva|Raul Seixas
 1974|Sociedade Alternativa|Raul Seixas
 1974|O Trem das 7|Raul Seixas
-1974|Fala|Secos & Molhados
+1973|Fala|Secos & Molhados
 1974|É Preciso Saber Viver|Roberto Carlos
 1974|Será Que Eu Vou Virar Bolor?|Arnaldo Baptista
-1974|Tão Longe de Mim|Os Brazões
+1969|Tão Longe de Mim|Os Brazões
 1974|Conto Contigo|Moto Perpétuo
 1974|Lady Jane|A Barca do Sol
 1975|Tente Outra Vez|Raul Seixas
 1975|Ovelha Negra|Rita Lee
-1975|A Maça|Raul Seixas
+1975|A Maçã|Raul Seixas
 1975|Vou Morar No Ar|Casa das Máquinas
 1975|Hey Amigo|O Terço
 1975|Lar de Maravilhas|Casa das Máquinas
@@ -104,9 +104,9 @@ ROCK_SONGS = """
 1977|O Dia em que a Terra Parou|Raul Seixas
 1977|Amigo|Roberto Carlos
 1977|É Proibido Fumar|A Bolha
-1978|Menino do Rio|Baby do Brasil
+1979|Menino do Rio|Baby do Brasil
 1978|Amor de Índio|Beto Guedes
-1978|Zanzibar (As Cores)|A Cor do Som
+1980|Zanzibar (As Cores)|A Cor do Som
 1979|Mania de Você|Rita Lee
 1979|Sol de Primavera|Beto Guedes
 1980|Lança Perfume|Rita Lee
@@ -124,7 +124,7 @@ ROCK_SONGS = """
 1981|Minha Vida É Rock 'n' Roll|Made In Brazil
 1982|Tempos Modernos|Lulu Santos
 1982|Você Não Soube Me Amar|Blitz
-1982|Eva|Rádio Táxi
+1983|Eva|Rádio Táxi
 1982|Linda Juventude|14 Bis
 1982|De Repente Califórnia|Lulu Santos
 1982|Todo Amor Que Houver Nessa Vida|Barão Vermelho
@@ -132,9 +132,9 @@ ROCK_SONGS = """
 1982|Lindo Balão Azul|Moraes Moreira; Baby do Brasil
 1982|Garota Dourada|Rádio Táxi
 1982|Erva Venenosa|Herva Doce
-1982|Pânico em S.P.|Inocentes
+1986|Pânico em S.P.|Inocentes
 1982|Columbia|Patrulha do Espaço
-1983|Apenas Mais Uma de Amor|Lulu Santos
+1992|Apenas Mais Uma de Amor|Lulu Santos
 1983|Menina Veneno|Ritchie
 1983|Pintura Íntima|Kid Abelha
 1983|A Dois Passos do Paraíso|Blitz
@@ -144,15 +144,15 @@ ROCK_SONGS = """
 1983|A Vida Tem Dessas Coisas|Ritchie
 1983|Desculpe o Auê|Rita Lee
 1983|Todo Azul do Mar|14 Bis
-1983|Tudo Azul|Lulu Santos
+1984|Tudo Azul|Lulu Santos
 1983|Betty Frígida|Blitz
 1983|Sou Boy|Magazine
 1983|Por Que Não Eu?|Kid Abelha
-1983|Perdidos na Selva|Gang 90 e as Absurdettes
+1981|Perdidos na Selva|Gang 90 e as Absurdettes
 1983|Bete Morreu|Camisa de Vênus
 1983|Tic Tic Nervoso|Magazine
 1983|Smog Alado|Bacamarte
-1984|Cama e Mesa|Roberto Carlos
+1981|Cama e Mesa|Roberto Carlos
 1984|Bete Balanço|Barão Vermelho
 1984|Whisky a Go-Go|Roupa Nova
 1984|Sonífera Ilha|Titãs
@@ -165,16 +165,16 @@ ROCK_SONGS = """
 1984|Mesmo Que Seja Eu|Marina Lima
 1984|Chuva de Prata|Roupa Nova
 1984|Eu Não Matei Joana d'Arc|Camisa de Vênus
-1984|Serão Extra|Dr. Silvana & Cia.
+1985|Serão Extra|Dr. Silvana & Cia.
 1984|Ska|Os Paralamas do Sucesso
-1984|Weekend|Blitz
+1983|Weekend|Blitz
 1984|Um Amor de Verão|Rádio Táxi
 1984|Taca a Mãe pra Ver se Quica|Dr. Silvana & Cia.
 1984|Crucificados pelo Sistema|Ratos de Porão
 1984|Verdades e Mentiras|Voluntários da Pátria
 1985|Exagerado|Cazuza
 1985|Será|Legião Urbana
-1985|Meu Erro|Os Paralamas do Sucesso
+1984|Meu Erro|Os Paralamas do Sucesso
 1985|Codinome Beija-Flor|Cazuza
 1985|Ainda É Cedo|Legião Urbana
 1985|Olhar 43|RPM
@@ -190,21 +190,21 @@ ROCK_SONGS = """
 1985|Lágrimas e Chuva|Kid Abelha
 1985|Amante Profissional|Herva Doce
 1985|Nós Vamos Invadir Sua Praia|Ultraje a Rigor
-1985|Beat Acelerado|Metrô
+1984|Beat Acelerado|Metrô
 1985|Ciúme|Ultraje a Rigor
 1985|Tudo Pode Mudar|Metrô
 1985|A Vida Não Presta|Leo Jaime
-1985|Me Liga|Os Paralamas do Sucesso
+1984|Me Liga|Os Paralamas do Sucesso
 1985|A Cruz e a Espada|RPM
 1985|Televisão|Titãs
-1985|Garota de Berlim|Supla; Metrópolis
+1985|Garota de Berlim|Tokyo
 1985|Proteção|Plebe Rude
 1985|Núcleo Base|Ira!
 1985|Papai Noel, Velho Batuta|Garotos Podres
-1985|Sândalo de Dândi|Metrô
+1984|Sândalo de Dândi|Metrô
 1985|Agora Eu Sei|Zero
 1985|Formosa|Zero
-1985|Corações Psicodélicos|Lobão
+1984|Corações Psicodélicos|Lobão
 1985|Fazê Um Bolo|Taranatiriça
 1986|Tempo Perdido|Legião Urbana
 1986|Eduardo e Mônica|Legião Urbana
@@ -238,13 +238,13 @@ ROCK_SONGS = """
 1987|Terra de Gigantes|Engenheiros do Hawaii
 1987|Infinita Highway|Engenheiros do Hawaii
 1987|O Nosso Amor a Gente Inventa (Estória Romântica)|Cazuza
-1987|Homem Primata|Titãs
-1987|Bichos Escrotos|Titãs
+1986|Homem Primata|Titãs
+1986|Bichos Escrotos|Titãs
 1987|Uma Noite e 1/2|Marina Lima
 1987|Blá Blá Blá... Eu Te Amo|Lobão
 1987|Independência|Capital Inicial
-1987|Família|Titãs
-1987|Troops of Doom|Sepultura
+1986|Família|Titãs
+1986|Troops of Doom|Sepultura
 1987|Mais Uma Vez|14 Bis; Renato Russo
 1987|Vida Bandida|Lobão
 1987|São Paulo|365
@@ -266,7 +266,7 @@ ROCK_SONGS = """
 1989|Há Tempos|Legião Urbana
 1989|À Francesa|Marina Lima
 1989|Flores|Titãs
-1989|Somos Quem Podemos Ser|Engenheiros do Hawaii
+1988|Somos Quem Podemos Ser|Engenheiros do Hawaii
 1989|Carpinteiro do Universo|Raul Seixas
 1989|Adelaide|Inimigos do Rei
 1989|Beber Até Morrer|Ratos de Porão
@@ -274,13 +274,13 @@ ROCK_SONGS = """
 1989|Uma Barata Chamada Kafka|Inimigos do Rei
 1989|Aids, Pop, Repressão|Ratos de Porão
 1989|Sou Solteiro|Kid Vinil
-1990|Por Você|Barão Vermelho
+1998|Por Você|Barão Vermelho
 1990|Era um Garoto que como Eu Amava os Beatles e os Rolling Stones|Engenheiros do Hawaii
 1990|Pra Ser Sincero|Engenheiros do Hawaii
 1990|O Papa É Pop|Engenheiros do Hawaii
 1990|Exército de Um Homem Só|Engenheiros do Hawaii
 1990|Por Enquanto|Cássia Eller
-1990|Puro Êxtase|Barão Vermelho
+1998|Puro Êxtase|Barão Vermelho
 1990|Tarde Vazia|Ira!
 1990|Caleidoscópio|Os Paralamas do Sucesso
 1991|Vento Ventania|Biquini Cavadão
@@ -292,7 +292,7 @@ ROCK_SONGS = """
 1993|Carry On|Angra
 1993|Wuthering Heights|Angra
 1993|Slave New World|Sepultura
-1993|Pastor João e a Igreja Invisível|Marcelo Nova; Raul Seixas
+1989|Pastor João e a Igreja Invisível|Marcelo Nova; Raul Seixas
 1993|When All The Things|Garage Fuzz
 1994|Malandragem|Cássia Eller
 1994|A Praieira|Chico Science & Nação Zumbi
@@ -311,13 +311,13 @@ ROCK_SONGS = """
 1994|Rapante|Raimundos
 1995|Uma Brasileira|Os Paralamas do Sucesso; Djavan
 1995|Pelados em Santos|Mamonas Assassinas
-1995|Jackie Tequila|Skank
+1994|Jackie Tequila|Skank
 1995|Vira-Vira|Mamonas Assassinas
 1995|Robocop Gay|Mamonas Assassinas
 1995|Eu Quero Ver o Oco|Raimundos
 1995|Mantenha o Respeito|Planet Hemp
 1995|Chopis Centis|Mamonas Assassinas
-1995|Te Ver|Skank
+1994|Te Ver|Skank
 1995|1406|Mamonas Assassinas
 1995|I Saw You Saying (That You Say That You Saw)|Raimundos
 1995|Jumento Celestino|Mamonas Assassinas
@@ -344,11 +344,11 @@ ROCK_SONGS = """
 1997|Tudo Que Ela Gosta de Escutar|Charlie Brown Jr.
 1997|O Côro Vai Comê|Charlie Brown Jr.
 1997|Papo de Jacaré|P.O.Box
-1997|É Uma Partida de Futebol|Skank
+1996|É Uma Partida de Futebol|Skank
 1997|Quinta-Feira|Charlie Brown Jr.
 1997|Quemando Tudo|Planet Hemp
 1997|Nega do Cabelo Duro|Planet Hemp
-1997|Encontrar Alguém|Jota Quest
+1996|Encontrar Alguém|Jota Quest
 1997|Gimme o Anel|Charlie Brown Jr.
 1997|Zerovinteum|Planet Hemp; Fernanda Abreu
 1997|Charlie Brown Jr.|Charlie Brown Jr.
@@ -371,11 +371,11 @@ ROCK_SONGS = """
 1998|De Volta ao Planeta|Jota Quest
 1998|Canção Pra Você Viver Mais|Pato Fu
 1998|Bleed|Soulfly
-1998|Cabrobro|Tianastacia
-1998|Eu Vou Estar|Zélia Duncan
+1996|Cabrobró|Tianastácia
+1998|Eu Vou Estar|Capital Inicial
 1998|Sempre Assim|Jota Quest
 1998|Dia Especial|Cidadão Quem
-1998|Nós|Cássia Eller
+1996|Nós|Cássia Eller
 1998|Conto de Fraldas|Tianastacia
 1998|Eye For an Eye|Soulfly
 1999|Zóio de Lula|Charlie Brown Jr.
@@ -384,7 +384,7 @@ ROCK_SONGS = """
 1999|Anna Júlia|Los Hermanos
 1999|Palavras ao Vento|Cássia Eller
 1999|Me Deixa|O Rappa
-1999|Poema|Ney Matogrosso
+1998|Poema|Ney Matogrosso
 1999|O Segundo Sol|Cássia Eller
 1999|Te Levar Daqui|Charlie Brown Jr.
 1999|A Mais Pedida|Raimundos; Érika Martins
@@ -397,14 +397,14 @@ ROCK_SONGS = """
 1999|Sonho Médio|Dead Fish
 1999|Você Chegou|LS Jack
 2000|A Cera|O Surto
-2000|O Que Sobrou do Céu|O Rappa
+1999|O Que Sobrou do Céu|O Rappa
 2000|Não É Sério|Charlie Brown Jr.; Negra Li
 2000|Tudo Que Vai|Capital Inicial
 2000|Tropa de Elite|Tihuana
 2000|Regina Let's Go!|CPM 22
-2000|O Passageiro|Capital Inicial
+1991|O Passageiro|Capital Inicial
 2000|Rubão, o Dono do Mundo|Charlie Brown Jr.
-2000|Lado B Lado A|O Rappa
+1999|Lado B Lado A|O Rappa
 2000|Natasha|Capital Inicial
 2000|Pagu|Rita Lee; Zélia Duncan
 2000|Contexto|Planet Hemp
@@ -414,8 +414,8 @@ ROCK_SONGS = """
 2000|O Tempo|Oficina G3
 2000|Back to the Primitive|Soulfly
 2000|Pula|Tihuana
-2000|Quem Sabe|Los Hermanos
-2000|Aquela|Raimundos
+1999|Quem Sabe|Los Hermanos
+1999|Aquela|Raimundos
 2000|Tudo É Possível|O Surto
 2000|Tudo Mudar|Charlie Brown Jr.
 2000|Ex-Quadrilha da Fumaça|Planet Hemp
@@ -429,15 +429,14 @@ ROCK_SONGS = """
 2001|Segredos|Frejat
 2001|Amor Pra Recomeçar|Frejat
 2001|Acima do Sol|Skank
-2001|Jumpdafuckup|Soulfly; Corey Taylor
+2000|Jumpdafuckup|Soulfly; Corey Taylor
 2001|Sentimental|Los Hermanos
 2001|Hoje Eu Acordei Feliz|Charlie Brown Jr.
 2001|Tarde de Outubro|CPM 22
 2001|Luz dos Olhos|Cássia Eller
 2001|Minha Vida|Rita Lee
-2001|Dias Melhores|Jota Quest
+2000|Dias Melhores|Jota Quest
 2001|Isso|Titãs
-2001|My Favorite Way|Gabriel O Pensador
 2001|Rebirth|Angra
 2001|Amanhã ou Depois|Nenhum de Nós
 2001|Todo Carnaval Tem Seu Fim|Los Hermanos
@@ -445,7 +444,7 @@ ROCK_SONGS = """
 2001|Ando Meio Desligado|Pato Fu
 2001|Sino Dourado|Charlie Brown Jr.
 2001|Alma|Zélia Duncan
-2001|Pain|Soulfly
+2000|Pain|Soulfly
 2001|Tudo Pro Alto|Charlie Brown Jr.
 2001|Dia Perfeito|Cachorro Grande
 2001|Eu Protesto|Charlie Brown Jr.
@@ -480,8 +479,8 @@ ROCK_SONGS = """
 2003|Vou Deixar|Skank
 2003|Amor e Sexo|Rita Lee; Roberto de Carvalho
 2003|Último Romance|Los Hermanos
-2003|Dias Atrás|CPM 22
-2003|Não Sei Viver Sem Ter Você|CPM 22
+2002|Dias Atrás|CPM 22
+2002|Não Sei Viver Sem Ter Você|CPM 22
 2003|Admirável Chip Novo|Pitty
 2003|Dois Rios|Skank
 2003|Teto de Vidro|Pitty
@@ -508,7 +507,7 @@ ROCK_SONGS = """
 2004|Tamo Aí na Atividade|Charlie Brown Jr.
 2004|Longe de Você|Charlie Brown Jr.
 2004|Champanhe e Água Benta|Charlie Brown Jr.
-2004|Rodo Cotidiano|O Rappa
+2003|Rodo Cotidiano|O Rappa
 2004|O Dia Que Não Terminou|Detonautas
 2004|Ontem|CPM 22
 2004|Queda Livre|Dead Fish
@@ -567,13 +566,13 @@ ROCK_SONGS = """
 2006|Eu Não Gosto de Ninguém|Matanza
 2006|Tempo Ruim|Matanza
 2006|Meio Psicopata|Matanza
-2006|Apostas & Certezas|CPM 22
+2005|Apostas & Certezas|CPM 22
 2006|Quebre As Correntes|Fresno
 2006|Quem Já Perdeu Um Sonho Aqui?|Hateen
 2006|Lama|Luxúria
 2006|Ódio|Luxúria
 2006|Alguém Que Te Faz Sorrir|Fresno
-2006|Decansar|Canto dos Malditos Na Terra do Nunca
+2006|Descansar|Canto dos Malditos Na Terra do Nunca
 2006|Olha Minha Cara|Canto dos Malditos Na Terra do Nunca
 2006|Sinta Vontade de Ficar|Canto dos Malditos Na Terra do Nunca
 2006|O Rock Acabou|Moptop
@@ -618,7 +617,7 @@ ROCK_SONGS = """
 2009|Sutilmente|Skank
 2009|Me Adora|Pitty
 2009|Me Encontra|Charlie Brown Jr.
-2009|Súplica Cearense|O Rappa
+2008|Súplica Cearense|O Rappa
 2009|Levo Comigo|Restart
 2009|Desde Quando Você Se Foi|Fresno
 2009|Tudo Que Eu Sempre Sonhei|Pullovers
@@ -626,7 +625,7 @@ ROCK_SONGS = """
 2009|Espero a Minha Vez|NX Zero
 2009|Recomeçar|Restart
 2009|Só Agora|Pitty
-2009|Redenção|Fresno
+2008|Redenção|Fresno
 2009|Fracasso|Pitty
 2009|Passos Escuros|Hevo 84
 2009|Garota Radical|Cine
@@ -735,7 +734,7 @@ ROCK_SONGS = """
 2015|Um Leão|Pitty
 2015|6000 Dias (Ou Mantra dos 20 Anos)|Boogarins
 2015|San Lorenzo|Boogarins
-2015|Pra Tudo Acontecer|Suricato
+2014|Pra Tudo Acontecer|Suricato
 2015|Falsa Folha de Rosto|Boogarins
 2015|Surrendo|Supercombo
 2015|Vitória|Dead Fish
@@ -785,7 +784,7 @@ ROCK_SONGS = """
 2017|Cada Instante Sem Você|Cogumelo Plutão
 2017|Gangorra|Bullet Bane
 2018|Mutação|Bullet Bane
-2018|O Sol|Vitor Kley
+2017|O Sol|Vitor Kley
 2018|Não Vou Mentir|Lagum
 2018|Adrenalizou|Vitor Kley
 2018|Outrória|OutroEu; Anavitória
@@ -823,7 +822,7 @@ ROCK_SONGS = """
 2020|She Hates the World, We Wanna Die|Twin Pumpkin
 2020|Selva Pulsátil|Deafkids
 2021|Amarelo, Azul e Branco|Anavitória; Rita Lee
-2021|Ninguém Me Ensinou|Lagum
+2020|Ninguém Me Ensinou|Lagum
 2021|A Cura|Vitor Kley; Lulu Santos
 2021|Sorte|Hotelo
 2021|Trela|O Grilo
@@ -859,11 +858,11 @@ ROCK_SONGS = """
 # ano|título|artista(s) — funk brasileiro, por ano
 FUNK_SONGS = """
 1991|Rap da Rocinha|MC Galo
-1994|Rap do Solitário|MC Marcinho
+1995|Rap do Solitário|MC Marcinho
 1994|Garota Nota 100|MC Marcinho
 1994|Me Leva|Latino
 1994|Não Adianta Chorar|Latino
-1995|Rap das Armas|Cidinho e Doca
+1995|Rap das Armas|MC Júnior e MC Leonardo
 1995|Rap da Felicidade|Cidinho e Doca
 1995|Rap do Silva|MC Bob Rum
 1996|Nosso Sonho|Claudinho & Buchecha
@@ -882,10 +881,10 @@ FUNK_SONGS = """
 2001|Um Tapinha Não Dói|MC Naldinho e MC Beth
 2001|Cerol na Mão|Bonde do Tigrão
 2001|O Baile Todo (Só as Cachorras)|Bonde do Tigrão
-2001|Um Morto Muito Louco|Bonde do Tigrão
+2005|Um Morto Muito Louco|Jack e Chocolate
 2001|Elas Estão Descontroladas|Bonde do Tigrão
 2001|Tá Tudo Dominado|SD Boys
-2001|Agora Eu Tô Solteira|Gaiola das Popozudas
+2007|Agora Eu Tô Solteira|Gaiola das Popozudas
 2002|Fico Assim Sem Você|Claudinho & Buchecha
 2002|Vai Serginho|MC Serginho & Lacraia
 2003|Eguinha Pocotó|MC Serginho & Lacraia
@@ -932,14 +931,14 @@ FUNK_SONGS = """
 2015|Tudo de Bom|MC Livinho
 2015|Os Mlk É Liso|MC Rodolfinho
 2015|Química|Biel
-2016|Bum Bum Tam Tam|MC Fioti
+2017|Bum Bum Tam Tam|MC Fioti
 2016|Bumbum Granada|MCs Zaac e Jerry
 2016|Olha a Explosão|MC Kevinho
 2016|Deu Onda|MC G15
 2016|Cheia de Marra|MC Livinho
 2016|Tenebrosa|MC Livinho
 2016|Vai Embrazando|MC Zaac part. MC Vigary
-2016|Vou Desafiar Você|MC Sapão
+2014|Vou Desafiar Você|MC Sapão
 2016|Bom|Ludmilla
 2016|Sim Ou Não|Anitta feat. Maluma
 2016|Sua Amiga Vou Pegar|MC Lan e MC WM
@@ -996,7 +995,7 @@ FUNK_SONGS = """
 2022|Pagodeiro|Davi, Grupo Presença, Paiva ZS, Gabb, Paulin da Capital, Cebezinho
 2023|Let's Go 4|MC PH, DJ GBR, IG, Ryan SP, Davi, Luki, Don Juan, Kadu, GH do 7, GP, TrapLaudo
 2023|Dentro da Hilux|Luan Pereira, MC Daniel, MC Ryan SP
-2023|Tá Ok|Kevin o Chris
+2023|Tá Ok|Dennis e Kevin O Chris
 2023|Faz um Vuk Vuk|Kevin O Chris, DJ Nk da Serra
 2023|Os Menino Tá Com o Pacote|MC PH, DJ Murillo, LT, Solanno, Frank
 2023|Baile do Bruxo|Tropa do Bruxo, DJ Ws da Igrejinha, Triz, SMU, MC Menor Thalis, R10
@@ -1019,9 +1018,7 @@ ROCK_ALBUMS = """
 1959|Estúpido Cupido|Celly Campello|Primeiro grande sucesso juvenil ligado ao rock no Brasil; abriu caminho para a Jovem Guarda.|Brazil's first big rock-linked teen hit; it paved the way for Jovem Guarda.
 1963|Samba Esquema Novo|Jorge Ben Jor|Estreia que fundou o samba-rock, com "Mas Que Nada" e "Vem Morena".|The debut that founded samba-rock, with "Mas Que Nada" and "Vem Morena".
 1965|Jovem Guarda|Roberto Carlos|Consolidou o ícone juvenil e deu nome ao movimento, entre iê-iê-iê e baladas.|Made Roberto Carlos the teen idol and named the movement, between iê-iê-iê and ballads.
-1967|Em Ritmo de Aventura|Roberto Carlos|Trilha do filme homônimo; auge da Jovem Guarda e do rock no mainstream.|Soundtrack to the film of the same name; the peak of Jovem Guarda and of rock in the mainstream.
 1968|Os Mutantes|Os Mutantes|Psicodelia, MPB e experimentos de estúdio, com "Panis et Circenses" e "Bat Macumba".|Psychedelia, MPB and studio experiments, with "Panis et Circenses" and "Bat Macumba".
-1968|Tropicália ou Panis et Circensis|Vários Artistas|Manifesto sonoro da Tropicália com Caetano, Gil, Gal, Tom Zé e Os Mutantes.|The Tropicália manifesto, with Caetano, Gil, Gal, Tom Zé and Os Mutantes.
 1970|A Divina Comédia ou Ando Meio Desligado|Os Mutantes|Psicodelia madura e canções que viraram clássicos.|Mature psychedelia and songs that became classics.
 1970|A Máquina Voadora|Ronnie Von|Disco raro e psicodélico que une progressivo e MPB.|A rare psychedelic record joining prog and MPB.
 1970|Som Imaginário|Som Imaginário|Banda ligada a Milton Nascimento; psicodelia, jazz-rock e experimentalismo mineiro.|Milton Nascimento's band; psychedelia, jazz-rock and experimentalism from Minas.
@@ -1048,9 +1045,9 @@ ROCK_ALBUMS = """
 1984|Crucificados Pelo Sistema|Ratos de Porão|Considerado o primeiro punk-hardcore da América Latina.|Regarded as Latin America's first punk-hardcore album.
 1984|Titãs|Titãs|Estreia dos oito integrantes, punk e new wave com "Sonífera Ilha".|Debut of the eight-piece line-up, punk and new wave with "Sonífera Ilha".
 1985|Legião Urbana|Legião Urbana|Renato Russo como voz da geração; pós-punk e new wave.|Renato Russo as the voice of a generation; post-punk and new wave.
-1985|Nós Vamos Invadir Sua Praia|Ultraje a Rigor|Humor ácido e letras críticas; primeiro disco de ouro e platina do rock nacional.|Acid humour and critical lyrics; the first gold and platinum record of Brazilian rock.
+1985|Nós Vamos Invadir Sua Praia|Ultraje a Rigor|Humor ácido e letras críticas, com "Inútil".|Acid humour and critical lyrics, with "Inútil".
 1985|Revoluções por Minuto|RPM|Sintetizadores e produção sofisticada; grande sucesso de vendas.|Synthesizers and polished production; a huge seller.
-1985|Educação Sentimental|Kid Abelha|Pop-rock delicado com "Fixação" e "Como Eu Quero".|Delicate pop-rock with "Fixação" and "Como Eu Quero".
+1985|Educação Sentimental|Kid Abelha|Pop-rock delicado, com "Lágrimas e Chuva".|Delicate pop-rock, with "Lágrimas e Chuva".
 1985|Mais Podres do que Nunca|Garotos Podres|Fundamental para o punk brasileiro, com "Papai Noel Velho Batuta".|Essential Brazilian punk, with "Papai Noel Velho Batuta".
 1985|Televisão|Titãs|Mais pop e acessível; crítica ao papel da mídia.|Poppier and more accessible; a critique of the media.
 1985|Exagerado|Cazuza|Estreia solo e início da aproximação com a MPB.|Solo debut and the start of his approach to MPB.
@@ -1063,21 +1060,21 @@ ROCK_ALBUMS = """
 1986|O Futuro É Vortex|Os Replicantes|Punk rápido e furioso, com "Surfista Calhorda".|Fast, furious punk, with "Surfista Calhorda".
 1986|Longe Demais das Capitais|Engenheiros do Hawaii|Estreia gaúcha, letras existenciais; marco da "invasão gaúcha".|Debut from Rio Grande do Sul, existential lyrics; landmark of the "gaúcho invasion".
 1986|Capital Inicial|Capital Inicial|Punk e pós-punk, com "Música Urbana" e "Veraneio Vascaína".|Punk and post-punk, with "Música Urbana" and "Veraneio Vascaína".
-1986|Cidade Em Torrente|Biquini Cavadão|Consagrou a banda no pop rock nacional.|Established the band in Brazilian pop rock.
-1987|Vida Bandida|Lobão|Rock, pop e new wave com "Vida Bandida" e "Me Chama".|Rock, pop and new wave with "Vida Bandida" and "Me Chama".
+1986|Cidades em Torrente|Biquini Cavadão|Disco com "Timidez" e "Tédio".|Album with "Timidez" and "Tédio".
+1987|Vida Bandida|Lobão|Rock, pop e new wave com "Vida Bandida" e "Vida Louca Vida".|Rock, pop and new wave with "Vida Bandida" and "Vida Louca Vida".
 1987|A Revolta dos Dândis|Engenheiros do Hawaii|Consolidou a sonoridade do grupo; favorito dos fãs.|Defined the band's sound; a fan favourite.
 1988|O Tempo Não Para (Ao Vivo)|Cazuza|Disco ao vivo icônico da fase solo, com canções que viraram hinos.|Iconic live album of the solo years, with songs that became anthems.
 1988|Psicoacústica|Ira!|Um dos discos mais experimentais da banda.|One of the band's most experimental albums.
 1988|Ideologia|Cazuza|Um dos mais aclamados, com "Ideologia", "Brasil" e "Faz Parte do Meu Show".|Among his most acclaimed, with "Ideologia", "Brasil" and "Faz Parte do Meu Show".
 1988|Os Cascavelletes|Os Cascavelletes|Humor ácido e erotismo em rockabilly, garage e punk.|Acid humour and eroticism in rockabilly, garage and punk.
-1988|Ouça o que Eu Digo: Não Ouça Ninguém|Engenheiros do Hawaii|Letras filosóficas de Gessinger, com "Terra de Gigantes".|Gessinger's philosophical lyrics, with "Terra de Gigantes".
+1988|Ouça o que Eu Digo: Não Ouça Ninguém|Engenheiros do Hawaii|Letras filosóficas de Gessinger, com "Somos Quem Podemos Ser".|Gessinger's philosophical lyrics, with "Somos Quem Podemos Ser".
 1989|As Quatro Estações|Legião Urbana|Fase introspectiva, com "Pais e Filhos".|The introspective phase, with "Pais e Filhos".
 1989|Õ Blésq Blom|Titãs|Auge da fase áurea da banda em produção e variedade.|Peak of the band's golden era in production and range.
 1989|Theatre of Fate|Viper|Primeiro metal melódico brasileiro a ganhar atenção fora do país.|The first Brazilian melodic metal to draw attention abroad.
 1990|O Papa é Pop|Engenheiros do Hawaii|Som mais pop e comercial; grande sucesso na década.|A poppier, more commercial sound; a 1990s hit.
 1991|Tudo Ao Mesmo Tempo Agora|Titãs|Experimental e pesado; surpreendeu crítica e público.|Experimental and heavy; it surprised critics and fans.
-1992|Acústico MTV|Legião Urbana|O álbum mais vendido da banda e um dos mais icônicos do país.|The band's best-selling album and one of the country's most iconic.
-1992|Skank|Skank|Estreia de rock, ska e reggae, com "Garganta".|Rock, ska and reggae debut, with "Garganta".
+1999|Acústico MTV|Legião Urbana|O álbum mais vendido da banda e um dos mais icônicos do país.|The band's best-selling album and one of the country's most iconic.
+1992|Skank|Skank|Estreia de rock, ska e reggae, com "Tanto".|Rock, ska and reggae debut, with "Tanto".
 1993|Chaos A.D.|Sepultura|Divisor de águas: música tribal e industrial no thrash metal.|A watershed: tribal and industrial music inside thrash metal.
 1993|Angels Cry|Angra|Power metal e música erudita, com a voz de Andre Matos.|Power metal and classical music, with Andre Matos's voice.
 1994|Calango|Skank|Mais de um milhão de cópias; consolidou o som da banda.|Over a million copies; it cemented the band's sound.
@@ -1089,25 +1086,24 @@ ROCK_ALBUMS = """
 1995|Usuário|Planet Hemp|Skate-punk e rap-rock pela legalização; disco de ouro.|Skate-punk and rap-rock for legalization; a gold record.
 1995|Mamonas Assassinas|Mamonas Assassinas|Único álbum da banda; humor e paródias, sucesso de vendas.|The band's only album; humour and parody, a sales phenomenon.
 1996|Roots|Sepultura|Clássico do metal global com música indígena e ritmos brasileiros.|A global metal classic with Indigenous music and Brazilian rhythms.
-1996|Sobre Todas as Forças|Cidade Negra|Reggae e MPB, com "Onde Você Mora".|Reggae and MPB, with "Onde Você Mora".
-1996|Tem Mas Acabou|Pato Fu|Primeira parte de um projeto duplo de sonoridade retrô.|First half of a two-album, retro-sounding project.
-1996|Jota Quest|Jota Quest|Pop, funk e rock, com "Encontrar Alguém" e "Daqui pra Frente".|Pop, funk and rock, with "Encontrar Alguém" and "Daqui pra Frente".
+1996|Tem Mas Acabou|Pato Fu|Disco de estúdio com "Pinga".|Studio album with "Pinga".
+1996|Jota Quest|Jota Quest|Pop, funk e rock, com "Encontrar Alguém" e "As Dores do Mundo".|Pop, funk and rock, with "Encontrar Alguém" and "As Dores do Mundo".
 1997|Transpiração Contínua Prolongada|Charlie Brown Jr.|Estreia com cerca de 250 mil cópias e "Proibida pra Mim".|Debut with around 250,000 copies and "Proibida pra Mim".
 1997|A Sétima Efervescência|Júpiter Maçã|Psicodélico e experimental; vanguarda da cena independente.|Psychedelic and experimental; indie avant-garde.
-1997|Acústico MTV|Titãs|Versões intimistas com Caetano Veloso e Marina Lima.|Intimate versions with Caetano Veloso and Marina Lima.
+1997|Acústico MTV|Titãs|Versões intimistas com Marisa Monte e Jimmy Cliff.|Intimate versions with Marisa Monte and Jimmy Cliff.
 1999|Preço Curto, Prazo Longo|Charlie Brown Jr.|Mais de 250 mil cópias e "Zóio de Lula".|Over 250,000 copies and "Zóio de Lula".
 1999|Só No Forevis|Raimundos|Forró e carimbó no punk, com "Mulher de Fases".|Forró and carimbó inside punk, with "Mulher de Fases".
 1999|Lado B Lado A|O Rappa|Experimental e pesado, com as letras sociais de Marcelo Yuka.|Experimental and heavy, with Marcelo Yuka's social lyrics.
 2000|Nadando com os Tubarões|Charlie Brown Jr.|Juventude e temas sociais, com "Não é Sério" e Negra Li.|Youth and social themes, with "Não é Sério" featuring Negra Li.
 2000|Ilegal|Tihuana|Rock, reggae e rap, com "Que Ves?".|Rock, reggae and rap, with "Que Ves?".
 2001|100% Charlie Brown Jr. – Abalando a Sua Fábrica|Charlie Brown Jr.|Skate punk, rap e hardcore, com "Lugar ao Sol".|Skate punk, rap and hardcore, with "Lugar ao Sol".
-2001|Ao Vivo MTV|Skank|Versões desplugadas; uma das maiores vendas da banda.|Unplugged versions; one of the band's biggest sellers.
-2001|Acústico MTV|Cássia Eller|Álbum póstumo que reforçou a força da cantora.|A posthumous album that confirmed the singer's power.
+2001|MTV ao Vivo|Skank|Show gravado na Praça Tiradentes, em Ouro Preto.|Concert recorded in Praça Tiradentes, Ouro Preto.
+2001|Acústico MTV|Cássia Eller|O disco mais vendido da cantora, lançado no ano em que ela morreu.|The singer's best-selling album, released in the year she died.
 2001|Rebirth|Angra|Novo capítulo com formação renovada, com "Nova Era".|A new chapter with a new line-up, with "Nova Era".
 2001|Bloco do Eu Sozinho|Los Hermanos|Evolução para um som mais complexo e maduro.|A step toward a more complex, mature sound.
 2002|Ritual|Shaman|Metal melódico com influências brasileiras, por ex-membros do Angra.|Melodic metal with Brazilian influences, by former Angra members.
 2002|Bocas Ordinárias|Charlie Brown Jr.|Mais rock'n'roll, com "Papo Reto" nas rádios.|More rock'n'roll, with "Papo Reto" on the radio.
-2002|Chegou A Hora de Recomeçar|CPM 22|Consolidou o hardcore melódico, com "Dias Atrás" e "Regina Let's Go".|Cemented melodic hardcore, with "Dias Atrás" and "Regina Let's Go".
+2002|Chegou A Hora de Recomeçar|CPM 22|Hardcore melódico, com "Dias Atrás" e "Ontem".|Melodic hardcore, with "Dias Atrás" and "Ontem".
 2003|Ventura|Los Hermanos|Ápice criativo: rock e MPB com arranjos complexos.|Creative peak: rock and MPB with complex arrangements.
 2003|Admirável Chip Novo|Pitty|Estreia que trouxe de volta uma voz feminina de força no rock.|A debut that brought a powerful female voice back to rock.
 2003|Acústico MTV|Charlie Brown Jr.|Versões desplugadas que viraram marco na discografia.|Unplugged versions that became a landmark in the catalogue.
@@ -1124,7 +1120,7 @@ ROCK_ALBUMS = """
 2010|Apanhador Só|Apanhador Só|Experimental e inovador; destaque do "novo rock nacional".|Experimental and inventive; a highlight of the "new Brazilian rock".
 2011|Seiva|Rancore|Marco do hardcore melódico e experimental.|A landmark of melodic, experimental hardcore.
 2012|O Pensamento É Um Imã|Vivendo do Ócio|Letras poéticas que consolidaram a banda no rock independente.|Poetic lyrics that established the band in indie rock.
-2012|Fast Relief|Garage Fuzz|Hardcore melódico direto, com riffs marcantes.|Direct melodic hardcore with memorable riffs.
+2015|Fast Relief|Garage Fuzz|Hardcore melódico direto, com riffs marcantes.|Direct melodic hardcore with memorable riffs.
 2013|Real / Surreal|Scalene|Post-stoner, alternativo e progressivo.|Post-stoner, alternative and progressive.
 2014|Amianto|Supercombo|Indie, alternativo e emocore com letras emotivas.|Indie, alternative and emocore with emotional lyrics.
 2014|Modehuman|Far From Alaska|Som pesado e energético, stoner e metal alternativo.|Heavy, energetic sound, stoner and alternative metal.

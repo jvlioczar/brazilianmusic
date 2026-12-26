@@ -17,7 +17,7 @@ Ximbinha|Banda Calypso; a guitarra do brega paraense|Banda Calypso; the guitar o
 Larissa Liveir|Guitarrista e criadora de conteúdo com milhões de seguidores|Guitarist and content creator with millions of followers
 Lulu Santos|Cantor, compositor e guitarrista do pop rock desde os anos 1980|Singer, songwriter and guitarist of pop rock since the 1980s
 Samuel Rosa|Skank; voz e guitarra|Skank; voice and guitar
-Roberto Frejat|Barão Vermelho; parceiro de Cazuza|Barão Vermelho; Cazuza's partner
+Frejat|Barão Vermelho; parceiro de Cazuza|Barão Vermelho; Cazuza's partner
 Juliana Vieira|Guitarrista e criadora de conteúdo|Guitarist and content creator
 Jéssica di Falchi|Guitarrista e criadora de conteúdo|Guitarist and content creator
 Jorge Ben Jor|Pai do samba-rock; violão e guitarra com suíngue próprio|Father of samba-rock; guitar with a swing of his own
@@ -77,7 +77,7 @@ Marcelo Vasco|Também artista visual de capas de metal|Also a visual artist of m
 Yves Passarell|Viper e Capital Inicial|Viper and Capital Inicial
 Daniel Santiago|Violão e guitarra instrumental|Instrumental guitar
 Philippe Fargnoli||
-Luiz Carlini|Tutti Frutti, com Rita Lee|Tutti Frutti, with Rita Lee
+Luiz Carlini|Tutti Frutti, com Rita Lee; morreu em 2026.|Tutti Frutti, with Rita Lee; died in 2026.
 Felipe Machado|Viper|Viper
 Nuno Mindelis|Blues; angolano radicado no Brasil|Blues; Angolan-born, based in Brazil
 Pedro Bernardi||
@@ -119,7 +119,7 @@ Serj Buss||
 Christian Mc Carthy||
 Olmir Stocker|"Alemão"; jazz e MPB|"Alemão"; jazz and MPB
 Paulo Schroeber|Almah|Almah
-Hélio Delmiro|Jazz e MPB, violão e guitarra|Jazz and MPB, guitar
+Hélio Delmiro|Jazz e MPB, violão e guitarra; morreu em 2025.|Jazz and MPB, guitar; died in 2025.
 Rainer Pappon||
 Alexandre Meneses Xandão||
 Bento Hinoto|Mamonas Assassinas|Mamonas Assassinas
@@ -293,7 +293,7 @@ Matheuzin Ramos||
 Guilherme Martin Guillas||
 Paulinho Braga|Elis Regina, Tom Jobim|Elis Regina, Tom Jobim
 Marcio Bahia|Hermeto Pascoal|Hermeto Pascoal
-Pupillo Oliveira|Nação Zumbi; produtor|Nação Zumbi; producer
+Pupillo|Nação Zumbi; produtor|Nação Zumbi; producer
 Lilian Carmona||
 Renan Garcia||
 Lauro Lellis|Skank|Skank
@@ -340,9 +340,9 @@ LR Beats||
 Manoel Barenbein|Tropicália: produtor do disco-manifesto de 1968|Tropicália: producer of the 1968 manifesto album
 Marcos Maynard||
 Miguel Plopschi||
-Moogie Canazio|Engenheiro e produtor com Grammys, radicado em Los Angeles|Grammy-winning engineer and producer based in Los Angeles
+Moogie Canazio|Engenheiro e produtor com Grammys, viveu em Los Angeles; morreu em 2026.|Grammy-winning engineer and producer who lived in Los Angeles; died in 2026.
 Mahmundi|Cantora e produtora do pop|Pop singer and producer
-Solano Ribeiro|Criador dos festivais da canção dos anos 1960|Creator of the 1960s song festivals
+Solano Ribeiro|Criador dos festivais da canção dos anos 1960; morreu em 2026.|Creator of the 1960s song festivals; died in 2026.
 Paulo Junqueiro||
 Vini Rosa||
 Bárbara Labres|DJ e produtora|DJ and producer
@@ -350,7 +350,7 @@ Ráae||
 Marco Mazzola|Produtor de grandes discos de MPB e rock desde os anos 1970.|Producer of major MPB and rock albums since the 1970s.
 Lincoln Olivetti|Arranjador e produtor do som pop dos anos 1980.|Arranger and producer of the 1980s pop sound.
 Rogério Duprat|Maestro e arranjador da Tropicália.|Conductor and arranger of Tropicália.
-Guto Graça Mello|Produtor e diretor musical da Som Livre.|Producer and musical director at Som Livre.
+Guto Graça Mello|Produtor e diretor musical da Som Livre; morreu em 2026.|Producer and musical director at Som Livre; died in 2026.
 Tom Capone|Produtor do rock dos anos 1990 e 2000.|Producer of 1990s and 2000s rock.
 Roberto Menescal|Produtor e diretor artístico, um dos criadores da bossa nova.|Producer and A&R director, one of the creators of bossa nova.
 Arthur Verocai|Maestro e arranjador do cultuado disco de 1972.|Conductor and arranger of the cult 1972 album.
@@ -390,7 +390,7 @@ Francisco Alves|O "Rei da Voz".|The "King of Voice".
 Dalva de Oliveira|A "Rainha da Voz".|The "Queen of Voice".
 Elizeth Cardoso|"A Divina".|"The Divine".
 Maysa|"Meu Mundo Caiu".|"Meu Mundo Caiu".
-Nana Caymmi|Intérprete de voz grave, filha de Dorival Caymmi.|A deep-voiced interpreter, Dorival Caymmi's daughter.
+Nana Caymmi|Intérprete de voz grave, filha de Dorival Caymmi; morreu em 2025.|A deep-voiced interpreter, Dorival Caymmi's daughter; died in 2025.
 Simone|"Começar de Novo" e "Então É Natal".|"Começar de Novo" and "Então É Natal".
 Zizi Possi|"Perigo" e "Per Amore".|"Perigo" and "Per Amore".
 Djavan|Suingue e harmonia na voz.|Swing and harmony in the voice.
@@ -458,7 +458,7 @@ Wilson Simonal|Cantor do sambalanço e de "País Tropical".|Sambalanço singer o
 Emílio Santiago|Voz da série "Aquarela Brasileira".|Voice of the "Aquarela Brasileira" series.
 Fafá de Belém|Cantora paraense de voz potente.|Pará singer with a powerful voice.
 Leny Andrade|Cantora do samba-jazz.|Samba-jazz singer.
-Agnaldo Rayol|Tenor e cantor romântico.|Tenor and romantic singer.
+Agnaldo Rayol|Tenor e cantor romântico; morreu em 2024.|Tenor and romantic singer; died in 2024.
 Nelson Ned|Cantor romântico de "Tudo Passará".|Romantic singer of "Tudo Passará".
 Zélia Duncan|Cantora e compositora de "Catedral".|Singer-songwriter of "Catedral".
 Adriana Calcanhotto|Cantora e compositora de "Esquadros".|Singer-songwriter of "Esquadros".
@@ -497,7 +497,7 @@ Jovelina Pérola Negra|Voz do pagode de partido-alto dos anos 1980.|Voice of 198
 Leci Brandão|Sambista de "Zé do Caroço".|Sambista of "Zé do Caroço".
 Bezerra da Silva|O sambista dos "sambandidos", de "Malandragem Dá um Tempo".|The sambista of outlaw sambas, of "Malandragem Dá um Tempo".
 Jorge Aragão|Cantor e compositor de "Identidade".|Singer-songwriter of "Identidade".
-Arlindo Cruz|Cantor e compositor do pagode de partido-alto.|Singer-songwriter of partido-alto pagode.
+Arlindo Cruz|Cantor e compositor do pagode de partido-alto; morreu em 2025.|Singer-songwriter of partido-alto pagode; died in 2025.
 Teresa Cristina|Sambista carioca da nova geração de raiz.|Rio sambista of the new roots generation.
 Mart'nália|Sambista, filha de Martinho da Vila.|Sambista, daughter of Martinho da Vila.
 Roberta Sá|Cantora de samba e MPB.|Samba and MPB singer.
@@ -517,7 +517,7 @@ Geraldo Azevedo|Cantor e compositor pernambucano.|Pernambuco singer-songwriter.
 Moraes Moreira|Voz dos Novos Baianos e do trio elétrico.|Voice of Novos Baianos and of the trio elétrico.
 Baby do Brasil|Voz dos Novos Baianos.|Voice of Novos Baianos.
 Joanna|Cantora romântica dos anos 1980.|A 1980s romantic singer.
-Ângela Ro Ro|Cantora e compositora de "Amor, Meu Grande Amor".|Singer-songwriter of "Amor, Meu Grande Amor".
+Ângela Ro Ro|Cantora e compositora de "Amor, Meu Grande Amor"; morreu em 2025.|Singer-songwriter of "Amor, Meu Grande Amor"; died in 2025.
 Leila Pinheiro|Cantora de MPB e bossa nova.|MPB and bossa nova singer.
 Joyce Moreno|Cantora, violonista e compositora.|Singer, guitarist and songwriter.
 Sandra de Sá|Voz do soul brasileiro, de "Olhos Coloridos".|Voice of Brazilian soul, of "Olhos Coloridos".
@@ -567,7 +567,7 @@ Solange Almeida|Voz do Aviões do Forró.|The voice of Aviões do Forró.
 Mari Fernandez|Cantora do forró e do piseiro.|Forró and piseiro singer.
 Nattan|Cantor do forró e do piseiro.|Forró and piseiro singer.
 Luiz Caldas|O criador do axé, de "Fricote".|The creator of axé, of "Fricote".
-Netinho|Cantor de axé de "Milla".|Axé singer of "Milla".
+Netinho|Cantor de axé de "Milla"; morreu em 2026.|Axé singer of "Milla"; died in 2026.
 Durval Lélys|Voz do Asa de Águia.|The voice of Asa de Águia.
 Carlinhos Brown|Cantor, percussionista e compositor baiano.|Bahian singer, percussionist and songwriter.
 Saulo Fernandes|Cantor baiano, ex-Banda Eva.|Bahian singer, formerly of Banda Eva.
@@ -624,7 +624,7 @@ Marcos Valle|Voz suave da bossa nova e do groove dos anos 1970.|A soft voice of 
 Tânia Maria|Scat e piano do jazz brasileiro.|Scat and piano of Brazilian jazz.
 João Bosco|Scat e divisão rítmica únicos na MPB.|Unique scat and phrasing in MPB.
 João Nogueira|Voz do samba carioca dos anos 1970.|A voice of 1970s Rio samba.
-Jards Macalé|Voz e violão da MPB maldita.|Voice and guitar of MPB's cult fringe.
+Jards Macalé|Voz e violão da MPB maldita; morreu em 2025.|Voice and guitar of MPB's cult fringe; died in 2025.
 Maria Alcina|Voz grave e teatral de "Fio Maravilha".|The deep, theatrical voice of "Fio Maravilha".
 Evinha|Voz do Trio Esperança e de "Cantiga por Luciana".|The voice of Trio Esperança and "Cantiga por Luciana".
 Vanusa|Da Jovem Guarda a "Manhãs de Setembro".|From Jovem Guarda to "Manhãs de Setembro".
@@ -649,7 +649,7 @@ Marcus Menna|LS Jack; vocalista e líder.|LS Jack; singer and leader.
 Digão|Raimundos; guitarra e voz.|Raimundos; guitar and voice.
 Jimmy London|Matanza; fundador e vocalista até 2018.|Matanza; founder and singer until 2018.
 Guilherme de Sá|Rosa de Saron; vocalista de 2001 a 2019.|Rosa de Saron; singer from 2001 to 2019.
-Pit Passarell|Viper; compositor, cantor e baixista.|Viper; songwriter, singer and bassist.
+Pit Passarell|Viper; compositor, cantor e baixista; morreu em 2024.|Viper; songwriter, singer and bassist; died in 2024.
 Pe Lu|Restart; fundador, guitarrista e vocalista.|Restart; founder, guitarist and singer.
 Pe Lanza|Restart; cantor e compositor.|Restart; singer and songwriter.
 Lovefoxxx|Cansei de Ser Sexy; a voz do indietronica brasileiro.|Cansei de Ser Sexy; the voice of Brazilian indietronica.
@@ -673,10 +673,10 @@ Paulinha Abelha|Calcinha Preta; voz do forró eletrônico.|Calcinha Preta; a voi
 Silvânia Aquino|Calcinha Preta; voz do forró eletrônico.|Calcinha Preta; a voice of electronic forró.
 Walkyria Santos|Magníficos; voz do forró eletrônico.|Magníficos; a voice of electronic forró.
 Chrigor|Exaltasamba; vocalista de 1993 a 2002.|Exaltasamba; singer from 1993 to 2002.
-Anderson Leonardo|Molejo; cantor e compositor.|Molejo; singer and songwriter.
+Anderson Leonardo|Molejo; cantor e compositor; morreu em 2024.|Molejo; singer and songwriter; died in 2024.
 Netinho de Paula|Negritude Júnior; cantor e apresentador.|Negritude Júnior; singer and TV host.
 Mário Sérgio|Fundo de Quintal; cantor e compositor.|Fundo de Quintal; singer and songwriter.
-Bira Presidente|Fundo de Quintal e Cacique de Ramos; fundador.|Fundo de Quintal and Cacique de Ramos; a founder.
+Bira Presidente|Fundo de Quintal e Cacique de Ramos; fundador; morreu em 2025.|Fundo de Quintal and Cacique de Ramos; a founder; died in 2025.
 Sereno|Fundo de Quintal; introduziu o tantã no samba.|Fundo de Quintal; brought the tantã into samba.
 Gabi Melim|Melim; trio com os irmãos Rodrigo e Diogo.|Melim; a trio with her brothers Rodrigo and Diogo.
 Ana Caetano|Anavitória; cantora, compositora e multi-instrumentista.|Anavitória; singer, songwriter and multi-instrumentalist.
@@ -736,7 +736,7 @@ Eumir Deodato|Tecladista e arranjador.|Keyboard player and arranger.
 Lincoln Olivetti|Tecladista e arranjador do pop dos anos 1980.|Keyboard player and arranger of 1980s pop.
 Dom Salvador|Pianista do samba-jazz.|Samba-jazz pianist.
 Amilton Godoy|Pianista do Zimbo Trio.|Pianist of Zimbo Trio.
-Arthur Moreira Lima|Pianista clássico, intérprete de Nazareth.|Classical pianist, a performer of Nazareth.
+Arthur Moreira Lima|Pianista clássico, intérprete de Nazareth; morreu em 2024.|Classical pianist, a performer of Nazareth; died in 2024.
 Nelson Freire|Pianista clássico de reputação mundial.|A classical pianist of worldwide reputation.
 Guiomar Novaes|Pianista clássica.|Classical pianist.
 Ernesto Nazareth|Pianista e compositor de tangos brasileiros.|Pianist and composer of Brazilian tangos.
@@ -750,7 +750,7 @@ Dominguinhos|Sanfoneiro de Garanhuns, herdeiro de Gonzaga.|Accordionist from Gar
 Sivuca|Sanfoneiro e violonista paraibano.|Accordionist and guitarist from Paraíba.
 Mestrinho|Sanfoneiro da nova geração, parceiro de Dominguinhos.|Accordionist of the new generation, Dominguinhos's partner.
 Renato Borghetti|Gaiteiro gaúcho de gaita-ponto.|Gaúcho button-accordion player.
-Oswaldinho do Acordeon|Sanfoneiro do forró.|Forró accordionist.
+Oswaldinho do Acordeon|Sanfoneiro do forró; morreu em 2026.|Forró accordionist; died in 2026.
 Waldonys|Sanfoneiro cearense.|Accordionist from Ceará.
 Targino Gondim|Sanfoneiro de Juazeiro.|Accordionist from Juazeiro.
 Lucy Alves|Sanfoneira e cantora paraibana.|Accordionist and singer from Paraíba.
@@ -775,7 +775,7 @@ WINDS = """
 Pixinguinha|Flautista e saxofonista, nome central do choro.|Flautist and saxophonist, the central name of choro.
 Paulo Moura|Saxofonista e clarinetista, da gafieira ao concerto.|Saxophonist and clarinettist, from gafieira to the concert hall.
 Altamiro Carrilho|Flautista do choro.|Choro flautist.
-Hermeto Pascoal|Multi-instrumentista, o "bruxo" da música brasileira.|Multi-instrumentalist, the "wizard" of Brazilian music.
+Hermeto Pascoal|Multi-instrumentista, o "bruxo" da música brasileira; morreu em 2025.|Multi-instrumentalist, the "wizard" of Brazilian music; died in 2025.
 Raul de Souza|Trombonista do jazz brasileiro.|Brazilian jazz trombonist.
 Moacir Santos|Saxofonista, maestro e compositor de "Coisas".|Saxophonist, conductor and composer of "Coisas".
 Victor Assis Brasil|Saxofonista do jazz brasileiro.|Brazilian jazz saxophonist.
@@ -847,7 +847,7 @@ Carmen Silva||
 Cecilia Miranda de Carvalho||
 Célia||
 Charles Master||
-Chrystian||
+Chrystian|Cantor da dupla Chrystian & Ralf; morreu em 2024.|Singer in the duo Chrystian & Ralf; died in 2024.
 Ciro Pessoa||
 Cláudia Barroso||
 Cláudio Fontana||
@@ -919,7 +919,7 @@ Jamily||
 Jane Moraes||
 Jerry Smith||
 Jessé Aguiar||
-João Carreiro||
+João Carreiro|Cantor da dupla João Carreiro & Capataz; morreu em 2024.|Singer in the duo João Carreiro & Capataz; died in 2024.
 João Mineiro||
 João Suplicy||
 Joel Marques||
@@ -941,7 +941,7 @@ Léo Brandão||
 Léo Ramos||
 Leopoldo Rassier||
 Lidoka||
-Lílian||
+Lílian|Cantora da dupla Leno & Lílian; morreu em 2025.|Singer in the duo Leno & Lílian; died in 2025.
 Lílian Moisés||
 Lisa Ono||
 Liz Lanne||
@@ -967,7 +967,7 @@ Markinhos Moura||
 Marlus Viana||
 Marquinhos Maraial||
 Marta Mendonça||
-Mary Terezinha||
+Mary Terezinha|Cantora e acordeonista, fez dupla com Teixeirinha; morreu em 2025.|Singer and accordionist who formed a duo with Teixeirinha; died in 2025.
 Matheus Rocha||
 Maurílio Delmont||
 Mauro Henrique||
@@ -983,15 +983,15 @@ Mika Rodrigues||
 Millane Hora||
 Mirella Vieira||
 Mylla Karvalho||
-Nahim||
+Nahim|Cantor de "Dá Coração" e "Taka Taka"; morreu em 2024.|Singer of "Dá Coração" and "Taka Taka"; died in 2024.
 NandaTsunami||
 Nelson Triunfo||
-Neto Araújo||
+Neto Araújo|Cantor da banda Collo de Menina; morreu em 2026.|Singer in the band Collo de Menina; died in 2026.
 Netto Brito||
 Neusinha Brizola||
 O'Hara Ravick||
 Parrerito||
-Patrick Dimon||
+Patrick Dimon|Cantor grego; morreu em 2025.|Greek singer; died in 2025.
 Paulo Cezar||
 Paulo Jobim||
 Pedro Henrique||
@@ -1001,13 +1001,13 @@ Pepe Moreno||
 Rachel Novaes||
 Raffa Moreira||
 Raied Neto||
-Regininha||
+Regininha|Cantora de "Teletema"; morreu em 2026.|Singer of "Teletema"; died in 2026.
 Ricky Vallen||
 Rita de Cássia||
-Roberto Müller||
+Roberto Müller|Cantor romântico de brega; morreu em 2026.|Romantic brega singer; died in 2026.
 Robinson Monteiro|Ficou conhecido como calouro do Programa Raul Gil, em 2001; depois seguiu carreira na música gospel.|Became known as an amateur singer on Programa Raul Gil in 2001; he later built a gospel career.
 Rodrigo Teaser||
-Rogério Valença||
+Rogério Valença|Ex-vocalista da Calcinha Preta; morreu em 2026.|Former singer of Calcinha Preta; died in 2026.
 Rosa Passos||
 Rosemary||
 Ruan Vitor Vaqueirinho||

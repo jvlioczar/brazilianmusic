@@ -29,6 +29,15 @@ OK = {
 # (a busca automática achava um homônimo), e o site usa a pesquisa da Wikipédia.
 EXCEPTIONS = {
     "pt": {
+        "a:attooxxa": "Àttooxxá",
+        "a:os-infernais": None,
+        "m:joel-nascimento": None,
+        "m:marcus-d-angelo": None,
+        "m:fernando-rosa": None,
+        "m:julia-rezende": None,
+        "m:andre-freitas": None,
+        "m:netinho": "Netinho (cantor)",
+        "m:sergio-britto": "Sérgio Britto (músico)",
         "a:aldo-sena": "Aldo Sena",
         "a:alexandre-levy": "Alexandre Levy",
         "a:antonio-madureira": "Antônio Madureira",
@@ -71,6 +80,9 @@ EXCEPTIONS = {
         "m:samambaia": None,
     },
     "en": {
+        "m:alexandre-kassin": None,
+        "m:daniel-weksler": None,
+        "m:odair-assad": None,
         "a:aberdeen": None,
         "a:alexandre-levy": "Alexandre Levy",
         "a:amp": None,

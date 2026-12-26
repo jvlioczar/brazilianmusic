@@ -28,7 +28,63 @@ WIKI_FIX = {"m:luciano-carlos-cunha": "https://pt.wikipedia.org/wiki/Luciano_Car
 
 
 # fichas que mudaram de endereço: slug antigo -> id da ficha que ficou (o build grava uma página de redirecionamento)
-REDIRECTS = {"jojo-maronttinni": "jojo-todynho", "mc-rebecca": "rebecca", "ws-da-igrejinha": "dj-ws-da-igrejinha"}
+REDIRECTS = {"jojo-maronttinni": "jojo-todynho", "mc-rebecca": "rebecca", "ws-da-igrejinha": "dj-ws-da-igrejinha",
+             "reinaldo-o-principe-do-pagode": "reinaldo",
+             "issa-paz": "jupi77er", "attxxa": "attooxxa", "day": "day-limns"}
+ID_FIX = {"mc-binn": "mc-bin-laden"}  # nome novo, endereço antigo
+PEOPLE_REDIRECTS = {"isis-correa": "isis-correia", "luis-caldas": "luiz-caldas", "pupillo-oliveira": "pupillo", "roberto-frejat": "frejat"}
+
+
+def clip(s, n=160):
+    """Corta a descrição na última palavra inteira antes de n caracteres."""
+    if len(s) <= n:
+        return s
+    return s[:n - 1].rsplit(" ", 1)[0].rstrip(" ,;:(") + "…"
+
+
+def fill(s, extra, lo=70, hi=160):
+    """Completa uma descrição curta com frases que o catálogo já tem, até passar de lo caracteres."""
+    for x in extra:
+        if len(s) >= lo:
+            break
+        if x and len(s) + 1 + len(x) <= hi:
+            s += " " + x
+    return s
+
+
+# artigos que são de outra ficha (a banda do músico, por exemplo): (língua, chave) -> dono do artigo
+WIKI_OTHER = {}
+
+
+def wiki_owners():
+    """Descobre os artigos divididos por mais de uma ficha e de quem eles são: vale o nome igual ao título ou, sem isso, a banda."""
+    groups = ("band", "group", "duo", "collective")
+    entries = [("a:" + a["id"], a["name"], a["type"]) for a in B.ARTISTS] + [("m:" + m["slug"], m["name"], "person") for m in MUS_LIST]
+    for lang in ("pt", "en"):
+        by = {}
+        for key, name, typ in entries:
+            title = WL.get(lang, {}).get(key)
+            if title and key not in WIKI_FIX:
+                by.setdefault(title, []).append((key, name, typ))
+        for title, rows in by.items():
+            if len({norm(n) for _k, n, _t in rows}) < 2:
+                continue
+            same = [r for r in rows if norm(r[1]) == norm(re.sub(r"\s*\([^)]*\)", "", title))]
+            near = [r for r in rows if set(norm(r[1]).split()) & set(norm(title).split())]
+            owner = (same or [r for r in near if r[2] in groups] or near or [None])[0]
+            for r in rows:
+                if owner and norm(r[1]) != norm(owner[1]):
+                    WIKI_OTHER[(lang, r[0])] = (owner[1], owner[2])
+
+
+def wiki_label(lang, key):
+    """Rótulo do botão: quando o artigo é de outra ficha, diz de quem é ("Wikipedia (Krisiun, banda)")."""
+    own = WIKI_OTHER.get((lang, key))
+    if not own or key in WIKI_FIX:
+        return "Wikipedia"
+    kind = ITXT[lang]["typeN"][own[1]].lower() if own[1] in ("band", "group", "duo", "collective") else ""
+    return f"Wikipedia ({own[0]}{', ' + kind if kind else ''})"
+
 
 
 def wiki_for(lang, key, name, extra):
@@ -49,7 +105,7 @@ def wiki_same(*keys):
             out.append(WIKI_FIX[key])
         for lg in ("pt", "en"):
             title = WL.get(lg, {}).get(key)
-            if title:
+            if title and (lg, key) not in WIKI_OTHER:
                 u = f"https://{lg}.wikipedia.org/wiki/" + quote(title.replace(" ", "_"), safe="()_,'!-.")
                 if u not in out:
                     out.append(u)
@@ -103,8 +159,8 @@ ITXT = {
         alsoArtist="Ver também no diretório de artistas", shows_h="Programas de TV", family="Família", subgenres="Subgêneros", debutL="Estreia",
         stateL="Estado", tierL="Nível", typeL="Tipo", roleL="Listas", roles=dict(voc="Vocalistas", gtr="Guitarristas", bss="Baixistas", drm="Bateristas", prd="Produtores", inf="Influenciadores", vio="Violão e viola", tec="Teclados e piano", san="Sanfona e gaita", cho="Bandolim e cavaquinho", sop="Sopros", per="Percussão"),
         roleSing=dict(voc="Voz", gtr="Guitarra", bss="Baixo", drm="Bateria", prd="Produção", inf="Criação de conteúdo", vio="Violão e viola", tec="Teclados e piano", san="Sanfona", cho="Bandolim e cavaquinho", sop="Sopros", per="Percussão"),
-        infNote=dict(vj="Ex-VJ ou apresentador de programa musical que segue produzindo conteúdo sobre música.", crit="Jornalismo e crítica musical no Instagram: resenhas, fatos e curiosidades.", edu="Ensina teoria, instrumento e produção musical no Instagram."), listed="Aparece nas listas {x}.", featured="Tem ficha de destaque na lista.",
-        sameRole="Na mesma lista", sub_desc="Subgênero da família {f}, com registro desde {y}.", sub_count="O catálogo reúne {a} e {s} ligadas a ele.",
+        infNote=dict(vj="Ex-VJ ou apresentador de programa musical que segue produzindo conteúdo sobre música.", crit="Jornalismo e crítica musical no Instagram: resenhas, fatos e curiosidades.", edu="Ensina teoria, instrumento e produção musical no Instagram."), listed="Aparece nas listas {x}.", listed1="Aparece na lista de {x}.", featured="Tem ficha de destaque na lista.",
+        sameRole="Na mesma lista", subOf="{s}: subgênero de {f}", sub_desc="Subgênero da família {f}, com registro desde {y}.", sub_count="O catálogo reúne {a} e {s} ligadas a ele.",
         sub_count_a="O catálogo reúne {a} ligados a ele.", artistsN=("{n} artista", "{n} artistas"), siblings="Outros subgêneros da família",
         artistsH="Artistas", songsH="Músicas na linha do tempo", sinceL="Desde", netL="Emissora", yearsL="Anos", orgL="Organiza", cityL="Cidade",
         alumni="Artistas que passaram pelo programa", kindL="Tipo", whereL="Onde aparece", wiki_extra="música brasileira", instr_extra="instrumento musical",
@@ -122,8 +178,8 @@ ITXT = {
         alsoArtist="See also in the artist directory", shows_h="TV shows", family="Family", subgenres="Subgenres", debutL="Debut",
         stateL="State", tierL="Tier", typeL="Type", roleL="Lists", roles=dict(voc="Singers", gtr="Guitarists", bss="Bassists", drm="Drummers", prd="Producers", inf="Influencers", vio="Acoustic guitar and viola", tec="Keyboards and piano", san="Accordion", cho="Mandolin and cavaquinho", sop="Winds", per="Percussion"),
         roleSing=dict(voc="Vocals", gtr="Guitar", bss="Bass", drm="Drums", prd="Production", inf="Content creation", vio="Acoustic guitar and viola", tec="Keyboards and piano", san="Accordion", cho="Mandolin and cavaquinho", sop="Winds", per="Percussion"),
-        infNote=dict(vj="A former VJ or music-show presenter who still makes music content.", crit="Music journalism and criticism on Instagram: reviews, facts and trivia.", edu="Teaches music theory, instruments and production on Instagram."), listed="Listed under {x}.", featured="Featured with a full profile in the list.",
-        sameRole="In the same list", sub_desc="Subgenre of the {f} family, on record since {y}.", sub_count="The catalogue lists {a} and {s} linked to it.",
+        infNote=dict(vj="A former VJ or music-show presenter who still makes music content.", crit="Music journalism and criticism on Instagram: reviews, facts and trivia.", edu="Teaches music theory, instruments and production on Instagram."), listed="Listed under {x}.", listed1="Listed under {x}.", featured="Featured with a full profile in the list.",
+        sameRole="In the same list", subOf="{s}: subgenre of {f}", sub_desc="Subgenre of the {f} family, on record since {y}.", sub_count="The catalogue lists {a} and {s} linked to it.",
         sub_count_a="The catalogue lists {a} linked to it.", artistsN=("{n} artist", "{n} artists"), siblings="Other subgenres in the family",
         artistsH="Artists", songsH="Songs in the timeline", sinceL="Since", netL="Network", yearsL="Years", orgL="Organizer", cityL="City",
         alumni="Artists who came through the show", kindL="Type", whereL="Where it appears", wiki_extra="Brazilian music", instr_extra="musical instrument",
@@ -136,7 +192,8 @@ ROLE_PAGE = dict(voc="singers", gtr="musicians", bss="musicians", drm="musicians
 STOP = {"Zero", "Isso", "Gram", "Cine", "Raça", "Girls", "Ella", "Maria", "Luka", "Clau", "Cleo", "Silva", "Pablo", "Benin", "Huey", "Inky",
         "Hover", "Heaven", "Fluxe", "Npkn", "Blear", "Cruz", "Soro", "Canil", "Pluma", "Stela", "Daniel", "Leonardo", "Gloria", "Melody",
         "Malta", "Lagum", "Brava", "Girls", "Banana Split", "Ravena", "Paquitas", "Twister", "Polegar", "Ludov", "Mafius", "Quasar", "Magnólia"}
-ALIASES = {"mc kevin o chris": "kevin o chris", "valeska popozuda": "valesca popozuda", "mc beyonce": "ludmilla", "nacao zumbi": "chico science & nacao zumbi",
+# valor vazio: nome sem ficha no catálogo, que não pode ser ligado a um homônimo (MC Leonardo não é o Leonardo do sertanejo)
+ALIASES = {"mc leonardo": "", "attxxa": "attooxxa", "day": "day limns", "leno e lilian": "leno & lilian", "mc bin laden": "mc binn", "mc kevin o chris": "kevin o chris", "valeska popozuda": "valesca popozuda", "mc beyonce": "ludmilla", "nacao zumbi": "chico science & nacao zumbi",
            "chico science": "chico science & nacao zumbi", "detonautas": "detonautas roque clube", "hevo 84": "hevo84", "jorge ben": "jorge ben jor",
            "kevinho": "mc kevinho", "thaeme": "thaeme & thiago", "biquini": "biquini cavadao", "lobao & os ronaldos": "lobao & os ronaldos",
            "sergio mendes & brasil '66": "sergio mendes", "brasil '66": "sergio mendes", "frejat": "frejat", "roberto frejat": "frejat",
@@ -272,6 +329,7 @@ def setup(build):
             MUS_BY_ART.setdefault(own["id"], []).append(m)
         for a in linked:
             MUS_BY_ART.setdefault(a["id"], []).append(m)
+    wiki_owners()
     for s in B.C.SHOWS:
         s["slug"] = slugify(s["name"])
         s["alumni_a"] = [find_artist(x) for x in s["alumni"]]
@@ -369,7 +427,8 @@ def pager(prev, nxt):
 
 
 # ── artista ───────────────────────────────────────────────────────────────────
-def artist_paras(a, lang):
+def artist_sents(a, lang):
+    """Frases da descrição geral do artista, uma por item."""
     T, t = ITXT[lang], B.t
     tt = B.UI[lang]
     f = B.FAM[a["family"]]
@@ -396,7 +455,11 @@ def artist_paras(a, lang):
     shows = SHOWS_BY_ART.get(a["id"], [])
     if shows:
         out.append((T["shows"] if len(shows) == 1 else T["showsN"]).format(x=joinand([s["name"] for s in shows], lang)))
-    return [" ".join(out)]
+    return out
+
+
+def artist_paras(a, lang):
+    return [" ".join(artist_sents(a, lang))]
 
 
 def page_artist(pg, a, prev, nxt):
@@ -410,7 +473,7 @@ def page_artist(pg, a, prev, nxt):
              fact(T["stateL"], e(loc[1]) if loc else "") +
              fact(T["tierL"], e(tt["tiers"][a["tier"]]) if a["tier"] else ""))
     kicker = e(t(f["name"], lang)) + " · " + ", ".join(f'<a href="{sub_url(pg, 1, g)}">{e(t(B.SUB[g]["name"], lang))}</a>' for g in a["genres"])
-    links = [("Wikipedia", wiki_for(lang, "a:" + a["id"], a["name"], T["wiki_extra"])), ("Spotify", spotify(a["name"])),
+    links = [(wiki_label(lang, "a:" + a["id"]), wiki_for(lang, "a:" + a["id"], a["name"], T["wiki_extra"])), ("Spotify", spotify(a["name"])),
              ("Last.fm", lastfm(a["name"])), ("YouTube", B.yt(a["name"] + " música"))] + B.C.ARTIST_LINKS.get(a["id"], [])
     body = item_head(pg, 1, f["color"], kicker, a["name"], facts, t(a["blurb"], lang), sum(map(ord, a["id"])), tt["nav"]["artists"], pg.href(1, pg.p["artists"]))
     body += '<div class="wrap">' + desc_block(pg, artist_paras(a, lang), links)
@@ -433,7 +496,9 @@ def page_artist(pg, a, prev, nxt):
     rel = near + [x for x in rel if x not in near]
     body += f'<section class="sec-in"><h2>{e(T["related"])}</h2><div class="agrid">{"".join(B.artist_card(pg, 1, x, compact=True) for x in rel[:8])}</div></section>'
     body += pager(prev, nxt) + "</div>"
-    desc = f'{a["name"]}: {t(a["blurb"], lang) or artist_paras(a, lang)[0]}'[:300]
+    desc = clip(fill(f'{a["name"]}: {t(a["blurb"], lang)}', artist_sents(a, lang)))
+    # o primeiro subgênero no título diferencia a ficha do artista da página da pessoa e do subgênero de mesmo nome
+    seo = f'{a["name"]} ({t(B.SUB[a["genres"][0]]["name"], lang)})'
     url = abs_url(lang, "a", a["id"])
     entity = ld_compact({"@type": "MusicGroup", "@id": url + "#artist", "name": a["name"], "url": url,
                          "description": t(a["blurb"], lang) or plain(artist_paras(a, lang)[0]),
@@ -443,7 +508,7 @@ def page_artist(pg, a, prev, nxt):
                          "track": [{"@type": "MusicRecording", "name": r[1], "datePublished": str(r[0])} for r in songs[:30]],
                          "album": [{"@type": "MusicAlbum", "name": r[1], "datePublished": str(r[0])} for r in albums]})
     oth = "en" if lang == "pt" else "pt"
-    pg.write(f"{DIRS[lang]['a']}/{a['id']}.html", f"{DIRS[oth]['a']}/{a['id']}.html", 1, a["name"], desc, body, "artists", kind="ProfilePage", entity=entity)
+    pg.write(f"{DIRS[lang]['a']}/{a['id']}.html", f"{DIRS[oth]['a']}/{a['id']}.html", 1, a["name"], desc, body, "artists", kind="ProfilePage", entity=entity, seo_title=seo)
 
 
 # ── instrumentista / produtor ─────────────────────────────────────────────────
@@ -457,12 +522,13 @@ def page_musician(pg, m, prev, nxt):
         sa = m["self_artist"]
         facts += fact(T["family"], f'<a href="{pg.fam_url(1, sa["family"])}">{e(t(B.FAM[sa["family"]]["name"], lang))}</a>')
     lead = t(m["notes"][0][1:], lang) if m["notes"] else ""
-    paras = [T["listed"].format(x=joinand(roles, lang)) + (" " + T["featured"] if m["featured"] else "")]
+    listed = T["listed1"].format(x=roles[0].lower() if lang == "pt" else roles[0]) if len(roles) == 1 else T["listed"].format(x=joinand(roles, lang))
+    paras = [listed + (" " + T["featured"] if m["featured"] else "")]
     if len(m["notes"]) > 1:
         paras += [f'<b>{e(T["roleSing"][r])}</b> · {e(t((pt, en), lang))}' for r, pt, en in m["notes"]]
     if m["self_artist"]:
         paras.append(f'<a class="btn pri" href="{art_url(pg, 1, m["self_artist"])}">{e(T["alsoArtist"])} →</a>')
-    links = [("Wikipedia", wiki_for(lang, "m:" + m["slug"], m["name"], T["wiki_extra"])), ("Spotify", spotify(m["name"])),
+    links = [(wiki_label(lang, "m:" + m["slug"]), wiki_for(lang, "m:" + m["slug"], m["name"], T["wiki_extra"])), ("Spotify", spotify(m["name"])),
              ("Last.fm", lastfm(m["name"], direct=False)), ("YouTube", B.yt(m["name"]))]
     if m.get("handle"):
         links.insert(0, ("Instagram", f"https://www.instagram.com/{m['handle']}/"))
@@ -479,8 +545,16 @@ def page_musician(pg, m, prev, nxt):
     url = abs_url(lang, "m", m["slug"])
     entity = ld_compact({"@type": "Person", "@id": url + "#person", "name": m["name"], "url": url, "jobTitle": ", ".join(roles),
                          "description": lead or plain(paras[0]),
-                         "sameAs": wiki_same("m:" + m["slug"], *(["a:" + m["self_artist"]["id"]] if m["self_artist"] else []))})
-    pg.write(f"{DIRS[lang]['m']}/{m['slug']}.html", f"{DIRS[oth]['m']}/{m['slug']}.html", 1, m["name"], (lead or paras[0])[:300], body, ROLE_PAGE[m["roles"][0]], kind="ProfilePage", entity=entity)
+                         "sameAs": wiki_same("m:" + m["slug"], *(["a:" + m["self_artist"]["id"]] if m["self_artist"] and m["self_artist"]["id"] == m["slug"] else []))})
+    sings = [T["roleSing"][r] for r in m["roles"]]
+    what = joinand([sings[0]] + [x.lower() for x in sings[1:2]], lang)
+    desc = f'{m["name"]} ({what.lower()}): {lead}' if lead else f'{m["name"]}: {listed}'
+    if lead and not re.search(r"[.!?…]$", desc):
+        desc += "."
+    link = joinand([x["name"] for x in m["artists"][:3]], lang)
+    desc = clip(fill(desc, [listed if lead else "", (T["linkedArt"] + ": " + link + ".") if link else "", T["featured"] if m["featured"] else ""]))
+    pg.write(f"{DIRS[lang]['m']}/{m['slug']}.html", f"{DIRS[oth]['m']}/{m['slug']}.html", 1, m["name"], desc, body, ROLE_PAGE[m["roles"][0]], kind="ProfilePage", entity=entity,
+             seo_title=f'{m["name"]} ({what.lower()})', index=bool(m["notes"]))  # sem texto próprio: fora do índice até ganhar uma nota
 
 
 # ── subgênero ─────────────────────────────────────────────────────────────────
@@ -519,7 +593,8 @@ def page_subgenre(pg, s, prev, nxt):
     url = abs_url(lang, "s", s["id"])
     entity = ld_compact({"@type": "DefinedTerm", "@id": url + "#genre", "name": name, "url": url, "description": t(s["blurb"], lang) or plain(paras[0]),
                          "inDefinedTermSet": {"@type": "DefinedTermSet", "name": tt["genresH"], "url": f"{B.SITE}/{'pt/' if lang == 'pt' else ''}{pg.p['genres']}"}})
-    pg.write(f"{DIRS[lang]['s']}/{s['id']}.html", f"{DIRS[oth]['s']}/{s['id']}.html", 1, name, (t(s["blurb"], lang) or paras[0])[:300], body, "genres", kind="Article", entity=entity)
+    pg.write(f"{DIRS[lang]['s']}/{s['id']}.html", f"{DIRS[oth]['s']}/{s['id']}.html", 1, name, clip(fill(f'{name}: {t(s["blurb"], lang)}' if s["blurb"] and len(t(s["blurb"], lang)) < 70 else t(s["blurb"], lang) or paras[0], [paras[0]])), body, "genres", kind="Article", entity=entity,
+             seo_title=T["subOf"].format(s=name, f=t(f["name"], lang)))
 
 
 # ── programas, prêmios, festivais, instrumentos ───────────────────────────────
@@ -532,7 +607,9 @@ def simple_page(pg, kind, slug, color, kicker, title, facts, lead, paras, links,
     if entity:
         url = abs_url(lang, kind, slug)
         entity = ld_compact({"@id": url + "#thing", "name": title, "url": url, "description": lead} | entity)
-    pg.write(f"{DIRS[lang][kind]}/{slug}.html", f"{DIRS[oth][kind]}/{slug}.html", 1, title, (lead or title)[:300], body, cur, kind="Article", entity=entity)
+    info = "; ".join(plain(x).replace("  ", " ") for x in re.findall(r"<span>.*?</span>", facts))
+    desc = clip(fill(lead if len(lead) >= 70 else f"{title}: {lead}", [info + "." if info else "", kicker + "."]))
+    pg.write(f"{DIRS[lang][kind]}/{slug}.html", f"{DIRS[oth][kind]}/{slug}.html", 1, title, desc, body, cur, kind="Article", entity=entity)
 
 
 def page_show(pg, s):

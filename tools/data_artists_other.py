@@ -26,7 +26,7 @@ Alcione|solo|samba-raiz,samba-cancao|1972|MA|A||A "Marrom": "Não Deixe o Samba 
 Elza Soares|solo|samba-jazz,soul-brasileiro,nova-mpb|1959|RJ|S||Do samba sincopado dos anos 1960 à reinvenção em "A Mulher do Fim do Mundo" (2015); eleita a cantora do milênio pela BBC em 1999.|From 1960s syncopated samba to the reinvention of "A Mulher do Fim do Mundo" (2015); named singer of the millennium by the BBC in 1999.
 Jorge Aragão|solo|pagode|1976|RJ|A||Fundador do Fundo de Quintal e compositor de "Coisinha do Pai" e "Vou Festejar".|Fundo de Quintal founder and composer of "Coisinha do Pai" and "Vou Festejar".
 Arlindo Cruz|solo|pagode|1981|RJ|A||Banjo do Fundo de Quintal e autor de centenas de sambas: "Meu Lugar", "O Show Tem Que Continuar"; morreu em 2025.|Fundo de Quintal's banjo and author of hundreds of sambas: "Meu Lugar", "O Show Tem Que Continuar"; died in 2025.
-Fundo de Quintal|band|pagode|1980|RJ|S||Nascido no Cacique de Ramos, criou a linguagem do pagode com banjo, tantã e repique de mão.|Born at Cacique de Ramos, it created the language of pagode with banjo, tantã and hand repique.
+Fundo de Quintal|band|pagode|1980|RJ|S||Nascido no Cacique de Ramos, criou a linguagem do pagode com banjo, tantã e repique de mão; Bira Presidente, fundador, morreu em 2025.|Born at Cacique de Ramos, it created the language of pagode with banjo, tantã and hand repique; Bira Presidente, a founder, died in 2025.
 Zeca Pagodinho|solo|pagode,samba-raiz|1983|RJ|S||O sambista mais popular do Brasil: "Deixa a Vida Me Levar", "Verdade", "Vai Vadiar".|Brazil's most popular sambista: "Deixa a Vida Me Levar", "Verdade", "Vai Vadiar".
 Dona Ivone Lara|solo|samba-raiz|1965|RJ|A||Primeira mulher a compor samba-enredo para escola de samba; "Sonho Meu", "Alguém Me Avisou".|The first woman to write a samba-enredo for a samba school; "Sonho Meu", "Alguém Me Avisou".
 Adoniran Barbosa|solo|samba-raiz|1941|SP|A||O samba paulistano com sotaque italiano: "Trem das Onze", "Saudosa Maloca".|São Paulo samba with an Italian accent: "Trem das Onze", "Saudosa Maloca".
@@ -52,7 +52,7 @@ Nara Leão|solo|bossa-nova,mpb-classica,tropicalia|1963|ES|A||A "musa da bossa n
 Carlos Lyra|solo|bossa-nova|1958|RJ|A||"Minha Namorada", "Você e Eu", "Coisa Mais Linda".|"Minha Namorada", "Você e Eu", "Coisa Mais Linda".
 Roberto Menescal|solo|bossa-nova|1958|ES|A||"O Barquinho", "Rio" e violão da primeira geração.|"O Barquinho", "Rio" and the guitar of the first generation.
 Astrud Gilberto|solo|bossa-nova|1963|BA|A||A voz de "The Girl from Ipanema" no disco Getz/Gilberto; carreira internacional.|The voice of "The Girl from Ipanema" on Getz/Gilberto; an international career.
-Sérgio Mendes|solo|bossa-nova,jazz-brasileiro|1961|RJ|A||Brasil '66 e "Mas Que Nada" fizeram dele o brasileiro mais popular nos EUA; Grammy em 1993, por "Brasileiro".|Brasil '66 and "Mas Que Nada" made him the most popular Brazilian in the US; a Grammy in 1993, for "Brasileiro".
+Sérgio Mendes|solo|bossa-nova,jazz-brasileiro|1961|RJ|A||Brasil '66 e "Mas Que Nada" fizeram dele o brasileiro mais popular nos EUA; Grammy em 1993, por "Brasileiro"; morreu em 2024.|Brasil '66 and "Mas Que Nada" made him the most popular Brazilian in the US; a Grammy in 1993, for "Brasileiro"; died in 2024.
 Marcos Valle|solo|bossa-nova,soul-brasileiro|1963|RJ|A||"Samba de Verão" e, depois, o groove dos anos 1970 redescoberto por DJs.|"Samba de Verão" and, later, the 1970s groove rediscovered by DJs.
 Baden Powell|solo|bossa-nova,violao-brasileiro,afro-samba|1955|RJ|A||Violão de afro-sambas com Vinicius: "Berimbau", "Canto de Ossanha".|Afro-samba guitar with Vinicius: "Berimbau", "Canto de Ossanha".
 Toquinho|solo|bossa-nova,mpb-classica|1964|SP|A||Parceiro de Vinicius: "Aquarela", "Tarde em Itapuã", "O Caderno".|Vinicius's partner: "Aquarela", "Tarde em Itapuã", "O Caderno".
@@ -157,7 +157,7 @@ A's Trinca|band|rap-nacional|2012|SP|B|rapwomen|Cidade Tiradentes; letras de val
 Lurdez da Luz|solo|rap-nacional|2009|SP|B|rapwomen|Mamelo Sound System; clipe "Andei" indicado ao VMB 2011.|Mamelo Sound System; "Andei" video nominated at the 2011 VMB.
 Cris SNJ|solo|rap-nacional|1996|SP|B|rapwomen|Integrante do grupo SNJ.|Member of the group SNJ.
 Nabrisa|solo|rap-nacional|2010|SP|B|rapwomen|G98 Rap.|G98 Rap.
-Issa Paz|solo|rap-nacional|2012|SP|B|rapwomen|Projeto Rap Plus Size com Sara Donato.|Rap Plus Size project with Sara Donato.
+Jupi77er|solo|rap-nacional|2012|SP|B||Rapper do duo Rap Plus Size, com Sara Donato.|Rapper in the duo Rap Plus Size, with Sara Donato.
 Sara Donato|solo|rap-nacional|2012|SP|B|rapwomen|Frente Nacional Mulheres no Hip Hop.|Frente Nacional Mulheres no Hip Hop.
 Yzalú|solo|rap-nacional,nova-mpb|2010|SP|B|rapwomen|"Mulheres Negras".|"Mulheres Negras".
 Stefanie MC|solo|rap-nacional|1997|SP|B|rapwomen|Regravou "Rua Augusta" de Emicida.|Re-recorded Emicida's "Rua Augusta".
@@ -216,7 +216,7 @@ MC Daleste|mc|ostentacao|2011|SP|B||"Angra dos Reis"; assassinado em 2013.|"Angr
 MC Livinho|mc|funk-pop,ostentacao|2013|SP|A||"Tudo de Bom", "Cheia de Marra", "Fazer Falta".|"Tudo de Bom", "Cheia de Marra", "Fazer Falta".
 MC Kevinho|mc|funk-pop|2015|SP|A||"Olha a Explosão" (2016), "O Grave Bater".|"Olha a Explosão" (2016), "O Grave Bater".
 MC Fioti|mc|funk-pop|2016|SP|A||"Bum Bum Tam Tam" (2016), sampleando Bach, chegou a 1 bilhão de views.|"Bum Bum Tam Tam" (2016), sampling Bach, reached a billion views.
-MC Bin Laden|mc|funk-150|2013|SP|B||"Bololo Haha", "Tá Tranquilo Tá Favorável".|"Bololo Haha", "Tá Tranquilo Tá Favorável".
+MC Binn|mc|funk-150|2013|SP|B||Ex-MC Bin Laden; "Bololo Haha", "Tá Tranquilo Tá Favorável".|Formerly MC Bin Laden; "Bololo Haha", "Tá Tranquilo Tá Favorável".
 MC João|mc|funk-150|2015|SP|B||"Baile de Favela" (2015).|"Baile de Favela" (2015).
 Kevin o Chris|mc|funk-150|2017|RJ|A||O 150 BPM: "Evoluiu", "Tá Ok", "Vamos pra Gaiola".|The 150 BPM sound: "Evoluiu", "Tá Ok", "Vamos pra Gaiola".
 MC Poze do Rodo|mc|funk-150,trap|2018|RJ|A||"No Baile Nós É Mídia"; trap e funk carioca.|"No Baile Nós É Mídia"; Rio trap and funk.
@@ -227,10 +227,10 @@ MC Cabelinho|mc|funk-150,trap|2016|RJ|B||Funk, trap e atuação na TV.|Funk, tra
 MC Daniel|mc|funk-pop|2019|SP|B||"Dentro da Hilux", "Entra na Defender".|"Dentro da Hilux", "Entra na Defender".
 MC Pipokinha|mc|mandelao|2021|SP|B||"Bota na Pipokinha"; polêmicas e sucesso.|"Bota na Pipokinha"; controversy and success.
 MC Loma e as Gêmeas Lacração|group|brega-funk|2018|PE|A||"Envolvimento" (2018) lançou o brega funk ao Brasil inteiro.|"Envolvimento" (2018) launched brega funk nationwide.
-Shevchenko e Elloco|duo|brega-funk|2017|PE|B||Brega funk recifense.|Brega funk from Recife.
+Shevchenko e Elloco|duo|brega-funk|2017|PE|B||Brega funk recifense; Elloco morreu em 2024.|Brega funk from Recife; Elloco died in 2024.
 Pedro Sampaio|dj|funk-pop,electro-funk|2018|RJ|A||DJ do funk pop: "Dançarina", "No Chão Novinha", "Poc Poc".|Funk-pop DJ: "Dançarina", "No Chão Novinha", "Poc Poc".
 Dennis DJ|dj|funk-pop,electro-funk,funknejo|2000|RJ|A||Do Furacão 2000 ao pop global: "Tá OK" remix, "Vamos Beber".|From Furacão 2000 to global pop: "Tá OK" remix, "Vamos Beber".
-Rennan da Penha|dj|funk-150|2014|RJ|B||Criador do Baile da Gaiola e do 150 BPM.|Creator of Baile da Gaiola and the 150 BPM sound.
+Rennan da Penha|dj|funk-150|2014|RJ|B||DJ do Baile da Gaiola e um dos nomes que aceleraram o funk para 150 BPM.|DJ of Baile da Gaiola and one of the names who sped funk up to 150 BPM.
 DJ Arana|dj|mandelao|2019|SP|B||Pioneiro do mandelão e da bruxaria.|A pioneer of mandelão and bruxaria.
 DJ Ws da Igrejinha|dj|mandelao||MG|B||DJ e produtor de funk nascido em Belo Horizonte; "Baile do Bruxo" (2023), com a Tropa do Bruxo.|A funk DJ and producer born in Belo Horizonte; "Baile do Bruxo" (2023), with Tropa do Bruxo.
 Tropkillaz|duo|electro-funk,funk-pop|2011|SP|B||Produtores de "Vai Malandra"; eletrônica e funk no exterior.|Producers of "Vai Malandra"; electronics and funk abroad.
@@ -268,7 +268,7 @@ Mestre Salustiano|solo|maracatu,repente|1950|PE|B||Rabequeiro e mestre de maraca
 Lia de Itamaracá|solo|coco-embolada|1960|PE|A||A rainha da ciranda, de Itamaracá.|The queen of ciranda, from Itamaracá.
 Selma do Coco|solo|coco-embolada|1990|PE|B||Coco de roda de Olinda.|Coco de roda from Olinda.
 Caju & Castanha|duo|coco-embolada,repente|1970|PE|B||Embolada e humor.|Embolada and humour.
-Oswaldinho do Acordeon|solo|forro-pe-de-serra|1960|RJ|B||Sanfoneiro do forró e do choro.|Accordionist of forró and choro.
+Oswaldinho do Acordeon|solo|forro-pe-de-serra|1963|RJ|B||Sanfoneiro do forró e do choro; morreu em 2026.|Accordionist of forró and choro; died in 2026.
 Luiz Caldas|solo|axe-music|1985|BA|S||"Fricote" (1985): a música que inaugurou o axé.|"Fricote" (1985): the song that opened axé.
 Daniela Mercury|solo|axe-music,samba-reggae|1986|BA|S||"O Canto da Cidade" (1992) levou o axé ao país inteiro; "Swing da Cor", "Rapunzel".|"O Canto da Cidade" (1992) took axé nationwide; "Swing da Cor", "Rapunzel".
 Ivete Sangalo|solo|axe-music,pop-contemporaneo|1993|BA|S|divapop|Da Banda Eva à maior estrela do axé: "Sorte Grande", "Festa", "Quando a Chuva Passar".|From Banda Eva to axé's biggest star: "Sorte Grande", "Festa", "Quando a Chuva Passar".
@@ -300,11 +300,10 @@ Manu Gavassi|solo|pop-contemporaneo,pop-alternativo|2009|SP|B|divapop|Atriz e ca
 Sandy|solo|pop-contemporaneo,teen-pop|2010|SP|A|divapop|De Sandy & Junior à carreira solo: "Me Espera", "Areia".|From Sandy & Junior to a solo career: "Me Espera", "Areia".
 Wanessa Camargo|solo|pop-contemporaneo|2000|GO|B|divapop|Filha de Zezé Di Camargo; "Amor, Amor", "Sticky Dough".|Zezé Di Camargo's daughter; "Amor, Amor", "Sticky Dough".
 Kelly Key|solo|pop-contemporaneo,teen-pop|2001|RJ|B|divapop|"Baba", "Cachorrinho": o pop teen dos anos 2000.|"Baba", "Cachorrinho": 2000s teen pop.
-Day Limns|solo|pop-contemporaneo|2012|SP|B|divapop|Pop.|Pop.
+Day Limns|solo|pop-contemporaneo|2017|SP|B|divapop|Finalista do The Voice Brasil 2017, assinava antes como Day.|Finalist on The Voice Brasil 2017, formerly credited as Day.
 Maisa Silva|solo|pop-contemporaneo|2005|SP|B|divapop|Apresentadora e atriz que também canta.|TV host and actress who also sings.
-Carol & Vitoria|duo|pop-contemporaneo|2013|SP|B|divapop|Duo de irmãs do pop.|Sister pop duo.
+Carol & Vitoria|duo|pop-contemporaneo|2013|SC|B|divapop|Duo de irmãs do pop.|Sister pop duo.
 Gabi Luthai|solo|pop-contemporaneo|2012|SP|B|divapop|Pop.|Pop.
-Day|solo|pop-contemporaneo|2017|SP|B|divapop|Finalista do The Voice Brasil 2017.|Finalist on The Voice Brasil 2017.
 Carol Biazin|solo|pop-contemporaneo|2017|PR|B|divapop|Finalista do The Voice Brasil 2017; "Beijo de Judas".|Finalist on The Voice Brasil 2017; "Beijo de Judas".
 BFF Girls|group|teen-pop|2017|SP|B|girlgroup,divapop|"Meu Crush", "Pode Parar".|"Meu Crush", "Pode Parar".
 Bella Angel|solo|pop-contemporaneo|2015|SP|B|divapop|Pop.|Pop.
@@ -321,7 +320,7 @@ Marina Sena|solo|pop-alternativo,nova-mpb|2019|MG|A|divapop|"Por Supuesto" (2021
 Duda Beat|solo|pop-alternativo|2018|PE|B||"Sinto Muito" (2018); a "sofrência pop".|"Sinto Muito" (2018); "sofrência pop".
 Jão|solo|pop-alternativo|2016|SP|A||"Idiota", "Pirata", "Me Lambe"; turnês de estádio nos anos 2020.|"Idiota", "Pirata", "Me Lambe"; stadium tours in the 2020s.
 Urias|solo|pop-lgbt,funk-pop|2019|MG|B||Pop e funk de Uberlândia; "Fúria" (2022); Grammy Latino 2026 por "Carranca".|Pop and funk from Uberlândia; "Fúria" (2022); 2026 Latin Grammy for "Carranca".
-Harmony Cats|group|disco-dance|1976|RJ|B|girlgroup|"Amigo É", "Deixa".|"Amigo É", "Deixa".
+Harmony Cats|group|disco-dance|1976|SP|B|girlgroup|"Amigo É", "Deixa".|"Amigo É", "Deixa".
 Frenéticas|group|disco-dance|1977|RJ|A|girlgroup|Seis mulheres da discoteca Frenetic Dancing Days: "Perigosa", "Dancin' Days".|Six women from the Frenetic Dancing Days disco: "Perigosa", "Dancin' Days".
 A Patotinha|group|infantil|1978|RJ|B|girlgroup|"Natal Numa Discotheque", "Melô dos Patins".|"Natal Numa Discotheque", "Melô dos Patins".
 As Melindrosas|group|disco-dance|1978|RJ|B|girlgroup|"Vamos Cantar", "De Mel e de Aniz".|"Vamos Cantar", "De Mel e de Aniz".
@@ -365,7 +364,7 @@ João Paulo & Daniel|duo|sertanejo-romantico|1985|SP|A||"Estou Apaixonado"; Dani
 Bruno & Marrone|duo|sertanejo-romantico|1994|GO|S||"Dormi na Praça", "Vida Vazia"; a dupla mais longeva do romântico.|"Dormi na Praça", "Vida Vazia"; the longest-running romantic duo.
 Rionegro & Solimões|duo|sertanejo-romantico|1989|MG|B||"Peão Apaixonado", "Frio da Madrugada".|"Peão Apaixonado", "Frio da Madrugada".
 Roberta Miranda|solo|sertanejo-romantico|1986|PB|A||A "rainha do sertanejo": "Majestade, o Sabiá", "Vá com Deus".|The "queen of sertanejo": "Majestade, o Sabiá", "Vá com Deus".
-Rick & Renner|duo|sertanejo-romantico|1991|GO|A||"Ela É Demais", "Filha"; Rick morreu em 2026.|"Ela É Demais", "Filha"; Rick died in 2026.
+Rick & Renner|duo|sertanejo-romantico|1991|DF|A||"Ela É Demais", "Filha"; Rick morreu em 2026.|"Ela É Demais", "Filha"; Rick died in 2026.
 Edson & Hudson|duo|sertanejo-romantico,rocknejo|1995|SP|B||"Azul", "Foi Deus".|"Azul", "Foi Deus".
 Amado Batista|solo|brega-romantico,sertanejo-romantico|1975|GO|A||"Secretária", "Princesa"; brega romântico de milhões de discos.|"Secretária", "Princesa"; romantic brega with millions of records.
 Matogrosso & Mathias|duo|sertanejo-romantico|1976|MS|B||"Chico Mineiro", "Pensamentos".|"Chico Mineiro", "Pensamentos".
@@ -374,7 +373,7 @@ Victor & Leo|duo|universitario|2002|MG|A||"Fada", "Borboletas"; o sertanejo univ
 Eduardo Costa|solo|universitario|2003|MG|A||"Ilegal, Imoral ou Engorda", "Enamorado".|"Ilegal, Imoral ou Engorda", "Enamorado".
 Jorge & Mateus|duo|universitario|2007|GO|S||A dupla mais ouvida do sertanejo universitário: "Pode Chorar", "Sosseguei".|The most streamed duo of sertanejo universitário: "Pode Chorar", "Sosseguei".
 João Bosco & Vinícius|duo|universitario|2003|MS|B||"Chora, Me Liga".|"Chora, Me Liga".
-Fernando & Sorocaba|duo|universitario|2008|SP|A||"Bala de Prata", "Madri".|"Bala de Prata", "Madri".
+Fernando & Sorocaba|duo|universitario|2008|PR|A||"Bala de Prata", "Madri".|"Bala de Prata", "Madri".
 Luan Santana|solo|universitario,pop-alternativo|2009|MS|S||"Meteoro", "Escreve Aí", "Morena"; ídolo teen do sertanejo.|"Meteoro", "Escreve Aí", "Morena"; sertanejo's teen idol.
 Gusttavo Lima|solo|universitario|2009|MG|S||"Balada (Tchê Tcherere Tchê Tchê)" (2011); o "Embaixador".|"Balada (Tchê Tcherere Tchê Tchê)" (2011); the "Ambassador".
 Michel Teló|solo|universitario|2009|PR|S||"Ai Se Eu Te Pego" (2011) liderou paradas em mais de 20 países.|"Ai Se Eu Te Pego" (2011) topped charts in over 20 countries.
@@ -488,7 +487,7 @@ Francisco Mignone|solo|classica-nacionalista|1920|SP|A||"Maracatu de Chico Rei",
 Alberto Nepomuceno|solo|classica-romantica,classica-nacionalista|1880|CE|B||Pai do nacionalismo musical brasileiro.|Father of Brazilian musical nationalism.
 Radamés Gnattali|solo|classica-nacionalista,choro|1930|RS|A||Entre o erudito e o popular; arranjador da Rádio Nacional.|Between classical and popular; arranger for Rádio Nacional.
 César Guerra-Peixe|solo|classica-nacionalista|1940|RJ|B||Pesquisou o maracatu e o folclore nordestino.|Researched maracatu and northeastern folklore.
-Marlos Nobre|solo|classica-contemporanea|1960|PE|B||Compositor contemporâneo premiado.|Award-winning contemporary composer.
+Marlos Nobre|solo|classica-contemporanea|1960|PE|B||Compositor contemporâneo premiado; morreu em 2024.|Award-winning contemporary composer; died in 2024.
 Nelson Freire|solo|classica-interpretes|1957|MG|S||Pianista de reputação mundial; duos com Martha Argerich.|World-renowned pianist; duos with Martha Argerich.
 Guiomar Novaes|solo|classica-interpretes|1911|SP|A||Pianista aclamada em Paris e Nova York no início do século XX.|Pianist acclaimed in Paris and New York in the early 20th century.
 Bidu Sayão|solo|classica-interpretes|1926|RJ|A||Soprano do Metropolitan Opera de 1937 a 1952.|Soprano at the Metropolitan Opera from 1937 to 1952.
@@ -501,7 +500,7 @@ Renato Borghetti|solo|musica-gaucha,jazz-brasileiro,chamame|1984|RS|A||Gaita-pon
 Luiz Marenco|solo|musica-gaucha|1990|RS|B||Canção nativista contemporânea.|Contemporary nativist song.
 Os Serranos|band|musica-gaucha|1970|RS|B||Bailes de música gaúcha há décadas.|Gaúcho dance-hall music for decades.
 Tchê Garotos|band|tche-music|1992|RS|A||A "tchê music": vanerão pop dos anos 1990.|"Tchê music": 1990s pop vanerão.
-Tchê Barbaridade|band|tche-music|1996|RS|B||Tchê music.|Tchê music.
+Tchê Barbaridade|band|tche-music|1987|RS|B||Tchê music.|Tchê music.
 Baitaca|solo|musica-gaucha|1990|RS|B||Fandango e trova.|Fandango and trova.
 Lamartine Babo|solo|marchinhas|1925|RJ|A||"O Teu Cabelo Não Nega", "Hino do Flamengo" e dos clubes cariocas.|"O Teu Cabelo Não Nega", the Flamengo anthem and those of other Rio clubs.
 Braguinha|solo|marchinhas|1929|RJ|A||João de Barro: "Chiquita Bacana", "Yes, Nós Temos Bananas", "Touradas em Madri".|João de Barro: "Chiquita Bacana", "Yes, Nós Temos Bananas", "Touradas em Madri".

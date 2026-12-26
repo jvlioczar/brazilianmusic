@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Gera favicon.svg, ícones PNG e imagens de compartilhamento (share-en.png, share-pt.png). Requer Pillow.
+"""Gera favicon.svg, ícones PNG e imagens de compartilhamento (share-en-2.png, share-pt-2.png). As imagens não levam números, que envelhecem; ao mudar o desenho, troque o sufixo aqui e em build.py. Requer Pillow.
 Logo: bandeira do Brasil com uma nota musical no círculo azul."""
 import os
 from PIL import Image, ImageDraw, ImageFont
@@ -52,22 +52,39 @@ def font(size, bold=True):
     return ImageFont.load_default()
 
 
+def tile(d, x, y, s, motif, ink):
+    """Um azulejo s×s com um motivo plano, como os painéis do site."""
+    if motif == "tri":
+        d.polygon([(x, y), (x + s, y), (x + s, y + s)], fill=ink)
+    elif motif == "tri2":
+        d.polygon([(x, y), (x, y + s), (x + s, y + s)], fill=ink)
+    elif motif == "quarter":
+        d.pieslice((x - s, y - s, x + s, y + s), 0, 90, fill=ink)
+    elif motif == "quarter2":
+        d.pieslice((x, y, x + 2 * s, y + 2 * s), 180, 270, fill=ink)
+    elif motif == "half":
+        d.rectangle((x, y, x + s, y + s // 2), fill=ink)
+    elif motif == "dot":
+        d.ellipse((x + s * .2, y + s * .2, x + s * .8, y + s * .8), fill=ink)
+
+
 def share(lang):
-    W, H = 1200, 630
-    im = Image.new("RGB", (W, H), VERDE)
+    """Desenho plano em 2× e redução no fim, para as bordas saírem lisas. Texto longe das bordas, que as redes cortam."""
+    k, W, H, S = 2, 1200, 630, 105
+    im = Image.new("RGB", (W * k, H * k), (0, 125, 54))
     d = ImageDraw.Draw(im)
-    d.ellipse((880, -200, 1400, 320), fill=(0, 178, 74))
-    d.ellipse((-160, 420, 240, 820), fill=(1, 33, 105))
-    im.paste(flag(230), (70, 80), flag(230))
+    rows = [("quarter", AMARELO), ("tri2", AZUL), ("dot", BRANCO), ("quarter2", AZUL), ("tri", AMARELO), ("half", BRANCO),
+            ("tri", AZUL), ("dot", AMARELO), ("quarter", BRANCO), ("tri2", AMARELO), ("quarter2", BRANCO), ("quarter", AZUL)]
+    for i, (motif, ink) in enumerate(rows):
+        tile(d, (W - 2 * S + (i % 2) * S) * k, (i // 2) * S * k, S * k, motif, ink)
+    logo = flag(200 * k)
+    im.paste(logo, (90 * k, 90 * k), logo)
     title = "Brazilian Music" if lang == "en" else "Música Brasileira"
     sub = "The catalogue of Brazil's music" if lang == "en" else "O catálogo da música do Brasil"
-    kick = "20 FAMILIES · 105 SUBGENRES · 961 ARTISTS · 1,010 SONGS" if lang == "en" else "20 FAMÍLIAS · 105 SUBGÊNEROS · 961 ARTISTAS · 1.010 MÚSICAS"
-    d.text((340, 90), title, font=font(84), fill=BRANCO)
-    d.text((340, 200), sub, font=font(40, False), fill=AMARELO)
-    d.rounded_rectangle((70, 350, 70 + 24 + len(kick) * 15.5, 404), radius=27, fill=AMARELO)
-    d.text((84, 360), kick, font=font(24), fill=(11, 42, 22))
-    d.text((70, 470), "brazilianmusic.biblioverse.org", font=font(30, False), fill=BRANCO)
-    im.save(os.path.join(ASSETS, f"share-{lang}.png"), optimize=True)
+    d.text((86 * k, 265 * k), title, font=font(92 * k), fill=BRANCO)
+    d.text((90 * k, 390 * k), sub, font=font(42 * k, False), fill=AMARELO)
+    d.text((90 * k, 500 * k), "brazilianmusic.biblioverse.org", font=font(30 * k, False), fill=BRANCO)
+    im.resize((W, H), Image.LANCZOS).save(os.path.join(ASSETS, f"share-{lang}-2.png"), optimize=True)
 
 
 share("en")

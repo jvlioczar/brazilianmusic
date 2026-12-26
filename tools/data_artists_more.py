@@ -28,7 +28,7 @@ Benito di Paula|solo|samba-cancao|1971|RJ|B||"Retalhos de Cetim" e "Charlie Brow
 Agepê|solo|samba-raiz|1975|RJ|B||"Deixa Eu Te Amar"; o disco "Mistura Brasileira" (1984) passou de 1 milhão de cópias.|"Deixa Eu Te Amar"; the album "Mistura Brasileira" (1984) passed a million copies.
 Belo|solo|pagode-romantico|1993|SP|A||Voz do Soweto e depois uma das maiores carreiras solo do pagode romântico.|Soweto's voice and later one of the biggest solo careers in romantic pagode.
 Soweto|band|pagode-romantico|1991|SP|B||Grupo de pagode romântico que revelou Belo.|The romantic pagode group that revealed Belo.
-Molejo|band|pagode|1988|RJ|A||Pagode bem-humorado: "Cilindrada" e "Dança da Vassoura".|Good-humoured pagode: "Cilindrada" and "Dança da Vassoura".
+Molejo|band|pagode|1988|RJ|A||Pagode bem-humorado: "Cilindrada" e "Dança da Vassoura"; Anderson Leonardo, vocalista, morreu em 2024.|Good-humoured pagode: "Cilindrada" and "Dança da Vassoura"; Anderson Leonardo, the lead singer, died in 2024.
 Katinguelê|band|pagode-romantico|1985|SP|B||Pagode paulista com "Recado à Minha Amada".|São Paulo pagode with "Recado à Minha Amada".
 Art Popular|band|pagode-romantico|1987|SP|B||"Temporal" e "Pimpolho".|"Temporal" and "Pimpolho".
 Negritude Júnior|band|pagode-romantico|1987|SP|B||Pagode paulista com "Cohab City".|São Paulo pagode with "Cohab City".
@@ -114,7 +114,6 @@ Bell Marques|solo|axe-music|2014|BA|A||Voz do Chiclete com Banana por mais de tr
 Saulo Fernandes|solo|axe-music|2013|BA|B||Ex-Banda Eva, em carreira solo.|Formerly of Banda Eva, now solo.
 Igor Kannário|solo|pagode-baiano||BA|B||O "Príncipe do Gueto" do pagodão.|Pagodão's "Prince of the Ghetto".
 O Kannalha|solo|pagode-baiano||BA|B||Pagodão baiano dos anos 2020.|Bahian pagodão of the 2020s.
-Àttøøxxá|band|pagode-baiano||BA|B||Pagodão eletrônico de Salvador.|Electronic pagodão from Salvador.
 Régis Danese|solo|louvor||MG|B||"Faz um Milagre em Mim" (2008).|"Faz um Milagre em Mim" (2008).
 Kleber Lucas|solo|louvor|1996|RJ|B||"Deus Cuida de Mim".|"Deus Cuida de Mim".
 Fernanda Brum|solo|louvor||RJ|B||Uma das vozes do louvor brasileiro desde os anos 1990.|One of the voices of Brazilian worship since the 1990s.
@@ -141,7 +140,7 @@ Raul Torres & Florêncio|duo|caipira|1942|SP|B||Pioneiros da dupla caipira no r�
 Zé Carreiro & Carreirinho|duo|caipira|1950|SP|A||Mestres do cururu e da moda de viola.|Masters of cururu and the moda de viola.
 Belmonte & Amaraí|duo|caipira|1967|SP|B||Dupla caipira de "Saudade de Minha Terra".|The caipira duo of "Saudade de Minha Terra".
 Teodoro & Sampaio|duo|sertanejo-romantico|1981|SP|B||Sertanejo romântico dos anos 1980.|1980s romantic sertanejo.
-Chrystian & Ralf|duo|sertanejo-romantico|1983|GO|B||Sertanejo romântico dos anos 1980 e 1990.|Romantic sertanejo of the 1980s and 1990s.
+Chrystian & Ralf|duo|sertanejo-romantico|1983|GO|B||Sertanejo romântico dos anos 1980 e 1990; Chrystian morreu em 2024.|Romantic sertanejo of the 1980s and 1990s; Chrystian died in 2024.
 Gian & Giovani|duo|sertanejo-romantico|1988|MG|B||"Nem Dormindo Consigo Te Esquecer".|"Nem Dormindo Consigo Te Esquecer".
 Munhoz & Mariano|duo|universitario|2009|MS|B||Sertanejo universitário: "Camaro Amarelo".|Sertanejo universitário: "Camaro Amarelo".
 Jads & Jadson|duo|sertanejo-romantico|1990|MS|B||Sertanejo romântico dos anos 1990 e 2000.|Romantic sertanejo of the 1990s and 2000s.
@@ -150,7 +149,7 @@ César Menotti & Fabiano|duo|universitario|2007|MG|B||Sertanejo dos anos 2000: "
 Hugo & Guilherme|duo|universitario|2016|GO|B||Sertanejo dos anos 2010 e 2020.|Sertanejo of the 2010s and 2020s.
 Clayton & Romário|duo|universitario|2009|MG|B||Sertanejo universitário dos anos 2010.|2010s sertanejo universitário.
 Marcos & Belutti|duo|universitario|2008|SP|B||"Domingo de Manhã".|"Domingo de Manhã".
-Diego & Victor Hugo|duo|universitario|2014|GO|A||Sertanejo dos anos 2010.|2010s sertanejo.
+Diego & Victor Hugo|duo|universitario|2009|MG|A||Sertanejo dos anos 2010.|2010s sertanejo.
 Guilherme & Benuto|duo|universitario|2019|GO|B||"Haja Colírio", com Hugo & Guilherme.|"Haja Colírio", with Hugo & Guilherme.
 Bicho de Pé|band|forro-universitario|1998|SP|B||Grupo paulista do forró universitário dos anos 2000.|São Paulo band of 2000s forró universitário.
 Jongo da Serrinha|group|jongo||RJ|B||Grupo do morro da Serrinha, em Madureira, que mantém o jongo vivo no Rio.|Group from the Serrinha hill in Madureira that keeps jongo alive in Rio.
@@ -190,8 +189,19 @@ Lobo de Mesquita|solo|classica-colonial||MG|B||Compositor e organista da música
 Gilberto Mendes|solo|classica-contemporanea||SP|B||Compositor santista, signatário do manifesto Música Nova (1963).|Composer from Santos, a signatory of the Música Nova manifesto (1963).
 Almeida Prado|solo|classica-contemporanea||SP|B||Compositor e pianista, autor das "Cartas Celestes".|Composer and pianist, author of the "Cartas Celestes".
 João Carlos Martins|solo|classica-interpretes||SP|A||Pianista e maestro, intérprete de Bach.|Pianist and conductor, a performer of Bach.
-Antonio Meneses|solo|classica-interpretes||PE|B||Violoncelista recifense, integrante do Beaux Arts Trio.|Cellist from Recife, a member of the Beaux Arts Trio.
+Antonio Meneses|solo|classica-interpretes||PE|B||Violoncelista recifense, integrante do Beaux Arts Trio; morreu em 2024.|Cellist from Recife, a member of the Beaux Arts Trio; died in 2024.
 Marlui Miranda|solo|indigena-tradicional|1979|CE|A||Cantora e pesquisadora da música indígena, de "2 IHU – Kewere: Rezar" (1997).|Singer and researcher of Indigenous music, of "2 IHU – Kewere: Rezar" (1997).
+Sabuká Kariri-Xocó|group|indigena-tradicional||AL|B||Grupo de Porto Real do Colégio, às margens do São Francisco, com mais de 20 anos de intercâmbio cultural no Brasil e no exterior.|A group from Porto Real do Colégio, on the São Francisco River, with more than 20 years of cultural exchange in Brazil and abroad.
+Nelson Nascimento|solo|piseiro|2004|BA|B||Cantor de Monte Santo apontado como o criador da pisadinha; lançou o CD O Rei da Pizadinha Volume 1 em 2004.|Singer from Monte Santo credited with creating pisadinha; released the CD O Rei da Pizadinha Volume 1 in 2004.
+Trio Tapajós|band|trio-eletrico|1956|BA|B||Trio elétrico de Orlando Tapajós, criado por volta de 1956; fez a Caetanave (1972), em homenagem a Caetano Veloso.|Orlando Tapajós's trio elétrico, created around 1956; it built the Caetanave (1972) in honour of Caetano Veloso.
+Mapu Huni Kuin|solo|indigena-tradicional||AC|B||Músico e líder espiritual do povo Huni Kuin, do Acre; gravou "Hiri Shubu Keneya Bari Bay" (2025), de rezas e cantos.|Musician and spiritual leader of the Huni Kuin people of Acre; recorded "Hiri Shubu Keneya Bari Bay" (2025), an album of prayers and songs.
+Rasu Yawanawa|solo|indigena-tradicional||AC|B||Cantor do povo Yawanawa, do Acre; gravou os saiti, cantos do seu povo, em "Kairau Vimiûû" (2025).|Singer of the Yawanawa people of Acre; recorded saiti, the songs of the Yawanawa, on "Kairau Vimiûû" (2025).
+Dan Ventura|solo|arrochadeira||BA|B||Cantor baiano apontado como o "pai da arrochadeira": "Quadradinho do Arrocha", "Passinho Debochado".|Bahian singer regarded as the "father of arrochadeira": "Quadradinho do Arrocha", "Passinho Debochado".
+Asas Livres|band|arrocha|1986|BA|B||Banda de Jailton Barbosa que levou a seresta ao arrocha, em Candeias, com disco no fim de 2000; revelou Pablo.|Jailton Barbosa's band, which turned seresta into arrocha in Candeias with a record in late 2000; it launched Pablo.
+DJ Polyvox|dj|funk-150||RJ|B||Um dos DJs que aceleraram o funk carioca para 150 BPM; álbum "150 BPM Funk".|One of the DJs who sped funk carioca up to 150 BPM; album "150 BPM Funk".
+MC Sheldon|mc|brega-funk||PE|B||O "Diamante Negro", do Recife, um dos pioneiros do brega funk, ao lado de MC Boco do Borel.|The "Diamante Negro", from Recife, a brega funk pioneer alongside MC Boco do Borel.
+Cama de Gato|group|fusion-brasileira|||B||Grupo instrumental de Rique Pantoja, Mauro Senise, Arthur Maia e Pascoal Meirelles, com primeiro disco em 1986.|Instrumental group of Rique Pantoja, Mauro Senise, Arthur Maia and Pascoal Meirelles; first album in 1986.
+Quarteto em Cy|group|afro-samba,bossa-nova|||A||Quarteto vocal feminino que canta em "Os Afro-sambas" (1966), de Baden Powell e Vinicius de Moraes.|Female vocal quartet heard on "Os Afro-sambas" (1966), by Baden Powell and Vinicius de Moraes.
 Djuena Tikuna|solo|indigena-contemporanea||AM|B||Cantora do povo Tikuna, canta na língua do seu povo.|Singer of the Tikuna people who sings in her people's language.
 Brô MC's|group|indigena-contemporanea,rap-nacional|2009|MS|B||Grupo de rap guarani kaiowá de Dourados, que rima em guarani e português.|Guarani Kaiowá rap group from Dourados, rhyming in Guarani and Portuguese.
 Kaê Guajajara|solo|indigena-contemporanea||MA|B||Cantora e compositora do povo Guajajara.|Singer-songwriter of the Guajajara people.
@@ -199,8 +209,8 @@ Owerá|solo|indigena-contemporanea,rap-nacional||SP|B||Rapper guarani mbya de S�
 Flor Ribeirinha|group|siriri-cururu|1995|MT|B||Grupo de siriri e cururu da comunidade São Gonçalo Beira Rio, em Cuiabá, premiado em festivais de folclore pelo mundo.|Siriri and cururu group from the São Gonçalo Beira Rio community in Cuiabá, a winner at folklore festivals around the world.
 Mandicuera|collective|fandango-caicara||PR|B||Associação de cultura caiçara da Ilha dos Valadares, em Paranaguá, que organiza a Festa Nacional do Fandango Caiçara.|Caiçara culture association on Ilha dos Valadares, Paranaguá, which runs the National Caiçara Fandango Festival.
 Alexandre Pires|solo|pagode-romantico,pagonejo|2001|MG|A||Ex-vocalista do Só Pra Contrariar, em carreira solo desde 2001 com baladas e samba.|Former Só Pra Contrariar singer, solo since 2001 with ballads and samba.
-Pique Novo|band|pagode-romantico|1989||B||Grupo de pagode romântico dos anos 1990.|A 1990s romantic pagode group.
-Grupo Raça|band|pagode|1985||B||Grupo de pagode dos anos 1980 e 1990.|A pagode group of the 1980s and 1990s.
+Pique Novo|band|pagode-romantico|1989||B||Grupo de pagode romântico dos anos 1990; Binho Percussão morreu em 2026.|A 1990s romantic pagode group; Binho Percussão died in 2026.
+Grupo Raça|band|pagode|1985|RJ|B||Grupo de pagode dos anos 1980 e 1990; Totonho, fundador, morreu em 2026.|A pagode group of the 1980s and 1990s; Totonho, a founder, died in 2026.
 Sombrinha|solo|pagode,partido-alto||SP|B||Cantor, compositor e cavaquinista que integrou o Fundo de Quintal.|Singer, songwriter and cavaquinho player who was a member of Fundo de Quintal.
 Reinaldo|solo|pagode-romantico,pagode||RJ|B||O "Príncipe do Pagode", um dos precursores do pagode romântico nos anos 1980.|The "Prince of Pagode", one of the forerunners of romantic pagode in the 1980s.
 Arlindinho|solo|pagode,samba-raiz|2009|RJ|B||Cantor e compositor, filho de Arlindo Cruz.|Singer-songwriter, son of Arlindo Cruz.
@@ -221,7 +231,7 @@ Grupo Bom Gosto|band|pagode||RJ|B||Grupo de pagode carioca dos anos 2000.|A Rio 
 Imaginasamba|band|pagode||RJ|B||Grupo de pagode carioca dos anos 2000 e 2010.|A Rio pagode group of the 2000s and 2010s.
 Doce Encontro|band|pagode-romantico|||B||Grupo de pagode romântico dos anos 1990.|A 1990s romantic pagode group.
 Swing & Simpatia|band|pagode|||B||Grupo de pagode dos anos 2000.|A 2000s pagode group.
-Atitude 67|band|pagode||SP|B||Grupo de Campinas que mistura pagode, pop e reggae.|Campinas group mixing pagode, pop and reggae.
+Atitude 67|band|pagode||MS|B||Grupo de Campo Grande que mistura pagode, pop e reggae.|Campo Grande group mixing pagode, pop and reggae.
 Vou Zuar|band|pagode|||B||Grupo de pagode dos anos 2010.|A 2010s pagode group.
 Tiee|solo|pagode-romantico||RJ|B||Cantor de pagode romântico.|Romantic pagode singer.
 Rodriguinho|solo|pagode-romantico||SP|B||Ex-vocalista dos Travessos, em carreira solo.|Former Os Travessos singer, now solo.
@@ -367,7 +377,7 @@ Lazzo Matumbi|solo|samba-reggae,reggae-brasileiro||BA|B||Cantor baiano do samba-
 Pagodart|band|pagode-baiano||BA|B||Grupo de pagode baiano.|A pagode baiano group.
 Fantasmão|band|pagode-baiano||BA|B||Grupo de pagode baiano.|A pagode baiano group.
 La Fúria|band|pagode-baiano||BA|B||Grupo de pagode baiano.|A pagode baiano group.
-Black Style|band|pagode-baiano||BA|B||Grupo de pagode baiano.|A pagode baiano group.
+Black Style|band|pagode-baiano,pagofunk||BA|B||Grupo de pagode baiano.|A pagode baiano group.
 Wanderley Andrade|solo|brega-romantico,lambada||PA|B||Cantor paraense de brega e lambada.|Pará singer of brega and lambada.
 Kaoma|band|lambada|1989||A||Grupo de "Chorando se Foi (Lambada)", sucesso mundial de 1989.|The group behind "Chorando se Foi (Lambada)", a worldwide hit in 1989.
 Felipe Cordeiro|solo|guitarrada,tecnobrega||PA|B||Guitarrista e cantor paraense.|Guitarist and singer from Pará.
@@ -376,14 +386,14 @@ Evaldo Braga|solo|brega-romantico||RJ|A||"O ídolo negro", de "Sorria, Sorria", 
 Carlos Alexandre|solo|brega-romantico||RN|B||Cantor potiguar do brega romântico.|Romantic brega singer from Rio Grande do Norte.
 José Augusto|solo|brega-romantico||RJ|B||Cantor romântico dos anos 1980 e 1990.|A romantic singer of the 1980s and 1990s.
 Gilliard|solo|brega-romantico||RN|B||Cantor romântico dos anos 1980.|A 1980s romantic singer.
-Diana|solo|brega-romantico|1969|RJ|B||Cantora romântica dos anos 1970.|A 1970s romantic singer.
+Diana|solo|brega-romantico|1969|RJ|B||Cantora romântica dos anos 1970; morreu em 2024.|A 1970s romantic singer; died in 2024.
 Kátia|solo|brega-romantico|1978|RJ|B||Cantora romântica dos anos 1980.|A 1980s romantic singer.
 Banda Djavú|band|tecnobrega||BA|B||Banda baiana de tecnobrega.|Bahian tecnobrega band.
 Companhia do Calypso|band|calypso|2002|PA|B||Banda de calypso dos anos 2000.|A 2000s calypso band.
 Lia Sophia|solo|carimbo,tecnobrega|||B||Cantora da música paraense contemporânea.|Singer of contemporary Pará music.
 Paulo Sérgio|solo|brega-romantico|1967|ES|A||Cantor romântico dos anos 1960, de "Última Canção".|A 1960s romantic singer, of "Última Canção".
 Altemar Dutra|solo|brega-romantico||MG|A||O "rei do bolero" brasileiro.|Brazil's "king of bolero".
-Agnaldo Rayol|solo|brega-romantico||RJ|A||Tenor e cantor romântico, astro da TV nos anos 1960.|Tenor and romantic singer, a TV star in the 1960s.
+Agnaldo Rayol|solo|brega-romantico||RJ|A||Tenor e cantor romântico, astro da TV nos anos 1960; morreu em 2024.|Tenor and romantic singer, a TV star in the 1960s; died in 2024.
 Elymar Santos|solo|brega-romantico||RJ|B||Cantor romântico carioca.|Romantic singer from Rio.
 Zaynara|solo|tecnobrega||PA|B||Única brasileira na lista "Artists to Watch 2026" da Amazon Music.|The only Brazilian on Amazon Music's "Artists to Watch 2026" list.
 Emílio Santiago|solo|mpb-classica,samba-cancao||RJ|A||A voz da série "Aquarela Brasileira", campeã de vendas.|The voice of the best-selling "Aquarela Brasileira" series.
@@ -396,7 +406,7 @@ Leo Jaime|solo|brock||GO|B||Cantor do rock brasileiro dos anos 1980.|A 1980s Bra
 Byafra|solo|pop-contemporaneo||RJ|B||Cantor de pop romântico dos anos 1980.|A 1980s romantic pop singer.
 Dalto|solo|pop-contemporaneo||RJ|B||Cantor de pop romântico dos anos 1980.|A 1980s romantic pop singer.
 Jullie|solo|teen-pop||ES|B||Cantora de teen pop dos anos 2000.|A 2000s teen-pop singer.
-Rebeldes|group|teen-pop|2011|SP|B||Banda da novela "Rebelde", da Record.|The band from Record's soap opera "Rebelde".
+Rebeldes|group|teen-pop|2011|SP|B||Banda da novela "Rebelde", da Record; Lua Blanco morreu em 2026.|The band from Record's soap opera "Rebelde"; Lua Blanco died in 2026.
 Johnny Hooker|solo|pop-lgbt||PE|B||Cantor e compositor recifense; Grammy Latino 2026 pela canção "Viver e Morrer de Amor na América Latina", com Ney Matogrosso.|Singer-songwriter from Recife; 2026 Latin Grammy for the song "Viver e Morrer de Amor na América Latina", with Ney Matogrosso.
 Jaloo|solo|pop-alternativo|2010|PA|B||Artista paraense do pop eletrônico.|Electronic pop artist from Pará.
 Juliette|solo|pop-alternativo||PB|B||Vencedora do BBB 21 que seguiu carreira de cantora.|Winner of Big Brother Brasil 21 who became a singer.
@@ -458,7 +468,7 @@ Simony|solo|infantil|1982|SP|B||Ex-integrante da Turma do Balão Mágico.|Former
 Bia Bedran|solo|infantil||RJ|B||Cantora e contadora de histórias para crianças.|Singer and storyteller for children.
 Maria Clara & JP|duo|infantil|||B||Irmãos que fazem sucesso no YouTube infantil.|Siblings who are a hit on children's YouTube.
 Luccas Neto|solo|infantil||RJ|B||Criador de conteúdo e cantor infantil.|Children's content creator and singer.
-Barbatuques|group|infantil||SP|B||Grupo paulista de percussão corporal.|São Paulo body-percussion group.
+Barbatuques|group|infantil||SP|B||Grupo paulista de percussão corporal; Marcelo Pretto morreu em 2026.|São Paulo body-percussion group; Marcelo Pretto died in 2026.
 Os Saltimbancos|collective|infantil|1977||B||A versão de Chico Buarque para o musical italiano, um clássico infantil.|Chico Buarque's version of the Italian musical, a children's classic.
 Bob Zoom|collective|infantil|||B||Canal de músicas infantis.|A children's music channel.
 Pequeno Cidadão|band|infantil||SP|B||Banda de música infantil formada por músicos e seus filhos.|A children's music band made up of musicians and their kids.
@@ -611,7 +621,7 @@ Celso Blues Boy|solo|brock||RJ|B||Guitarrista e cantor do blues brasileiro: "Aum
 Martinha|solo|jovem-guarda||MG|B||O "Queijinho de Minas" da Jovem Guarda: "Eu Daria a Minha Vida" (1968).|Jovem Guarda's "Queijinho de Minas": "Eu Daria a Minha Vida" (1968).
 Wanderley Cardoso|solo|jovem-guarda||SP|B||Ídolo da Jovem Guarda, "O Bom Rapaz".|A Jovem Guarda idol, "O Bom Rapaz".
 Eduardo Araújo|solo|jovem-guarda|1958|MG|B||Da Jovem Guarda, estourou com "O Bom" (1966).|A Jovem Guarda name who broke through with "O Bom" (1966).
-Leno & Lílian|duo|jovem-guarda|||B||Dupla da Jovem Guarda: "Pobre Menina" e "Devolva-Me".|A Jovem Guarda duo: "Pobre Menina" and "Devolva-Me".
+Leno & Lílian|duo|jovem-guarda|||B||Dupla da Jovem Guarda: "Pobre Menina" e "Devolva-Me"; Lílian morreu em 2025.|A Jovem Guarda duo: "Pobre Menina" and "Devolva-Me"; Lílian died in 2025.
 Antônio Marcos|solo|brega-romantico||SP|B||Cantor e compositor romântico, autor de "Como Vai Você" com Mário Marcos.|A romantic singer-songwriter, author of "Como Vai Você" with Mário Marcos.
 Moacyr Franco|solo|brega-romantico||MG|B||Cantor, compositor, ator e apresentador; boleros, marchinhas e baladas românticas em mais de cinco décadas.|A singer, songwriter, actor and TV host; boleros, carnival marches and romantic ballads over five decades.
 Nilton César|solo|brega-romantico||MG|B||Cantor romântico de "Férias na Índia" (1969); morreu em 2026.|A romantic singer, of "Férias na Índia" (1969); died in 2026.
@@ -665,7 +675,7 @@ Lourenço & Lourival|duo|caipira|1956|SP|B||Irmãos da música sertaneja de raiz
 As Galvão|duo|caipira|1947|SP|B||Irmãs Meire e Marilene, dupla sertaneja que cantou junta por 74 anos, de 1947 a 2021.|Sisters Meire and Marilene, a sertanejo duo who sang together for 74 years, from 1947 to 2021.
 Rolando Boldrin|solo|caipira||SP|B||Cantor, ator e apresentador do "Sr. Brasil" na TV Cultura.|A singer, actor and host of "Sr. Brasil" on TV Cultura.
 Sula Miranda|solo|sertanejo-romantico|1986|SP|B||Ex-Melindrosas, a "Rainha dos Caminhoneiros" do sertanejo.|Ex-Melindrosas, sertanejo's "Queen of the Truckers".
-João Carreiro & Capataz|duo|universitario||MT|B||Dupla cuiabana de modão e sertanejo.|A duo from Cuiabá of modão and sertanejo.
+João Carreiro & Capataz|duo|universitario||MT|B||Dupla cuiabana de modão e sertanejo; João Carreiro morreu em 2024.|A duo from Cuiabá of modão and sertanejo; João Carreiro died in 2024.
 Bruna Viola|solo|caipira||MT|B||Violeira mato-grossense, vencedora de um Grammy Latino em 2017.|A viola player from Mato Grosso, winner of a 2017 Latin Grammy.
 Gabriel Diniz|solo|forro-eletronico||MS|B||"Jenifer" (2018), do refrão "o nome dela é Jenifer", foi um dos maiores sucessos de 2019; morreu num acidente aéreo em 2019.|"Jenifer" (2018), with the chorus "o nome dela é Jenifer" ("her name is Jenifer"), was one of the biggest hits of 2019; he died in a plane crash in 2019.
 Frank Aguiar|solo|forro-eletronico|1992|PI|B||O "cãozinho dos teclados" do forró eletrônico.|Electronic forró's "little keyboard dog".

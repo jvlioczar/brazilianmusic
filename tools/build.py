@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Gera o site Música Brasileira: EN na raiz, PT em /pt/. Rode: python tools/build.py"""
-import html, json, os, re, shutil, sys
-from urllib.parse import quote_plus
+import hashlib, html, json, os, re, shutil, sys
+from urllib.parse import quote_plus, urljoin
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -22,7 +22,7 @@ CF_SNIPPET = f'''<!-- Cloudflare Web Analytics --><script defer src='https://sta
 L = {"pt": 0, "en": 1}
 # a família começa no subgênero mais antigo
 for _f in C.FAMILIES:
-    _f["since"] = min([_f["since"]] + [_s["since"] for _s in _f["subs"]])
+    _f["since"] = 1950 if _f["id"] == "axe" else min([_f["since"]] + [_s["since"] for _s in _f["subs"]])
 FAM = {f["id"]: f for f in C.FAMILIES}
 SUB = {}
 for f in C.FAMILIES:
@@ -68,7 +68,7 @@ for a in ARTISTS:
     code = FAM[a["family"]]["code"]
     counter[code] = counter.get(code, 0) + 1
     a["code"] = f"{code}-{counter[code]:03d}"
-    a["id"] = IT.slugify(a["name"])
+    a["id"] = IT.ID_FIX.get(IT.slugify(a["name"]), IT.slugify(a["name"]))
 assert len({a["id"] for a in ARTISTS}) == len(ARTISTS)
 BY_SUB = {}
 for a in ARTISTS:
@@ -142,6 +142,16 @@ def abs_page(lang, rel):
 
 LOGO = '<svg viewBox="0 0 70 49" aria-hidden="true"><rect width="70" height="49" rx="10" fill="#009739"/><path d="M35 4.5 65.5 24.5 35 44.5 4.5 24.5z" fill="#fedd00"/><circle cx="35" cy="24.5" r="12.5" fill="#012169"/><circle cx="31.3" cy="30.2" r="3.7" fill="#fff"/><path d="M34.6 29.6V16.2" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M34.6 16.2c4.2 1.4 6.4 4.3 5.2 8.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>'
 URLS = []
+WRITTEN = set()  # caminhos gravados nesta rodada; o que sobrar nas pastas geradas é apagado no fim (clean_old)
+
+
+def asset_v(name):
+    """Versão do arquivo no endereço, para o navegador não misturar HTML novo com CSS ou JS antigo."""
+    raw = open(os.path.join(ROOT, "assets", name), "rb").read().replace(b"\r\n", b"\n")
+    return f"{name}?v={hashlib.md5(raw).hexdigest()[:8]}"
+
+
+CSS_V, JS_V = asset_v("style.css"), asset_v("app.js")
 
 # ── azulejos (painéis geométricos à Athos Bulcão) ─────────────────────────────
 import random as _rnd
@@ -226,7 +236,7 @@ class Page:
     def fam_url(self, depth, fid):
         return self.href(depth, f"{self.p['gdir']}/{fid}.html")
 
-    def write(self, rel, other, depth, title, desc, body, cur="", kind="WebPage", extra_head="", entity=None):
+    def write(self, rel, other, depth, title, desc, body, cur="", kind="WebPage", extra_head="", entity=None, seo_title="", index=True, absolute=False):
         lang, tt, p = self.lang, self.t, self.p
         prefix = "" if lang == "en" else "pt/"
         canonical = f"{SITE}/{prefix}{rel}".replace("index.html", "")
@@ -236,7 +246,7 @@ class Page:
         other_href = ("../" * depth + "pt/" + other) if lang == "en" else ("../" * (depth + 1) + other)
         other_href = other_href.replace("index.html", "") or "./"
         nav = self.menu(depth, cur)
-        og = f"{SITE}/assets/share-{lang}.png"
+        og = f"{SITE}/assets/share-{lang}-2.png"  # nome novo a cada troca: as redes guardam a imagem antiga
         home_url = SITE + "/" + prefix
         org_ref = {"@id": ORG["@id"]}
         graph = [{"@type": kind, "@id": canonical + "#page", "name": title, "headline": title, "description": desc, "url": canonical, "image": og, "inLanguage": tt["html"],
@@ -255,7 +265,11 @@ class Page:
         if entity:
             graph[0]["mainEntity"] = entity
         ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False)
-        full_title = title if title.startswith(tt["site"]) else f"{title} · {tt['site']}"
+        full_title = title if title.startswith(tt["site"]) else f"{seo_title or title} · {tt['site']}"
+        if len(full_title) > 70:
+            full_title = f"{seo_title or title}"
+        if len(full_title) > 70:
+            full_title = f"{title} · {tt['site']}"
         doc = f"""<!doctype html>
 <html lang="{tt['html']}">
 <head>
@@ -264,7 +278,7 @@ class Page:
 <title>{e(full_title)}</title>
 <meta name="description" content="{e(desc)}">
 <meta name="author" content="BiblioVerse">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="robots" content="{'index, follow, max-image-preview:large' if index else 'noindex, follow'}">
 <link rel="canonical" href="{canonical}">
 <link rel="alternate" hreflang="pt-BR" href="{pt_url}">
 <link rel="alternate" hreflang="en" href="{en_url}">
@@ -289,7 +303,7 @@ class Page:
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&family=Instrument+Sans:wght@400;500;600;700&family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{assets}assets/style.css">
+<link rel="stylesheet" href="{assets}assets/{CSS_V}">
 <script src="https://biblioverse.org/superbar.js" defer></script>{extra_head}
 </head>
 <body class="lang-{lang}">
@@ -309,16 +323,20 @@ class Page:
 <div class="foot-links"><a href="{self.href(depth, p['about'])}">{e(tt['nav']['about'])}</a><a href="{self.href(depth, p['privacy'])}">{e(tt['privacyH'])}</a><a href="https://biblioverse.org">BiblioVerse</a><a href="{other_href}" hreflang="{'en' if lang == 'pt' else 'pt-BR'}">{tt['switch']}</a></div>
 <div class="foot-meta mono">© {BUILT[:4]} BiblioVerse · {e(tt["updated"])} {BUILT[5:7]}/{BUILT[:4]}</div>
 </div></footer>
-<script src="{assets}assets/app.js" defer></script>
+<script src="{assets}assets/{JS_V}" defer></script>
 {CF_SNIPPET}
 </body>
 </html>
 """
+        if absolute:  # o GitHub Pages serve o 404.html em qualquer pasta: todo endereço precisa partir da raiz
+            doc = re.sub(r'(href|src)="(?!https?:|#|/)([^"]*)"', lambda m: f'{m[1]}="{urljoin("/" + prefix, m[2])}"', doc)
         path = os.path.join(ROOT, prefix, rel)
+        WRITTEN.add(os.path.normpath(path))
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding="utf8", newline="\n") as f:
             f.write(doc)
-        URLS.append((canonical, pt_url, en_url))
+        if index:
+            URLS.append((canonical, pt_url, en_url))
 
 
 def other(lang, key):
@@ -339,15 +357,14 @@ def artist_card(pg, depth, a, compact=False):
     meta = " · ".join(x for x in [tt["types"].get(a["type"], a["type"]), str(a["year"]) if a["year"] else "", a["uf"]] if x)
     tier = f'<span class="tier t-{a["tier"]}" title="{e(tt["tiers"][a["tier"]])}">{a["tier"]}</span>' if a["tier"] else ""
     blurb = t(a["blurb"], lang)
-    search = e((a["name"] + " " + " ".join(t(SUB[g]["name"], lang) for g in a["genres"]) + " " + blurb).lower())
     decade = f"{a['year'] // 10 * 10}s" if a["year"] else ""
     body = f'<div class="ac-top"><span class="code mono" style="color:var(--cx)">{e(t(f["name"], lang))}</span>{tier}</div><h3><a href="{IT.art_url(pg, depth, a)}">{e(a["name"])}</a></h3><div class="meta mono">{e(meta)}</div>'
     if not compact:
         body += f'<p>{e(blurb)}</p>' if blurb else ""
         body += chips(pg, depth, a["genres"])
         body += f'<a class="yt" href="{yt(a["name"] + " música")}" target="_blank" rel="noopener">▶ {e(tt["listen"])}</a>'
-    return (f'<article class="acard{" compact" if compact else ""}" id="{a["id"]}" style="--c:{f["color"]}" data-f="{f["code"]}" data-type="{a["type"]}" data-tier="{a["tier"]}" '
-            f'data-dec="{decade}" data-tags="{" ".join(a["tags"])}" data-name="{e(a["name"].lower())}" data-year="{a["year"]}" data-tierord="{TIER_ORDER[a["tier"]]}" data-search="{search}">{body}</article>')
+    return (f'<article class="acard{" compact" if compact else ""}"{"" if depth and a["id"] in SUB else f' id="{a["id"]}"'} style="--c:{f["color"]}" data-f="{f["code"]}" data-type="{a["type"]}" data-tier="{a["tier"]}" '
+            f'data-dec="{decade}" data-tags="{" ".join(a["tags"])}" data-uf="{a["uf"]}">{body}</article>')
 
 
 # ── mapa dos gêneros (SVG) ────────────────────────────────────────────────────
@@ -361,7 +378,7 @@ def genre_map(pg, depth, local=False):
     def x(year):
         year = max(y0, min(y1, year))
         return LAB + (year - y0) / (y1 - y0) * (W - LAB - 20)
-    s = [f'<svg class="gmap" viewBox="0 0 {W} {H}" role="img" aria-label="{e(pg.t["mapH"])}">']
+    s = [f'<svg class="gmap" viewBox="0 0 {W} {H}" role="group" aria-label="{e(pg.t["mapH"])}">']
     for yr in range(1880, 2030, 20):
         s.append(f'<line class="grid" x1="{x(yr):.0f}" y1="{TOP - 8}" x2="{x(yr):.0f}" y2="{H}"/><text class="axis mono" x="{x(yr):.0f}" y="{TOP - 14}" text-anchor="middle">{yr}</text>')
     for i, f in enumerate(fams):
@@ -402,7 +419,7 @@ def family_map(pg, f):
     def x(year):
         year = max(y0, min(y1, year))
         return LAB + (year - y0) / (y1 - y0) * (W - LAB - 20)
-    out = [f'<svg class="gmap fmap" viewBox="0 0 {W} {H}" role="img" aria-label="{e(t(f["name"], lang))}">']
+    out = [f'<svg class="gmap fmap" viewBox="0 0 {W} {H}" role="group" aria-label="{e(t(f["name"], lang))}">']
     for yr in range(y0 + 20, 2030, 20):
         out.append(f'<line class="grid" x1="{x(yr):.0f}" y1="{TOP - 8}" x2="{x(yr):.0f}" y2="{H}"/><text class="axis mono" x="{x(yr):.0f}" y="{TOP - 14}" text-anchor="middle">{yr}</text>')
     for i, s in enumerate(subs):
@@ -453,9 +470,9 @@ def page_home(pg):
         f'<span class="mono code">→ {e(" · ".join(t(FAM[x]["name"], lang) for x in fams))}</span><b class="like-t">{e(t(lbl, lang))}</b><small>{e(t(who, lang))}</small></button>'
         for lbl, fams, who in C.IF_YOU_LIKE)
     fam_cards = "".join(
-        f'<a class="fcard" style="--c:{f["color"]}" href="{pg.fam_url(0, f["id"])}" data-fam="{f["id"]}">{strip(sum(map(ord, f["id"])) % 1000, f["color"], ["#ffffff", "#fedd00"], cols=8, cls="tstrip card-strip")}<span class="mono code">{f["code"]} · {f["since"]}</span><h3>{e(t(f["name"], lang))}</h3><p>{e(t(f["where"], lang))}</p><span class="mono small">{len(f["subs"])} {e(tt["stats"]["subs"])} · {sum(1 for a in ARTISTS if a["family"] == f["id"])} {e(tt["stats"]["artists"])}</span></a>'
+        f'<a class="fcard" style="--c:{f["color"]}" href="{pg.fam_url(0, f["id"])}" data-fam="{f["id"]}">{strip(sum(map(ord, f["id"])) % 1000, f["color"], ["#ffffff", "#fedd00"], cols=8, cls="tstrip card-strip")}<span class="mono code">{f["code"]} · {f["since"]}</span><h3>{e(t(f["name"], lang))}</h3><p>{e(t(f["where"], lang))}</p><span class="mono small">{len(f["subs"])} {e(tt["stats"]["subs"][:-1] if len(f["subs"]) == 1 else tt["stats"]["subs"])} · {sum(1 for a in ARTISTS if a["family"] == f["id"])} {e(tt["stats"]["artists"])}</span></a>'
         for f in C.FAMILIES)
-    doors = "".join(f'<a class="door" href="{pg.p[k]}"><span class="mono">{e(m)}</span><h3>{e(h)}</h3><p>{e(d)}</p></a>' for k, m, h, d in tt["doors"])
+    doors = "".join(f'<a class="door" href="{pg.p[k]}"><span class="mono">{e(m)}</span><h3>{e(h)}</h3><p>{e(d.format(**seo_stats(lang)))}</p></a>' for k, m, h, d in tt["doors"])
     ticker = " · ".join(e(a["name"]) for a in ARTISTS if a["tier"] == "S")
     body = f"""<section class="hero"><div class="wrap hero-grid"><div class="hero-txt">
 <h1>{tt['heroH']}</h1>
@@ -480,7 +497,7 @@ def page_genres(pg):
         n = sum(1 for a in ARTISTS if a["family"] == f["id"])
         subs = ", ".join(t(s["name"], lang) for s in f["subs"][:6]) + ("…" if len(f["subs"]) > 6 else "")
         cards += (f'<a class="gcard" style="--c:{f["color"]}" href="{pg.p["gdir"]}/{f["id"]}.html">{strip(sum(map(ord, f["id"])) % 1000, f["color"], ["#ffffff", "#fedd00"], cols=10, cls="tstrip card-strip")}<div class="gc-top"><span class="mono code">{f["code"]}</span><span class="mono">{e(tt["since"])} {f["since"]}</span></div>'
-                  f'<h2>{e(t(f["name"], lang))}</h2><p class="where mono">{e(t(f["where"], lang))}</p><p>{e(t(f["blurb"], lang))}</p><p class="subs"><b>{len(f["subs"])} {e(tt["stats"]["subs"])}:</b> {e(subs)}</p>'
+                  f'<h2>{e(t(f["name"], lang))}</h2><p class="where mono">{e(t(f["where"], lang))}</p><p>{e(t(f["blurb"], lang))}</p><p class="subs"><b>{len(f["subs"])} {e(tt["stats"]["subs"][:-1] if len(f["subs"]) == 1 else tt["stats"]["subs"])}:</b> {e(subs)}</p>'
                   f'<span class="mono small">{n} {e(tt["stats"]["artists"])}</span></a>')
     fus = sorted(((s, f) for f in C.FAMILIES for s in f["subs"] if s.get("fusion")), key=lambda x: (x[0]["since"], t(x[0]["name"], lang)))
     fus_html = "".join(
@@ -541,7 +558,7 @@ def page_family(pg, f, i):
     ent = {"@type": "DefinedTerm", "@id": furl + "#genre", "name": t(f["name"], lang), "url": furl, "description": t(f["blurb"], lang),
            "inDefinedTermSet": {"@type": "DefinedTermSet", "name": tt["genresH"], "url": abs_page(lang, pg.p["genres"])},
            "hasPart": [{"@type": "DefinedTerm", "name": t(x["name"], lang), "url": IT.abs_url(lang, "s", x["id"]) if x["id"] not in IT.SAME_AS_FAMILY else furl} for x in f["subs"]]}
-    pg.write(f"{pg.p['gdir']}/{fid}.html", f"{other(lang, 'gdir')}/{fid}.html", 1, t(f["name"], lang), t(f["blurb"], lang)[:300], body, "genres", kind="Article", entity=ent)
+    pg.write(f"{pg.p['gdir']}/{fid}.html", f"{other(lang, 'gdir')}/{fid}.html", 1, t(f["name"], lang), IT.clip(t(f["blurb"], lang)), body, "genres", kind="Article", entity=ent)
 
 
 def page_artists(pg):
@@ -551,6 +568,7 @@ def page_artists(pg):
     type_opts = "".join(f'<option value="{k}">{e(v)}</option>' for k, v in tt["types"].items())
     tier_opts = "".join(f'<option value="{k}">{e(v)}</option>' for k, v in tt["tiers"].items())
     decs = sorted({f"{a['year'] // 10 * 10}s" for a in ARTISTS if a["year"]})
+    ufs = {k: re.sub(r"^(d[oae]s?|the) ", "", v[L[lang]]) for k, v in IT.UF.items()}
     dec_opts = "".join(f'<option value="{d}">{d}</option>' for d in decs)
     tag_opts = "".join(f'<option value="{k}">{e(v)}</option>' for k, v in tt["tags"].items())
     body = f"""<div class="wrap">{head_block(f'{STATS["a"]} {e(tt["stats"]["artists"])}', e(tt["artistsH2"]), tt["artistsLead"], seed=31)}
@@ -565,7 +583,7 @@ def page_artists(pg):
 <button class="btn" id="fReset" type="button">{e(tt['reset'])}</button>
 <span class="mono count"><b id="count">{STATS['a']}</b> {e(tt['results'])}</span>
 </div>
-<div class="agrid" id="agrid">{cards}</div><p class="none mono" id="noneMsg" hidden>{e(tt['none'])}</p></div>"""
+<div class="agrid" id="agrid" data-ufs="{e(json.dumps(ufs, ensure_ascii=False, separators=(",", ":")))}">{cards}</div><p class="none mono" id="noneMsg" hidden>{e(tt['none'])}</p></div>"""
     ent = item_list(lang, tt["artistsH2"], [(a["name"], IT.abs_url(lang, "a", a["id"])) for a in ARTISTS if a["tier"] == "S"], total=len(ARTISTS))
     pg.write(pg.p["artists"], other(lang, "artists"), 0, tt["artistsH2"], tt["artistsDesc"].format(**seo_stats(lang)), body, "artists", kind="CollectionPage", entity=ent)
 
@@ -632,7 +650,7 @@ def page_songs(pg):
         if y != cur:
             cur = y
             items += f'<li class="yhead mono" data-year="{y}" data-dec="{y // 10 * 10}">{y}</li>'
-        items += f'<li class="song" data-g="{g}" data-dec="{y // 10 * 10}" data-search="{e((s + " " + a + " " + t(FAM[g]["name"], lang)).lower())}"><span class="g mono" style="--c:{FAM[g]["color"]}" title="{e(t(FAM[g]["name"], lang))}">{FAM[g]["code"]}</span><a href="{yt(a + " " + s)}" target="_blank" rel="noopener">{e(s)}</a><small>{IT.link_credit(pg, 0, a)}</small></li>'
+        items += f'<li class="song" data-g="{g}" data-dec="{y // 10 * 10}"><span class="g mono" style="--c:{FAM[g]["color"]}" title="{e(t(FAM[g]["name"], lang))}">{FAM[g]["code"]}</span><a href="{yt(a + " " + s)}" target="_blank" rel="noopener">{e(s)}</a><small>{IT.link_credit(pg, 0, a)}</small></li>'
     counts = {}
     for *_, g in SONGS:
         counts[g] = counts.get(g, 0) + 1
@@ -642,7 +660,7 @@ def page_songs(pg):
 <select id="gsel" aria-label="{e(tt['fGenre'])}"><option value="">{e(tt['fGenre'])}: {e(tt['all'])}</option>{gopts}</select>
 <span class="mono count"><b id="scount">{STATS['n']}</b> {e(tt['results'])}</span></div>
 <div class="tabs" id="decTabs">{tabs}</div>
-<ol class="songlist" id="songlist">{items}</ol></div>"""
+<ol class="songlist" id="songlist">{items}</ol><p class="none mono" id="snone" hidden>{e(tt['none'])}</p></div>"""
     ent = item_list(lang, tt["songsH"], [], total=len(SONGS))
     pg.write(pg.p["songs"], other(lang, "songs"), 0, tt["songsH"], tt["songsDesc"].format(**seo_stats(lang)), body, "songs", kind="CollectionPage", entity=ent)
 
@@ -674,7 +692,7 @@ def page_albums(pg):
 <select id="agsel" aria-label="{e(tt['fGenre'])}"><option value="">{e(tt['fGenre'])}: {e(tt['all'])}</option>{gopts}</select>
 <span class="mono count"><b id="acount">{STATS['d']}</b> {e(tt['results'])}</span></div>
 <div class="tabs" id="adecTabs">{tabs}</div>
-<ol class="albums" id="alist">{items}</ol></div>"""
+<ol class="albums" id="alist">{items}</ol><p class="none mono" id="anone" hidden>{e(tt['none'])}</p></div>"""
     ent = item_list(lang, tt["albumsH"], [], total=len(ALBUMS))
     pg.write(pg.p["albums"], other(lang, "albums"), 0, tt["albumsH"], tt["albumsDesc"].format(**seo_stats(lang)), body, "albums", kind="CollectionPage", entity=ent)
 
@@ -757,18 +775,19 @@ def page_privacy(pg):
 
 def page_404(pg):
     tt = pg.t
-    body = f'<div class="wrap narrow"><div class="page-head"><span class="kicker mono">404</span><h1>{e(tt["notfound"])}</h1><p class="lead">{e(tt["notfoundP"])}</p><p><a class="btn pri" href="{"/" if pg.lang == "en" else "/pt/"}">{e(tt["backHome"])}</a></p></div>{mosaic(12, 3, "#007d36", FLAG_INKS, 404, cls="mosaic nf-mosaic")}</div>'
-    pg.write("404.html", "404.html", 0, tt["notfound"], tt["notfoundP"], body)
-    URLS.pop()
+    o = UI["en" if pg.lang == "pt" else "pt"]
+    second = f'<p lang="{o["html"]}">{e(o["notfound"])}. {e(o["notfoundP"])} <a href="{"/" if o["html"] == "en" else "/pt/"}">{e(o["backHome"])}</a></p>'
+    body = f'<div class="wrap narrow"><div class="page-head"><span class="kicker mono">404</span><h1>{e(tt["notfound"])}</h1><p class="lead">{e(tt["notfoundP"])}</p><p><a class="btn pri" href="{"/" if pg.lang == "en" else "/pt/"}">{e(tt["backHome"])}</a></p>{second}</div>{mosaic(12, 3, "#007d36", FLAG_INKS, 404, cls="mosaic nf-mosaic")}</div>'
+    pg.write("404.html", "404.html", 0, tt["notfound"], tt["notfoundP"], body, index=False, absolute=True)
 
 
 def write_redirects():
     """Endereços antigos de fichas unificadas (IT.REDIRECTS): página mínima com canonical e noindex, fora do sitemap."""
-    names = {a["id"]: a["name"] for a in ARTISTS}
-    for lang in ("en", "pt"):
-        d = IT.DIRS[lang]["a"]
+    arts, people = {a["id"]: a["name"] for a in ARTISTS}, {k: m["name"] for k, m in IT.MUS.items()}
+    for lang, kind, names, moved in [(lg, *x) for lg in ("en", "pt") for x in (("a", arts, IT.REDIRECTS), ("m", people, IT.PEOPLE_REDIRECTS))]:
+        d = IT.DIRS[lang][kind]
         prefix = "pt/" if lang == "pt" else ""
-        for old, new in IT.REDIRECTS.items():
+        for old, new in moved.items():
             assert new in names and old not in names, (old, new)
             url = f"{SITE}/{prefix}{d}/{new}.html"
             label = "Esta página mudou para" if lang == "pt" else "This page has moved to"
@@ -785,7 +804,21 @@ def write_redirects():
 <body><p>{label} <a href="{new}.html">{e(names[new])}</a>.</p></body>
 </html>
 """
-            open(os.path.join(ROOT, *(["pt"] if lang == "pt" else []), d, f"{old}.html"), "w", encoding="utf8", newline="\n").write(doc)
+            path = os.path.normpath(os.path.join(ROOT, prefix, d, f"{old}.html"))
+            WRITTEN.add(path)
+            with open(path, "w", encoding="utf8", newline="\n") as fh:
+                fh.write(doc)
+
+
+def clean_old():
+    """Apaga das pastas geradas as páginas que este build não gravou (fichas renomeadas ou retiradas)."""
+    dirs = [os.path.join(ROOT, *(["pt"] if lg == "pt" else []), d) for lg in ("en", "pt") for d in [*IT.DIRS[lg].values(), PATHS[lg]["gdir"]]]
+    for d in dirs:
+        for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+            p = os.path.normpath(os.path.join(d, f))
+            if f.endswith(".html") and p not in WRITTEN:
+                os.remove(p)
+                print("apagada:", os.path.relpath(p, ROOT))
 
 
 def footer_tiles():
@@ -821,6 +854,7 @@ def main():
         page_privacy(pg)
         page_404(pg)
     write_redirects()
+    clean_old()
     # sitemap / robots / manifest / CNAME
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf8", newline="\n") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n')
@@ -833,7 +867,7 @@ def main():
     import llms
     llms.write_all(sys.modules[__name__])
     open(os.path.join(ROOT, "CNAME"), "w", encoding="utf8", newline="\n").write("brazilianmusic.biblioverse.org\n")
-    man = {"name": "Brazilian Music · Música Brasileira", "short_name": "BR Music", "start_url": "/", "display": "standalone", "background_color": "#f4efe4", "theme_color": "#c62828",
+    man = {"name": "Brazilian Music · Música Brasileira", "short_name": "BR Music", "start_url": "/", "display": "standalone", "background_color": "#f4efe4", "theme_color": "#009739",
            "icons": [{"src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png"}]}
     json.dump(man, open(os.path.join(ROOT, "site.webmanifest"), "w", encoding="utf8"), ensure_ascii=False, indent=1)
     print(f"ok: {len(URLS)} pages ({n_items} item pages) · {STATS}")

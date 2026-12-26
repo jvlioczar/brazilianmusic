@@ -77,6 +77,7 @@ Cristina Buarque
 Cristina Mel
 Cynthia Luz
 Dalto
+Dan Ventura
 Daniel Gonzaga
 Daniela Araújo
 Danny Bond
@@ -163,7 +164,7 @@ Isa Buzzi
 Isabella Taviani
 Isadora Pompeo
 Ismael Silva
-Issa Paz
+Jupi77er
 J. Eskine
 Jair Oliveira
 Jaloo
@@ -231,6 +232,7 @@ Mano Walter
 Manoel Gomes
 Manu Bahtidão
 Manu Gavassi
+Mapu Huni Kuin
 Mara Lima
 Mara Maravilha
 Marcela Taís
@@ -257,7 +259,7 @@ Maurício Manieri
 Mauro Diniz
 Max de Castro
 MC Biel
-MC Bin Laden
+MC Binn
 MC Brinquedo
 MC Cabelinho
 MC Carol
@@ -315,6 +317,7 @@ Nego do Borel
 Neguinho da Beija-Flor
 Nei Lopes
 Nelson Cavaquinho
+Nelson Nascimento
 Nelson Sargento
 Nilton César
 Nívea Soares
@@ -355,6 +358,7 @@ Raphaela Santos
 Rappin' Hood
 Ras Bernardo
 Rashid
+Rasu Yawanawa
 Régis Danese
 Renato Borghetti
 Renato Teixeira

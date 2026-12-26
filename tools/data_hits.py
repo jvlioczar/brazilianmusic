@@ -18,7 +18,7 @@ HITS = """
 1939|O Que É Que a Baiana Tem?|Carmen Miranda|samba
 1941|Allah-lá-ô|Carlos Galhardo|regional
 1942|Ai, Que Saudades da Amélia|Ataulfo Alves|samba
-1946|Baião|Luiz Gonzaga|forro
+1949|Baião|Luiz Gonzaga|forro
 1946|Chico Mineiro|Tonico & Tinoco|sertanejo
 1947|Asa Branca|Luiz Gonzaga|forro
 1949|Brasileirinho|Waldir Azevedo|choro
@@ -46,8 +46,8 @@ HITS = """
 1962|Garota de Ipanema|Tom Jobim & Vinicius de Moraes|bossa
 1963|Mas Que Nada|Jorge Ben|samba
 1964|Trem das Onze|Demônios da Garoa|samba
-1964|Samba de Verão|Marcos Valle|bossa
-1964|Meu Grito|Agnaldo Timóteo|brega
+1965|Samba de Verão|Marcos Valle|bossa
+1967|Meu Grito|Agnaldo Timóteo|brega
 1965|Arrastão|Elis Regina|mpb
 1965|Carcará|Maria Bethânia|mpb
 1966|A Banda|Chico Buarque & Nara Leão|mpb
@@ -78,7 +78,7 @@ HITS = """
 1971|Amada Amante|Roberto Carlos|mpb
 1971|Não Quero Dinheiro|Tim Maia|soul
 1971|Tarde em Itapuã|Toquinho & Vinicius|mpb
-1971|Galopeira|Chitãozinho & Xororó|sertanejo
+1970|Galopeira|Chitãozinho & Xororó|sertanejo
 1972|Águas de Março|Tom Jobim|mpb
 1972|Taj Mahal|Jorge Ben|samba
 1972|Eu Não Sou Cachorro, Não|Waldick Soriano|brega
@@ -92,10 +92,10 @@ HITS = """
 1973|Bebê|Hermeto Pascoal|instrumental
 1973|Also Sprach Zarathustra (2001)|Eumir Deodato|instrumental
 1973|Deixa Eu Dizer|Claudia|soul
-1973|Sinhá Pureza|Pinduca|brega
-1974|Canto das Três Raças|Clara Nunes|samba
+1974|Sinhá Pureza|Pinduca|brega
+1976|Canto das Três Raças|Clara Nunes|samba
 1974|Canta Canta, Minha Gente|Martinho da Vila|samba
-1974|Cadeira de Rodas|Fernando Mendes|brega
+1975|Cadeira de Rodas|Fernando Mendes|brega
 1974|Conto de Areia|Clara Nunes|samba
 1975|Não Deixe o Samba Morrer|Alcione|samba
 1975|Na Rua, na Chuva, na Fazenda|Hyldon|soul
@@ -106,12 +106,12 @@ HITS = """
 1976|Como Nossos Pais|Elis Regina|mpb
 1976|O Que Será (À Flor da Pele)|Chico Buarque & Milton Nascimento|mpb
 1976|Flor de Lis|Djavan|mpb
-1977|Sampa|Caetano Veloso|mpb
+1978|Sampa|Caetano Veloso|mpb
 1977|O Leãozinho|Caetano Veloso|mpb
 1977|Estrada da Vida|Milionário & José Rico|sertanejo
 1977|Maria Fumaça|Banda Black Rio|soul
 1977|Mandamentos Black|Gerson King Combo|soul
-1977|Sandra Rosa Madalena|Sidney Magal|brega
+1978|Sandra Rosa Madalena|Sidney Magal|brega
 1977|Cavalgada|Roberto Carlos|mpb
 1977|Romaria|Elis Regina|mpb
 1977|Perigosa|Frenéticas|pop
@@ -128,25 +128,25 @@ HITS = """
 1979|Começar de Novo|Simone|mpb
 1979|O Bêbado e a Equilibrista|Elis Regina|mpb
 1979|Coisinha do Pai|Beth Carvalho|samba
-1979|Blusa Vermelha|Trio Parada Dura|sertanejo
+1980|Blusa Vermelha|Trio Parada Dura|sertanejo
 1979|Frevo Mulher|Zé Ramalho|forro
 1979|Admirável Gado Novo|Zé Ramalho|mpb
-1979|La Belle de Jour|Alceu Valença|forro
+1992|La Belle de Jour|Alceu Valença|forro
 1979|Freak Le Boom Boom|Gretchen|pop
 1980|Canção da América|Milton Nascimento|mpb
-1980|Panela Velha|Sérgio Reis|sertanejo
-1980|Banho de Cheiro|Elba Ramalho|forro
-1980|Moça|Wando|brega
+1983|Panela Velha|Sérgio Reis|sertanejo
+1983|Banho de Cheiro|Elba Ramalho|forro
+1975|Moça|Wando|brega
 1981|Emoções|Roberto Carlos|mpb
 1981|Nos Bailes da Vida|Milton Nascimento|mpb
-1981|Chão de Giz|Zé Ramalho|mpb
+1978|Chão de Giz|Zé Ramalho|mpb
 1981|Festa do Interior|Gal Costa|mpb
 1981|Palco|Gilberto Gil|mpb
 1981|Telefone Mudo|Trio Parada Dura|sertanejo
 1982|Andar com Fé|Gilberto Gil|mpb
 1982|Drão|Gilberto Gil|mpb
 1982|Sina|Djavan|mpb
-1982|Me Dê Motivo|Tim Maia|soul
+1983|Me Dê Motivo|Tim Maia|soul
 1982|Olhos Coloridos|Sandra de Sá|soul
 1982|Fio de Cabelo|Chitãozinho & Xororó|sertanejo
 1982|O Que É, O Que É?|Gonzaguinha|mpb
@@ -154,49 +154,49 @@ HITS = """
 1983|Coração de Estudante|Milton Nascimento|mpb
 1983|Aquarela|Toquinho|mpb
 1983|Anunciação|Alceu Valença|forro
-1983|Chalana|Almir Sater|sertanejo
+1990|Chalana|Almir Sater|sertanejo
 1983|Superfantástico|A Turma do Balão Mágico|infantil
-1983|A Raposa e as Uvas|Reginaldo Rossi|brega
+1982|A Raposa e as Uvas|Reginaldo Rossi|brega
 1984|Chuva de Prata|Gal Costa|mpb
 1985|Fricote|Luiz Caldas|axe
-1985|Piuí Abacaxi|Trem da Alegria|infantil
+1987|Piuí Abacaxi|Trem da Alegria|infantil
 1986|Do Leme ao Pontal|Tim Maia|soul
 1986|Majestade, o Sabiá|Roberta Miranda|sertanejo
-1986|Você Me Vira a Cabeça|Alcione|samba
-1986|Selva Branca|Chiclete com Banana|axe
+2001|Você Me Vira a Cabeça|Alcione|samba
+1987|Selva Branca|Chiclete com Banana|axe
 1987|Garçom|Reginaldo Rossi|brega
 1987|Faraó (Divindade do Egito)|Margareth Menezes|axe
 1988|Ilariê|Xuxa|infantil
-1988|Fogo e Paixão|Wando|brega
+1985|Fogo e Paixão|Wando|brega
 1988|Manuel|Ed Motta|soul
 1988|Adocica|Beto Barbosa|brega
 1988|Vou de Táxi|Angélica|infantil
 1988|Malandrinha|Edson Gomes|reggae
-1988|Vá com Deus|Roberta Miranda|sertanejo
+1987|Vá com Deus|Roberta Miranda|sertanejo
 1989|Oceano|Djavan|mpb
 1989|Bem Que Se Quis|Marisa Monte|mpb
 1989|Chorando Se Foi (Lambada)|Kaoma|brega
 1990|Evidências|Chitãozinho & Xororó|sertanejo
-1990|Entre Tapas e Beijos|Leandro & Leonardo|sertanejo
+1989|Entre Tapas e Beijos|Leandro & Leonardo|sertanejo
 1990|Pense em Mim|Leandro & Leonardo|sertanejo
-1990|Tocando em Frente|Almir Sater|sertanejo
+1991|Tocando em Frente|Almir Sater|sertanejo
 1990|Lua de Cristal|Xuxa|infantil
-1990|W/Brasil (Chama o Síndico)|Jorge Ben Jor|samba
+1991|W/Brasil (Chama o Síndico)|Jorge Ben Jor|samba
 1990|Protesto do Olodum|Olodum|axe
 1991|É o Amor|Zezé Di Camargo & Luciano|sertanejo
-1991|Cheia de Manias|Raça Negra|samba
+1992|Cheia de Manias|Raça Negra|samba
 1991|Maria Chiquinha|Sandy & Junior|pop
 1991|Swing da Cor|Daniela Mercury|axe
 1991|Beija Eu|Marisa Monte|mpb
 1991|Borbulhas de Amor|Fagner|mpb
 1991|Cavalo Manco|Asa de Águia|axe
 1992|O Canto da Cidade|Daniela Mercury|axe
-1992|Vai Vadiar|Zeca Pagodinho|samba
+1998|Vai Vadiar|Zeca Pagodinho|samba
 1992|Tô Feliz (Matei o Presidente)|Gabriel o Pensador|rap
 1992|Esquadros|Adriana Calcanhotto|mpb
 1993|Lôraburra|Gabriel o Pensador|rap
 1993|Beija-Flor|Timbalada|axe
-1993|Sonho Meu|Dona Ivone Lara & Maria Bethânia|samba
+1978|Sonho Meu|Maria Bethânia e Gal Costa|samba
 1993|Os Dedinhos|Eliana|infantil
 1994|Onde Você Mora?|Cidade Negra|reggae
 1994|A Sombra da Maldade|Cidade Negra|reggae
@@ -210,16 +210,16 @@ HITS = """
 1996|Rapunzel|Daniela Mercury|axe
 1996|Tic, Tic, Tac|Carrapicho|regional
 1996|Diga Que Valeu|Chiclete com Banana|axe
-1996|Ela É Demais|Rick & Renner|sertanejo
-1996|Depois do Prazer|Só Pra Contrariar|samba
+1998|Ela É Demais|Rick & Renner|sertanejo
+1997|Depois do Prazer|Só Pra Contrariar|samba
 1996|Hino da Vitória|Cassiane|gospel
-1996|Peão Apaixonado|Rionegro & Solimões|sertanejo
+1997|Peão Apaixonado|Rionegro & Solimões|sertanejo
 1997|Diário de um Detento|Racionais MC's|rap
-1997|Que Se Chama Amor|Só Pra Contrariar|samba
+1993|Que Se Chama Amor|Só Pra Contrariar|samba
 1997|Cachimbo da Paz|Gabriel o Pensador|rap
 1997|Liberdade pra Dentro da Cabeça|Natiruts|reggae
-1997|Mulheres|Martinho da Vila|samba
-1997|Eu Sei|Papas da Língua|rock
+1995|Mulheres|Martinho da Vila|samba
+2000|Eu Sei|Papas da Língua|rock
 1997|Mal Acostumado|Araketu|axe
 1997|Ralando o Tchan|É o Tchan|axe
 1998|No Dia em Que Eu Saí de Casa|Zezé Di Camargo & Luciano|sertanejo
@@ -228,27 +228,27 @@ HITS = """
 1998|Erguei as Mãos|Padre Marcelo Rossi|gospel
 1998|Vambora|Adriana Calcanhotto|mpb
 1998|Pindorama|Palavra Cantada|infantil
-1999|Girassol|Cidade Negra|reggae
+2002|Girassol|Cidade Negra|reggae
 1999|Vem Neném|Harmonia do Samba|axe
-1999|Verdade|Zeca Pagodinho|samba
+1996|Verdade|Zeca Pagodinho|samba
 1999|Jack Soul Brasileiro|Lenine|mpb
 1999|Soldado do Morro|MV Bill|rap
-1999|A Lenda|Sandy & Junior|pop
+2000|A Lenda|Sandy & Junior|pop
 2000|A Dor Desse Amor|KLB|pop
 2000|Amor I Love You|Marisa Monte|mpb
-2000|Xote da Alegria|Falamansa|forro
+2001|Xote da Alegria|Falamansa|forro
 2000|Um Bom Lugar|Sabotage|rap
-2000|Deixa Acontecer|Grupo Revelação|samba
+2001|Deixa Acontecer|Grupo Revelação|samba
 2000|Esperando na Janela|Gilberto Gil|forro
-2000|Imortal|Sandy & Junior|pop
+1999|Imortal|Sandy & Junior|pop
 2001|Baba|Kelly Key|pop
 2001|Festa|Ivete Sangalo|axe
-2001|Dormi na Praça|Bruno & Marrone|sertanejo
-2001|Vida Vazia|Bruno & Marrone|sertanejo
-2001|Amor, Amor|Wanessa Camargo|pop
-2001|Quero Ser Feliz Também|Natiruts|reggae
+1995|Dormi na Praça|Bruno & Marrone|sertanejo
+1999|Vida Vazia|Bruno & Marrone|sertanejo
+2005|Amor, Amor|Wanessa Camargo|pop
+2005|Quero Ser Feliz Também|Natiruts|reggae
 2002|Ragatanga|Rouge|pop
-2002|Um Anjo Veio Me Falar|Rouge|pop
+2003|Um Anjo Veio Me Falar|Rouge|pop
 2002|Deixa a Vida Me Levar|Zeca Pagodinho|samba
 2002|Negro Drama|Racionais MC's|rap
 2002|Vida Loka (Parte 2)|Racionais MC's|rap
@@ -260,19 +260,18 @@ HITS = """
 2002|Com Certeza|Planta & Raiz|reggae
 2003|Sorte Grande (Poeira)|Ivete Sangalo|axe
 2003|Brilha La Luna|Rouge|pop
-2003|Cachorrinho|Kelly Key|pop
+2001|Cachorrinho|Kelly Key|pop
 2003|A Festa|Maria Rita|mpb
 2003|Tô Nem Aí|Luka|pop
-2003|Você Não Vale Nada|Calcinha Preta|forro
+2009|Você Não Vale Nada|Calcinha Preta|forro
 2003|Qual É?|Marcelo D2|rap
-2003|Sonda-me, Usa-me|Aline Barros|gospel
+2004|Sonda-me, Usa-me|Aline Barros|gospel
 2004|Ai, Ai, Ai|Vanessa da Mata|mpb
 2004|Ilegal, Imoral ou Engorda|Eduardo Costa|sertanejo
-2004|Outra Vida|Armandinho|reggae
+2007|Outra Vida|Armandinho|reggae
 2004|Do Lado de Cá|Chimarruts|reggae
 2005|Quando a Chuva Passar|Ivete Sangalo|axe
-2005|Exttravasa|Babado Novo|axe
-2005|Let's Make Love and Listen to Death from Above|CSS|eletronica
+2007|Exttravasa|Babado Novo|axe
 2005|Humano Demais|Padre Fábio de Melo|gospel
 2006|Solta o Frango|Bonde do Rolê|eletronica
 2007|Boa Sorte / Good Luck|Vanessa da Mata & Ben Harper|mpb
@@ -285,11 +284,11 @@ HITS = """
 2009|Chora, Me Liga|João Bosco & Vinícius|sertanejo
 2009|Bala de Prata|Fernando & Sorocaba|sertanejo
 2009|Pássaro de Fogo|Paula Fernandes|sertanejo
-2009|Tá Vendo Aquela Lua|Exaltasamba|samba
+2010|Tá Vendo Aquela Lua|Exaltasamba|samba
 2009|Uma Nova História|Fernandinho|gospel
 2009|Triunfo|Emicida|rap
 2009|Advogado Fiel|Bruna Karla|gospel
-2009|Meu Lugar|Arlindo Cruz|samba
+2007|Meu Lugar|Arlindo Cruz|samba
 2010|Sinais|Sorriso Maroto|samba
 2010|Pé na Areia|Diogo Nogueira|samba
 2010|Garoto Errado|Manu Gavassi|pop
@@ -309,30 +308,30 @@ HITS = """
 2013|Lepo Lepo|Psirico|axe
 2013|Levanta e Anda|Emicida|rap
 2013|Boa Noite|Karol Conká|rap
-2013|Cuida Bem Dela|Henrique & Juliano|sertanejo
+2014|Cuida Bem Dela|Henrique & Juliano|sertanejo
 2013|Caso Indefinido|Cristiano Araújo|sertanejo
 2013|Raridade|Anderson Freire|gospel
-2013|Lancinho|Turma do Pagode|samba
-2013|Caraca, Muleke!|Thiaguinho|samba
-2014|Camarote|Wesley Safadão|forro
-2014|Escreve Aí|Luan Santana|sertanejo
+2012|Lancinho|Turma do Pagode|samba
+2014|Caraca, Muleke!|Thiaguinho|samba
+2015|Camarote|Wesley Safadão|forro
+2015|Escreve Aí|Luan Santana|sertanejo
 2015|Bang|Anitta|pop
 2015|Sosseguei|Jorge & Mateus|sertanejo
 2015|Meu Violão e o Nosso Cachorro|Simone & Simaria|sertanejo
-2015|Ar Condicionado no 15|Wesley Safadão|forro
-2015|Tombei|Karol Conká|rap
-2015|Pisando Descalço|Maneva|reggae
+2017|Ar Condicionado no 15|Wesley Safadão|forro
+2014|Tombei|Karol Conká|rap
+2009|Pisando Descalço|Maneva|reggae
 2015|Amei Te Ver|Tiago Iorc|mpb
 2015|Boa Esperança|Emicida|rap
-2016|Infiel|Marília Mendonça|sertanejo
-2016|10%|Maiara & Maraisa|sertanejo
+2015|Infiel|Marília Mendonça|sertanejo
+2015|10%|Maiara & Maraisa|sertanejo
 2016|Medo Bobo|Maiara & Maraisa|sertanejo
-2016|Vidinha de Balada|Henrique & Juliano|sertanejo
+2017|Vidinha de Balada|Henrique & Juliano|sertanejo
 2016|Hear Me Now|Alok & Bruno Martini feat. Zeeba|eletronica
 2016|Trevo (Tu)|Anavitória feat. Tiago Iorc|mpb
 2016|Trem-Bala|Ana Vilela|pop
 2016|Zero|Liniker|soul
-2016|Ninguém Explica Deus|Preto no Branco|gospel
+2015|Ninguém Explica Deus|Preto no Branco|gospel
 2016|Péssimo Negócio|Dilsinho|samba
 2017|K.O.|Pabllo Vittar|pop
 2017|Corpo Sensual|Pabllo Vittar|pop
@@ -346,25 +345,25 @@ HITS = """
 2018|Largado às Traças|Zé Neto & Cristiano|sertanejo
 2018|Meu Abrigo|Melim|pop
 2018|Sinto Muito|Duda Beat|pop
-2018|Refém|Dilsinho|samba
+2016|Refém|Dilsinho|samba
 2019|Recairei|Barões da Pisadinha|forro
-2019|Cobaia|Lauana Prado|sertanejo
+2018|Cobaia|Lauana Prado|sertanejo
 2019|AmarElo|Emicida feat. Majur & Pabllo Vittar|rap
 2020|Basta Você Me Ligar|Barões da Pisadinha|forro
-2020|Meu Pedaço de Pecado|João Gomes|forro
+2021|Meu Pedaço de Pecado|João Gomes|forro
 2020|Máquina do Tempo|Matuê|rap
-2020|Tá Rocheda|Barões da Pisadinha|forro
+2019|Tá Rocheda|Barões da Pisadinha|forro
 2021|Batom de Cereja|Israel & Rodolffo|sertanejo
-2021|Braba|Luísa Sonza|pop
+2020|Braba|Luísa Sonza|pop
 2021|Idiota|Jão|pop
 2021|Por Supuesto|Marina Sena|mpb
 2021|Dengo|João Gomes|forro
 2021|Volta Comigo BB|Zé Vaqueiro|forro
 2021|Malvadão 3|Xamã|rap
-2021|Dançarina|Pedro Sampaio|funk
-2022|Envolver|Anitta|pop
+2022|Dançarina|Pedro Sampaio e MC Pedrinho|funk
+2021|Envolver|Anitta|pop
 2022|Pipoco|Ana Castela|sertanejo
-2022|Nosso Quadro|Ana Castela|sertanejo
+2023|Nosso Quadro|Ana Castela|sertanejo
 2022|Deep Down|Alok|eletronica
 2022|Zona de Perigo|Léo Santana|axe
 2023|Erro Gostoso|Simone Mendes|sertanejo
@@ -378,7 +377,7 @@ HITS = """
 1976|Meu Mundo e Nada Mais|Guilherme Arantes|mpb
 1977|Pombo Correio|Moraes Moreira|axe
 1977|Sobradinho|Sá & Guarabyra|mpb
-1978|Meu Sangue Ferve por Você|Sidney Magal|brega
+1977|Meu Sangue Ferve por Você|Sidney Magal|brega
 1979|Amor, Meu Grande Amor|Ângela Ro Ro|mpb
 1980|Bandolins|Oswaldo Montenegro|mpb
 1981|Planeta Água|Guilherme Arantes|mpb
@@ -426,7 +425,7 @@ HITS = """
 1970|O Amor É o Meu País|Ivan Lins|mpb
 1972|Tudo Que Você Podia Ser|Clube da Esquina (Milton Nascimento & Lô Borges)|mpb
 1975|Fé Cega, Faca Amolada|Milton Nascimento|mpb
-1976|A Lua e Eu|Cassiano|soul
+1975|A Lua e Eu|Cassiano|soul
 1977|Dança das Cabeças|Egberto Gismonti|instrumental
 1979|Linha de Passe|João Bosco|mpb
 1979|Pai|Fábio Jr.|rock
@@ -435,68 +434,68 @@ HITS = """
 1980|Tiro ao Álvaro|Adoniran Barbosa & Elis Regina|samba
 1986|Malandragem Dá um Tempo|Bezerra da Silva|samba
 1988|Corpo Fechado|Thaíde & DJ Hum|rap
-1988|Saigon|Emílio Santiago|mpb
+1989|Saigon|Emílio Santiago|mpb
 1992|Identidade|Jorge Aragão|samba
 1996|Cilada|Molejo|samba
-1996|Regueiros Guerreiros|Tribo de Jah|reggae
-2000|Alô|Chitãozinho & Xororó|sertanejo
+1995|Regueiros Guerreiros|Tribo de Jah|reggae
+1999|Alô|Chitãozinho & Xororó|sertanejo
 2000|Back at One|Brian McKnight part. Ivete Sangalo|axe
 2000|Deixaria Tudo|Leonardo|sertanejo
 2000|Perdi Você|Twister|pop
-2000|Se Eu Não Te Amasse Tanto Assim|Ivete Sangalo|axe
+1999|Se Eu Não Te Amasse Tanto Assim|Ivete Sangalo|axe
 2000|Tô Te Filmando|Os Travessos|samba
 2002|A Carne|Elza Soares|samba
 2002|Distância|Os Travessos|samba
 2002|Love Never Fails|Sandy & Junior|pop
-2002|Tanta Saudade (Heaven Came Down)|Wanessa Camargo|pop
+2001|Tanta Saudade (Heaven Came Down)|Wanessa Camargo|pop
 2004|Deixa|Bruno & Marrone|sertanejo
-2004|Encostar na Tua|Ana Carolina|mpb
+2003|Encostar na Tua|Ana Carolina|mpb
 2004|Fantasias|Leonardo|sertanejo
 2004|Flor do Reggae|Ivete Sangalo|axe
-2004|Nosso Amor é Ouro|Zezé Di Camargo & Luciano|sertanejo
-2004|Porta Aberta|Luka|pop
-2004|Pra Sempre|Zezé Di Camargo & Luciano|sertanejo
+2003|Nosso Amor é Ouro|Zezé Di Camargo & Luciano|sertanejo
+2003|Porta Aberta|Luka|pop
+2003|Pra Sempre|Zezé Di Camargo & Luciano|sertanejo
 2004|Saiba|Arnaldo Antunes|mpb
 2005|A Volta|Roberto Carlos|rock
 2005|Cadê Meu Amor?|Zeca Pagodinho|samba
 2005|Choram as Rosas|Bruno & Marrone|sertanejo
-2005|Céu da Boca|Ivete Sangalo|axe
+2004|Céu da Boca|Ivete Sangalo|axe
 2005|Eu Quero Sempre Mais|Ira! part. Pitty|rock
 2005|Fui Eu|Zezé Di Camargo & Luciano|sertanejo
-2005|Inevitável|Bruno & Marrone|sertanejo
+2003|Inevitável|Bruno & Marrone|sertanejo
 2005|Let's Make Love|CSS|eletronica
 2005|Me Olha nos Olhos|Sorriso Maroto|samba
-2005|Os Amantes|Daniel|sertanejo
+2004|Os Amantes|Daniel|sertanejo
 2005|Quer Casar Comigo?|Bruno & Marrone|sertanejo
-2005|Sinônimos|Chitãozinho & Xororó|sertanejo
+2004|Sinônimos|Chitãozinho & Xororó|sertanejo
 2005|É Amor Demais|Edson & Hudson|sertanejo
 2006|Galinha Pintadinha|Galinha Pintadinha|infantil
 2007|A Primeira Letra|Daniel|sertanejo
 2007|A Pureza da Flor|Grupo Revelação|samba
 2007|Abri os Olhos|Sandy & Junior|pop
 2007|Amigo Apaixonado|Victor & Leo|sertanejo
-2007|Amor Absoluto|Daniel|sertanejo
+2006|Amor Absoluto|Daniel|sertanejo
 2007|Amor que Fica|Zezé Di Camargo & Luciano part. Ivete Sangalo|sertanejo
 2007|Aqui|Capital Inicial|rock
-2007|Berimbau Metalizado|Ivete Sangalo|axe
+2006|Berimbau Metalizado|Ivete Sangalo|axe
 2007|Caso por Acaso|César Menotti & Fabiano|sertanejo
 2007|Como um Anjo|César Menotti & Fabiano|sertanejo
 2007|Credencial|Rick & Renner|sertanejo
 2007|Deixo|Ivete Sangalo|axe
 2007|Depois do Amor|Perlla part. Belo|funk
-2007|Diz pro Meu Olhar|Zezé Di Camargo & Luciano|sertanejo
+2001|Diz pro Meu Olhar|Zezé Di Camargo & Luciano|sertanejo
 2007|Doce Paixão|Babado Novo|axe
 2007|Espirais|Marjorie Estiano|rock
 2007|Eu Nunca Disse Adeus|Capital Inicial|rock
 2007|Futuro Prometido|Sorriso Maroto|samba
 2007|Idas e Voltas|Leonardo|sertanejo
-2007|Insolação do Coração|Babado Novo|axe
+2006|Insolação do Coração|Babado Novo|axe
 2007|Intriga da Oposição|Belo|samba
 2007|Leilão|César Menotti & Fabiano|sertanejo
 2007|Livre pra Voar|Exaltasamba|samba
 2007|Lua Cheia/Fica Doida|Papas da Língua|rock
 2007|Marianne|Bruno & Marrone|sertanejo
-2007|Mil Acasos|Skank|rock
+2006|Mil Acasos|Skank|rock
 2007|Natiruts Reggae Power|Natiruts|reggae
 2007|Não Posso Ter Medo de Amar|Bruno & Marrone|sertanejo
 2007|Não Precisa Mudar|Ivete Sangalo part. Saulo Fernandes|axe
@@ -518,9 +517,9 @@ HITS = """
 2008|Algum Dia|Capital Inicial|rock
 2008|Amado|Vanessa da Mata|mpb
 2008|Amigo Fura-Olho|Latino part. Daddy Kall|funk
-2008|Anjo Meu|Exaltasamba|samba
+2007|Anjo Meu|Exaltasamba|samba
 2008|Beleza Pura|Skank|rock
-2008|Chega|Zezé Di Camargo & Luciano|sertanejo
+1999|Chega|Zezé Di Camargo & Luciano|sertanejo
 2008|Ciumenta|César Menotti & Fabiano|sertanejo
 2008|Coração Bandido|Leonardo|sertanejo
 2008|De Tanto te Querer|Jorge & Mateus|sertanejo
@@ -531,12 +530,12 @@ HITS = """
 2008|Eu Aposto|Eduardo Costa|sertanejo
 2008|Eu Quero Mais|Edson & Hudson|sertanejo
 2008|Faz Assim|Sorriso Maroto|samba
-2008|Fica Combinado Assim|Sorriso Maroto|samba
+2007|Fica Combinado Assim|Sorriso Maroto|samba
 2008|Ficar por Ficar|Bruno & Marrone|sertanejo
 2008|Fotos|Victor & Leo|sertanejo
 2008|Imprevisível|Edson & Hudson part. Bruno & Marrone|sertanejo
 2008|Insegurança|Pixote|samba
-2008|Jogo de Sedução|Exaltasamba|samba
+2007|Jogo de Sedução|Exaltasamba|samba
 2008|Me Abrace (Abrázame)|Wanessa Camargo part. Camila|pop
 2008|Mina do Condomínio|Seu Jorge|samba
 2008|Naticongo|Natiruts|reggae
@@ -559,7 +558,7 @@ HITS = """
 2008|Vai|Ana Carolina|mpb
 2008|Versos Simples|Chimarruts|reggae
 2010|Felicidade|Marcelo Jeneci|mpb
-2011|Largadinho|Claudia Leitte|axe
+2012|Largadinho|Claudia Leitte|axe
 2012|Sorri, Sou Rei|Natiruts|reggae
 2013|Fazendinha|Mundo Bita|infantil
 2014|Até Que Durou|Péricles|samba
@@ -574,13 +573,13 @@ HITS = """
 2021|100 Likes|Sorriso Maroto part. Belo|samba
 2021|Abstinência|Yasmin Santos|sertanejo
 2021|Acaso (Vai Ver que um Dia a Gente Se Encontra)|Vitor Fernandes|forro
-2021|Adorei|Menos é Mais|samba
-2021|Ainda Tô Aí|Eduardo Costa|sertanejo
+2020|Adorei|Menos é Mais|samba
+2020|Ainda Tô Aí|Eduardo Costa|sertanejo
 2021|Alô Ambev (Segue Sua Vida)|Zé Neto & Cristiano|sertanejo
 2021|Amando Individual|Felipe Araújo part. Gusttavo Lima|sertanejo
 2021|Amor Falsificado|Menos é Mais part. Marília Mendonça|samba
 2021|Arranhão|Henrique & Juliano|sertanejo
-2021|Asas|Luan Santana|sertanejo
+2020|Asas|Luan Santana|sertanejo
 2021|Baby, Me Atende|Matheus Fernandes part. Dilsinho|samba
 2021|Baldinho|Simone & Simaria|sertanejo
 2021|Briga Feia|Henrique & Juliano|sertanejo
@@ -590,25 +589,25 @@ HITS = """
 2021|Coração de Isca|Bruno & Marrone|sertanejo
 2021|Coração na Cama|Hugo & Guilherme|sertanejo
 2021|De Menina pra Mulher|Gusttavo Lima|sertanejo
-2021|Deprê|Marília Mendonça|sertanejo
+2020|Deprê|Marília Mendonça|sertanejo
 2021|Desbloqueado|Diego & Victor Hugo|sertanejo
 2021|Desejando Eu|Murilo Huff part. Henrique & Juliano|sertanejo
-2021|Despedida de Casal|Gustavo Mioto|sertanejo
-2021|Ele é Ele, Eu Sou Eu|Wesley Safadão part. Os Barões da Pisadinha|forro
-2021|Era uma Vez|Thiaguinho|samba
+2020|Despedida de Casal|Gustavo Mioto|sertanejo
+2020|Ele é Ele, Eu Sou Eu|Wesley Safadão part. Os Barões da Pisadinha|forro
+2020|Era uma Vez|Thiaguinho|samba
 2021|Espetinho|Gusttavo Lima|sertanejo
 2021|Estado Frágil|Marcos & Belutti part. Dilsinho|sertanejo
 2021|Eu Topo|Sorriso Maroto|samba
 2021|Expectativa x Realidade|Matheus & Kauan|sertanejo
-2021|Facas|Diego & Victor Hugo part. Bruno & Marrone|sertanejo
+2020|Facas|Diego & Victor Hugo part. Bruno & Marrone|sertanejo
 2021|Faz um Coração Aí|Turma do Pagode|samba
 2021|Ficha Limpa|Gusttavo Lima|sertanejo
-2021|Foi Pá Pum|Simone & Simaria|sertanejo
+2020|Foi Pá Pum|Simone & Simaria|sertanejo
 2021|Freio da Blazer|L7nnon|rap
 2021|Fruto da Imaginação|Solange Almeida part. Bruno|forro
 2021|Girl from Rio|Anitta|funk
-2021|Hackearam-Me|Tierry part. Marília Mendonça|axe
-2021|Investe em Mim|Jonas Esticado|forro
+2020|Hackearam-Me|Tierry part. Marília Mendonça|axe
+2019|Investe em Mim|Jonas Esticado|forro
 2021|Lance Individual|Jorge & Mateus|sertanejo
 2021|Liberdade Provisória|Henrique & Juliano|sertanejo
 2021|Me Adota|Sandro & Cícero part. MC Mirella|funk
@@ -620,7 +619,7 @@ HITS = """
 2021|Nosso Flow|Sorriso Maroto|samba
 2021|Não Parei de Sofrer|Gustavo Mioto|sertanejo
 2021|Não, Não Vou|Mari Fernandez|forro
-2021|O Tempo Não Espera Ninguém|Michel Teló|sertanejo
+2020|O Tempo Não Espera Ninguém|Michel Teló|sertanejo
 2021|Oi, Deus|Hugo & Guilherme|sertanejo
 2021|Os Menino da Pecuária|Leo & Raphael|sertanejo
 2021|Pagando Mal com Mal|Menos é Mais|samba
@@ -628,37 +627,37 @@ HITS = """
 2021|Passatempo|Wesley Safadão|forro
 2021|Playlist|Mumuzinho|samba
 2021|Porre|Dilsinho|samba
-2021|Pulei na Piscina|Guilherme & Benuto|sertanejo
+2020|Pulei na Piscina|Guilherme & Benuto|sertanejo
 2021|Quanto Tempo Faz|Thiaguinho part. Bruno Cardoso e Sorriso Maroto|samba
 2021|Rita|Tierry|axe
 2021|Sigilo|Guilherme & Benuto|sertanejo
 2021|Sua Mãe Tá Nessa|Lauana Prado|sertanejo
-2021|Só Tem Eu|Zé Felipe|sertanejo
+2020|Só Tem Eu|Zé Felipe|sertanejo
 2021|Todo Mundo Menos Você|Marília Mendonça part. Maiara & Maraisa|sertanejo
 2021|Tomara|Mumuzinho part. Matheus & Kauan|samba
 2021|Troca|Jorge & Mateus|sertanejo
 2021|Troca de Calçada|Marília Mendonça|sertanejo
 2021|Trouxamente|João Gabriel part. Humberto & Ronaldo|sertanejo
-2021|Tudo Indica|Marcos & Belutti part. Jorge & Mateus|sertanejo
+2020|Tudo Indica|Marcos & Belutti part. Jorge & Mateus|sertanejo
 2021|Você Beberia ou Não Beberia?|Zé Neto & Cristiano|sertanejo
-2021|Você Não Vale|Felipe Araújo|sertanejo
+2020|Você Não Vale|Felipe Araújo|sertanejo
 2021|Volta Marcada|Juan Marcus & Vinicius part. Lauana Prado|sertanejo
 2021|Vou Valendo|George Henrique & Rodrigo|sertanejo
 2021|Vou Ver e Te Aviso|Pixote|samba
 2021|Água nos Zói|Clayton & Romário part. Jorge & Mateus|sertanejo
-2021|É Problema|Matheus & Kauan|sertanejo
+2020|É Problema|Matheus & Kauan|sertanejo
 2021|Último Beijo|Bruno & Marrone part. Wesley Safadão|sertanejo
 2022|Lua Comanche|Bala Desejo|mpb
 2023|Novo Balanço|Veigh|rap
-2025|Apaga Apaga Apaga|Danilo & Davi|sertanejo
+2024|Apaga Apaga Apaga|Danilo & Davi|sertanejo
 2025|Apaguei Pra Todos|Ferrugem e Sorriso Maroto|samba
-2025|Arruma Um Bão|Israel & Rodolffo|sertanejo
+2024|Arruma Um Bão|Israel & Rodolffo|sertanejo
 2025|Barbie|MC Tuto|funk
-2025|Cantada Boba|Jorge & Mateus|sertanejo
+2024|Cantada Boba|Jorge & Mateus|sertanejo
 2025|Coração Partido (Corazón Partío)|Grupo Menos é Mais|samba
-2025|Cópia Proibida|Léo Foguete|forro
-2025|Descer Pra BC|Brenno & Matheus|sertanejo
-2025|Fui Mlk|Nilo e MC Paiva ZS|funk
+2024|Cópia Proibida|Léo Foguete|forro
+2024|Descer Pra BC|Brenno & Matheus|sertanejo
+2024|Fui Mlk|Nilo e MC Paiva ZS|funk
 2025|Gosta de Rua|Felipe & Rodrigo|sertanejo
 2025|Ilusão de Ótica|Matheus & Kauan e Ana Castela|sertanejo
 2025|MTG na Imaginação|MC Livinho|funk
@@ -674,15 +673,15 @@ HITS = """
 2025|Pilantra e Meio|Eric Land e Natanzinho Lima|forro
 2025|Resenha do Arrocha|J. Eskine|axe
 2025|Saudade Burra|Lauana Prado e Simone Mendes|sertanejo
-2025|Sei Que Tu Me Odeia|Anitta|funk
-2025|Seja Ex|Henrique & Juliano|sertanejo
+2024|Sei Que Tu Me Odeia|Anitta|funk
+2024|Seja Ex|Henrique & Juliano|sertanejo
 2025|Sujeito Homem|Guilherme & Benuto|sertanejo
 2025|Tando|Henry Freitas|forro
 2025|Tu És + Águas Purificadoras|Fhop Music|gospel
 2025|Tubarões|Diego & Victor Hugo|sertanejo
 2025|Veneno|Murilo Huff e Zé Neto & Cristiano|sertanejo
 2025|Última Noite|Nattan e Léo Foguete|forro
-2025|Última Saudade|Henrique & Juliano|sertanejo
+2024|Última Saudade|Henrique & Juliano|sertanejo
 2026|Ama Um Maloqueiro|Rafa & Junior e Hugo & Guilherme|sertanejo
 2026|Amo Minha Favela|MC Meno K e DJ Japa NK|funk
 2026|Baqueado|Panda e Ícaro & Gilmar|sertanejo
@@ -700,21 +699,21 @@ HITS = """
 2026|Eu Te Seguro|Panda|sertanejo
 2026|Gostosin|Anitta e Felipe Amorim|funk
 2026|Ignora|Felipe & Rodrigo|sertanejo
-2026|Jetski|Pedro Sampaio, MC Meno K e Melody|funk
+2025|Jetski|Pedro Sampaio, MC Meno K e Melody|funk
 2026|Não Mexe nas Minhas Gavetas|Danilo & Davi|sertanejo
 2026|Pela Última Vez|Grupo Menos é Mais e Nattan|samba
-2026|Posso Até Não Te Dar Flores|DJ Japa NK, MC Meno K, MC Ryan SP e MC Jacaré|funk
-2026|Quem É Esse?|Julliany Souza|gospel
+2025|Posso Até Não Te Dar Flores|DJ Japa NK, MC Meno K, MC Ryan SP e MC Jacaré|funk
+2025|Quem É Esse?|Julliany Souza|gospel
 2026|Relíquia do 2T|MC Tuto e MC Joãozinho VT|funk
 2026|Saudade Estranha|Murilo Huff|sertanejo
 2026|Saudade de Quem Eu Sou|Henrique & Juliano|sertanejo
 2026|Saudade do Carai|Mari Fernandez e Natanzinho Lima|forro
-2026|Sequência Feiticeira|Pedro Sampaio|funk
+2025|Sequência Feiticeira|Pedro Sampaio|funk
 2026|Sonho de Amor|Natanzinho Lima|forro
-2026|Talvez Você Precise de Mim|Veigh|rap
+2025|Talvez Você Precise de Mim|Veigh|rap
 2026|Vagabundo|Gusttavo Lima|sertanejo
-2000|Aclame ao Senhor|Diante do Trono|gospel
-2016|Voando pro Pará|Joelma|brega
+1998|Aclame ao Senhor|Diante do Trono|gospel
+2015|Voando pro Pará|Joelma|brega
 2019|Caneta Azul|Manoel Gomes|brega
 2022|Tá na Hora do Jair (Já Ir Embora)|Tiago Doidão e Juliano Maderada|forro
 2009|Peixonauta (tema de abertura)|TV PinGuim|infantil

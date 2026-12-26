@@ -52,37 +52,68 @@
     });
   }
 
+  // busca: sem acento nem pontuação ("&", "MC's", "Jota.pê"), palavra por palavra, em qualquer ordem
+  var fold = function (s) { return s.normalize('NFD').replace(/[\u0300-\u036f'’`´]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); };
+  var words = function (q) {
+    var all = fold(q).split(' ').filter(Boolean), main = all.filter(function (w) { return w !== 'e' && w !== 'and'; });
+    return main.length ? main : all;
+  };
+  var hasAll = function (text, ws) { return ws.every(function (w) { return text.indexOf(w) >= 0; }); };
+  // espera a pessoa parar de digitar antes de filtrar
+  var wait = function (fn) { var id; return function () { clearTimeout(id); id = setTimeout(fn, 160); }; };
+
   // diretório de artistas
   var agrid = $('#agrid');
   if (agrid) {
     var cards2 = $$('.acard', agrid), q = $('#q'), fFam = $('#fFam'), fType = $('#fType'), fTier = $('#fTier'), fDec = $('#fDec'), fTag = $('#fTag'), fSort = $('#fSort'), count = $('#count'), noneMsg = $('#noneMsg');
-    var params = new URLSearchParams(location.search);
+    var params = new URLSearchParams(location.search), ufs = JSON.parse(agrid.getAttribute('data-ufs') || '{}'), order = cards2, ready = false;
     if (params.get('f')) fFam.value = params.get('f');
     if (params.get('t')) fTag.value = params.get('t');
     if (params.get('q')) q.value = params.get('q');
-    var norm = function (s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); };
-    cards2.forEach(function (c) { c._s = norm(c.getAttribute('data-search')); c._n = norm(c.getAttribute('data-name')); });
+    // o texto de busca sai da própria ficha, só quando a pessoa busca ou ordena pela primeira vez
+    var prepare = function () {
+      if (ready) return; ready = true;
+      cards2.forEach(function (c, i) {
+        var kids = Array.prototype.slice.call(c.children).filter(function (x) { return !x.classList.contains('yt'); });
+        c._i = i; c._n = fold(c.querySelector('h3').textContent); c._z = c._n.replace(/ /g, '');
+        c._s = fold(kids.map(function (x) { return x.textContent; }).join(' ') + ' ' + (ufs[c.getAttribute('data-uf')] || ''));
+        var y = c.querySelector('.meta').textContent.match(/\b(1[5-9]|20)\d\d\b/); c._y = y ? +y[0] : 9999;
+        c._t = 'SAB'.indexOf(c.getAttribute('data-tier')); if (c._t < 0) c._t = 3;
+      });
+    };
     function apply() {
-      var qq = norm(q.value.trim()), fam = fFam.value, ty = fType.value, ti = fTier.value, de = fDec.value, tg = fTag.value, n = 0;
+      var ws = words(q.value), full = fold(q.value), z = full.replace(/ /g, ''), fam = fFam.value, ty = fType.value, ti = fTier.value, de = fDec.value, tg = fTag.value, s = fSort.value, n = 0;
+      if (ws.length || s !== 'code') prepare();
       cards2.forEach(function (c) {
         var ok = (!fam || c.getAttribute('data-f') === fam) && (!ty || c.getAttribute('data-type') === ty) && (!ti || c.getAttribute('data-tier') === ti) &&
-          (!de || c.getAttribute('data-dec') === de) && (!tg || (' ' + c.getAttribute('data-tags') + ' ').indexOf(' ' + tg + ' ') >= 0) && (!qq || c._s.indexOf(qq) >= 0);
-        c.hidden = !ok; if (ok) n++;
+          (!de || c.getAttribute('data-dec') === de) && (!tg || (' ' + c.getAttribute('data-tags') + ' ').indexOf(' ' + tg + ' ') >= 0) &&
+          (!ws.length || hasAll(c._s, ws) || (z.length > 3 && c._z.indexOf(z) >= 0));
+        // na ordem padrão, quem tem o termo no nome vem primeiro
+        c._r = !ws.length || z.length < 2 ? 0 : c._n === full ? 0 : c._n.indexOf(full) === 0 ? 1 : hasAll(c._n, ws) || c._z.indexOf(z) >= 0 ? 2 : 3;
+        if (c.hidden === ok) c.hidden = !ok;
+        if (ok) n++;
       });
       count.textContent = n; noneMsg.hidden = n > 0;
-      var s = fSort.value;
-      if (s !== 'code') {
-        var sorted = cards2.slice().sort(function (a, b) {
-          if (s === 'name') return a._n < b._n ? -1 : 1;
-          if (s === 'year') return (+a.getAttribute('data-year') || 9999) - (+b.getAttribute('data-year') || 9999) || (a._n < b._n ? -1 : 1);
-          return (+a.getAttribute('data-tierord')) - (+b.getAttribute('data-tierord')) || (a._n < b._n ? -1 : 1);
-        });
-        sorted.forEach(function (c) { agrid.appendChild(c); });
-      } else cards2.forEach(function (c) { agrid.appendChild(c); });
+      var byName = function (a, b) { return a._n < b._n ? -1 : a._n > b._n ? 1 : 0; };
+      var next = !ready ? cards2 : cards2.slice().sort(function (a, b) {
+        if (s === 'name') return byName(a, b);
+        if (s === 'year') return a._y - b._y || byName(a, b);
+        if (s === 'tier') return a._t - b._t || byName(a, b);
+        return a._r - b._r || a._i - b._i;
+      });
+      // só mexe na página quando a ordem das fichas visíveis muda de verdade
+      var seen = function (list) { return list.filter(function (c) { return !c.hidden; }); };
+      var now = seen(order), want = seen(next);
+      if (want.some(function (c, i) { return c !== now[i]; })) {
+        var frag = document.createDocumentFragment();
+        next.forEach(function (c) { frag.appendChild(c); });
+        agrid.appendChild(frag); order = next;
+      }
       var p = new URLSearchParams(); if (fam) p.set('f', fam); if (tg) p.set('t', tg); if (q.value.trim()) p.set('q', q.value.trim());
       history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : '') + location.hash);
     }
-    [q, fFam, fType, fTier, fDec, fTag, fSort].forEach(function (el) { el.addEventListener('input', apply); el.addEventListener('change', apply); });
+    q.addEventListener('input', wait(apply)); q.addEventListener('change', apply);
+    [fFam, fType, fTier, fDec, fTag, fSort].forEach(function (el) { el.addEventListener('change', apply); });
     $('#fReset').addEventListener('click', function () { q.value = ''; [fFam, fType, fTier, fDec, fTag].forEach(function (s) { s.value = ''; }); fSort.value = 'code'; apply(); });
     apply();
     if (location.hash) { var tgt = document.getElementById(location.hash.slice(1)); if (tgt) { tgt.hidden = false; setTimeout(function () { tgt.scrollIntoView({ block: 'center' }); tgt.style.outline = '3px solid var(--acid)'; }, 60); } }
@@ -93,19 +124,18 @@
   if (sl) {
     var songs = $$('.song', sl), heads = $$('.yhead', sl), sq = $('#sq'), gsel = $('#gsel'), tabs = $('#decTabs'), scount = $('#scount');
     var g = '', dec = '';
-    var norm2 = function (s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); };
-    songs.forEach(function (s) { s._s = norm2(s.getAttribute('data-search')); });
+    var text = function (s) { if (s._s === undefined) s._s = fold(s.querySelector('a').textContent + ' ' + s.querySelector('small').textContent + ' ' + s.querySelector('.g').title); return s._s; };
     function applyS() {
-      var qq = norm2(sq.value.trim()), n = 0, byYear = {};
+      var ws = words(sq.value), n = 0, byYear = {};
       songs.forEach(function (s) {
-        var ok = (!g || s.getAttribute('data-g') === g) && (!dec || s.getAttribute('data-dec') === dec) && (!qq || s._s.indexOf(qq) >= 0);
-        s.hidden = !ok; if (ok) { n++; byYear[s.previousYear] = true; }
+        var ok = (!g || s.getAttribute('data-g') === g) && (!dec || s.getAttribute('data-dec') === dec) && (!ws.length || hasAll(text(s), ws));
+        if (s.hidden === ok) s.hidden = !ok; if (ok) { n++; byYear[s.previousYear] = true; }
       });
       heads.forEach(function (h) { h.hidden = !byYear[h.getAttribute('data-year')]; });
-      scount.textContent = n;
+      scount.textContent = n; $('#snone').hidden = n > 0;
     }
     var cur = null; $$('li', sl).forEach(function (li) { if (li.classList.contains('yhead')) cur = li.getAttribute('data-year'); else li.previousYear = cur; });
-    sq.addEventListener('input', applyS);
+    sq.addEventListener('input', wait(applyS));
     gsel.addEventListener('change', function () { g = gsel.value; applyS(); });
     var sp = new URLSearchParams(location.search); if (sp.get('g')) { gsel.value = sp.get('g'); g = gsel.value; applyS(); }
     tabs.addEventListener('click', function (ev) { var b = ev.target.closest('button'); if (!b) return; dec = b.getAttribute('data-dec'); $$('button', tabs).forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); applyS(); });
@@ -116,18 +146,17 @@
   if (al) {
     var albs = $$('.album', al), dheads = $$('.dhead', al), aq = $('#aq'), agsel = $('#agsel'), atabs = $('#adecTabs'), acount = $('#acount');
     var ag = '', adec = '';
-    var nrm = function (s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
-    albs.forEach(function (x) { x._s = nrm(x.getAttribute('data-search')); });
+    albs.forEach(function (x) { x._s = fold(x.getAttribute('data-search')); });
     function applyA() {
-      var qq = nrm(aq.value.trim()), n = 0, seen = {};
+      var ws = words(aq.value), n = 0, seen = {};
       albs.forEach(function (x) {
-        var ok = (!ag || x.getAttribute('data-g') === ag) && (!adec || x.getAttribute('data-dec') === adec) && (!qq || x._s.indexOf(qq) >= 0);
+        var ok = (!ag || x.getAttribute('data-g') === ag) && (!adec || x.getAttribute('data-dec') === adec) && (!ws.length || hasAll(x._s, ws));
         x.hidden = !ok; if (ok) { n++; seen[x.getAttribute('data-dec')] = 1; }
       });
       dheads.forEach(function (h) { h.hidden = !seen[h.getAttribute('data-dec')]; });
-      acount.textContent = n;
+      acount.textContent = n; $('#anone').hidden = n > 0;
     }
-    aq.addEventListener('input', applyA);
+    aq.addEventListener('input', wait(applyA));
     agsel.addEventListener('change', function () { ag = agsel.value; applyA(); });
     atabs.addEventListener('click', function (ev) { var b = ev.target.closest('button'); if (!b) return; adec = b.getAttribute('data-dec'); $$('button', atabs).forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); applyA(); });
     var ap = new URLSearchParams(location.search); if (ap.get('g')) { agsel.value = ap.get('g'); ag = agsel.value; applyA(); }

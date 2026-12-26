@@ -28,11 +28,11 @@ ALBUMS = """
 1978|De Pé no Chão|Beth Carvalho|samba|Apresentou o pagode do Cacique de Ramos, com "Vou Festejar".|Introduced Cacique de Ramos pagode, with "Vou Festejar".
 1980|Samba É no Fundo de Quintal|Fundo de Quintal|samba|Estreia do grupo que criou a linguagem do pagode.|Debut of the group that created the language of pagode.
 1986|Zeca Pagodinho|Zeca Pagodinho|samba|Estreia solo, que firmou Zeca como voz do pagode.|Solo debut, which established Zeca as the voice of pagode.
-1997|Só Pra Contrariar|Só Pra Contrariar|samba|Um dos discos mais vendidos da história do país, com "Que Se Chama Amor".|One of the best-selling records in the country's history, with "Que Se Chama Amor".
+1997|Só Pra Contrariar|Só Pra Contrariar|samba|Um dos discos mais vendidos da história do país, com "Depois do Prazer".|One of the best-selling records in the country's history, with "Depois do Prazer".
 2002|Deixa a Vida Me Levar|Zeca Pagodinho|samba|A faixa-título virou hino da Seleção na conquista do penta.|The title track became the national team's anthem in the 2002 World Cup win.
 2003|Acústico MTV|Zeca Pagodinho|samba|Clássicos do pagode em versão acústica; enorme sucesso de vendas.|Pagode classics in acoustic versions; a huge seller.
 2020|Numanice|Ludmilla|samba|A estrela do funk no pagode romântico.|The funk star turns to romantic pagode.
-1965|Elis|Elis Regina|mpb|Primeiro grande disco da intérprete que definiu a MPB dos festivais.|First major album by the singer who defined festival-era MPB.
+1966|Elis|Elis Regina|mpb|Disco da intérprete que definiu a MPB dos festivais.|Album by the singer who defined festival-era MPB.
 1965|Dois na Bossa|Elis Regina & Jair Rodrigues|mpb|Disco ao vivo da dupla de O Fino da Bossa; enorme sucesso de vendas.|Live album by the duo of O Fino da Bossa; a huge seller.
 1966|Chico Buarque de Hollanda|Chico Buarque|mpb|Estreia, com "A Banda" e "Olê, Olá".|Debut, with "A Banda" and "Olê, Olá".
 1968|Caetano Veloso|Caetano Veloso|mpb|Estreia solo tropicalista, com "Alegria, Alegria" e "Tropicália".|Tropicalist solo debut, with "Alegria, Alegria" and "Tropicália".
@@ -82,7 +82,7 @@ ALBUMS = """
 1991|Zezé Di Camargo & Luciano|Zezé Di Camargo & Luciano|sertanejo|Estreia, com "É o Amor".|Debut, with "É o Amor".
 2001|Acústico ao Vivo|Bruno & Marrone|sertanejo|O disco que levou a dupla ao país inteiro, com "Dormi na Praça".|The album that took the duo nationwide, with "Dormi na Praça".
 2007|Ao Vivo em Goiânia|Jorge & Mateus|sertanejo|O disco que lançou a dupla, com "Pode Chorar".|The album that launched the duo, with "Pode Chorar".
-2008|Ao Vivo em Uberlândia|Victor & Leo|sertanejo|O sertanejo universitário romântico no topo.|Romantic sertanejo universitário at the top.
+2007|Ao Vivo em Uberlândia|Victor & Leo|sertanejo|O sertanejo universitário romântico no topo.|Romantic sertanejo universitário at the top.
 2009|Ao Vivo|Luan Santana|sertanejo|O disco que fez de Luan o ídolo teen do sertanejo.|The album that made Luan sertanejo's teen idol.
 2011|Na Balada|Michel Teló|sertanejo|O disco de "Ai Se Eu Te Pego", nº 1 em mais de 20 países.|The album of "Ai Se Eu Te Pego", No. 1 in over 20 countries.
 2014|Ao Vivo em Brasília|Henrique & Juliano|sertanejo|O disco que consolidou a dupla no topo.|The album that put the duo at the top.
@@ -113,7 +113,7 @@ ALBUMS = """
 2019|AmarElo|Emicida|rap|Rap, samba e MPB em diálogo com a história negra; filme na Netflix.|Rap, samba and MPB in dialogue with Black history; a Netflix film.
 2020|Máquina do Tempo|Matuê|rap|O trap que quebrou recordes de estreia no Spotify Brasil.|The trap album that broke debut records on Spotify Brazil.
 1985|Magia|Luiz Caldas|axe|O disco de "Fricote", ponto de partida do axé.|The album of "Fricote", axé's starting point.
-1992|O Canto da Cidade|Daniela Mercury|axe|O axé toma o país, com a faixa-título e "Swing da Cor".|Axé takes the country, with the title track and "Swing da Cor".
+1992|O Canto da Cidade|Daniela Mercury|axe|O axé toma o país, com a faixa-título e "O Mais Belo dos Belos".|Axé takes the country, with the title track and "O Mais Belo dos Belos".
 1993|Timbalada|Timbalada|axe|Estreia dos timbaus de Carlinhos Brown, com "Beija-Flor".|Debut of Carlinhos Brown's timbau drummers, with "Beija-Flor".
 1994|Música de Rua|Daniela Mercury|axe|O sucesso de Daniela depois de "O Canto da Cidade".|Daniela's follow-up to "O Canto da Cidade".
 1996|Na Cabeça e na Cintura|É o Tchan|axe|Pagode baiano entre os discos mais vendidos dos anos 1990.|Pagode baiano among the best-selling records of the 1990s.
@@ -154,7 +154,7 @@ ALBUMS = """
 1977|Maria Fumaça|Banda Black Rio|soul|Funk instrumental do movimento Black Rio.|Instrumental funk from the Black Rio movement.
 1988|Ed Motta & Conexão Japeri|Ed Motta|soul|Estreia, com "Manuel".|Debut, with "Manuel".
 2016|Remonta|Liniker|soul|Estreia da banda Liniker e os Caramelows.|Debut of the band Liniker e os Caramelows.
-2022|Indigo Borboleta Anil|Liniker|soul|Soul e MPB; primeira artista trans a vencer um Grammy Latino.|Soul and MPB; the first trans artist to win a Latin Grammy.
+2021|Indigo Borboleta Anil|Liniker|soul|Soul e MPB; primeira artista trans a vencer um Grammy Latino.|Soul and MPB; the first trans artist to win a Latin Grammy.
 1965|Coisas|Moacir Santos|instrumental|Obra-prima do jazz brasileiro.|A masterpiece of Brazilian jazz.
 1967|Quarteto Novo|Quarteto Novo|instrumental|Hermeto, Airto, Heraldo do Monte e Théo de Barros: o baião no jazz.|Hermeto, Airto, Heraldo do Monte and Théo de Barros: baião in jazz.
 1972|Free|Airto Moreira|instrumental|Percussão brasileira no jazz da CTI.|Brazilian percussion in CTI-label jazz.
@@ -254,7 +254,7 @@ ALBUMS = """
 1987|Egito Madagascar|Olodum|axe|A estreia do Olodum, com "Faraó (Divindade do Egito)".|Olodum's debut, with "Faraó (Divindade do Egito)".
 2019|Hello Mundo|Ludmilla|funk|O primeiro álbum ao vivo de Ludmilla.|Ludmilla's first live album.
 2019|Kisses|Anitta|pop|O álbum multilíngue de Anitta, com faixas em português, espanhol e inglês.|Anitta's multilingual album, with tracks in Portuguese, Spanish and English.
-2024|Caju|Liniker|soul|Indicado a sete Grammys Latinos, incluindo Álbum do Ano.|Nominated for seven Latin Grammys, including Album of the Year.
+2024|Caju|Liniker|soul|Álbum do Ano no Prêmio Multishow de 2024; indicado a sete Grammys Latinos.|Album of the Year at the 2024 Multishow Awards; nominated for seven Latin Grammys.
 1996|Alfagamabetizado|Carlinhos Brown|axe|A estreia solo de Carlinhos Brown, com "A Namorada".|Carlinhos Brown's solo debut, with "A Namorada".
 1994|Sobre Todas as Forças|Cidade Negra|reggae|O primeiro disco com Toni Garrido, de "Onde Você Mora?".|The first album with Toni Garrido, featuring "Onde Você Mora?".
 2017|Letrux em Noite de Climão|Letrux|mpb|Álbum do ano no Prêmio Multishow.|Album of the year at the Prêmio Multishow.
